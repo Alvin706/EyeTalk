@@ -1,0 +1,8 @@
+{
+  "is_calibrated": false,
+  "calibration_points": [],
+  "gaze_samples": {},
+  "transform_matrix": null,
+  "accuracy": 0.0,
+  "timestamp": null
+}

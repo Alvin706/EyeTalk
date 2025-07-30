@@ -1,0 +1,849 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""
+完全按照图片比例的主窗口界面
+"""
+
+import tkinter as tk
+from tkinter import ttk, messagebox
+import sys
+import os
+from typing import Optional, Dict, Any, Tuple
+
+# 添加项目根目录到Python路径
+sys.path.append(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+
+from config.settings import UI_CONFIG, EYE_TRACKING_CONFIG, PATHS
+from core.eye_tracker import EyeTracker
+from core.blink_detector import BlinkDetector
+from core.calibration import CalibrationSystem
+from input_system.pinyin_input import PinyinInputProcessor
+from input_system.word_predictor import WordPredictor
+from input_system.tts_engine import TTSEngine
+from ui.calibration_ui import CalibrationUI
+from utils.logger import get_logger
+
+logger = get_logger(__name__)
+
+
+class ExactLayoutWindow:
+    """完全按照图片比例的主窗口 - 适配1920*1080分辨率"""
+    
+    def __init__(self, camera_available=True):
+        """初始化主窗口"""
+        # 创建主窗口
+        self.root = tk.Tk()
+        self.root.title("EyeTalk - 眼语中文眼动输入辅助系统")
+        self.root.configure(bg='#f0f0f0')
+        self.root.resizable(True, True)  # 允许调整大小以支持全屏
+
+        # 设置目标分辨率
+        self.target_width = 1920
+        self.target_height = 1080
+        
+        # 全屏状态变量 - 启动时直接全屏
+        self.is_fullscreen = True
+
+        # 记录原始组件尺寸 - 适配1920*1080
+        self.original_sizes = {
+            'keyboard_height': 720,    # 增加键盘高度
+            'input_height': 200,       # 增加输入区域高度
+            'candidate_height': 120,   # 增加候选词高度
+            'button_width': 16,        # 增加按钮宽度
+            'button_height': 6         # 增加按钮高度
+        }
+        
+        # 统一字体大小设置 - 适配1920*1080分辨率
+        self.font_sizes = {
+            'letter_button': 28,       # 字母按钮字体 - 适中大小
+            'function_button': 20,     # 功能按钮字体 - 适中大小
+            'candidate_button': 24,    # 候选词按钮字体 - 适中大小
+            'navigation_button': 22,   # 翻页按钮字体 - 适中大小
+            'output_text': 24,         # 输出文本字体 - 适中大小
+            'input_text': 18,          # 输入文本字体 - 适中大小
+            'label_text': 16           # 标签字体 - 适中大小
+        }
+        
+        # 摄像头可用性
+        self.camera_available = camera_available
+        
+        # 状态变量
+        self.is_running = False
+        self.is_calibrated = False
+        self.current_gaze_point = (0, 0)
+        self.selected_text = ""
+        self.current_input = ""
+        self.candidate_page = 0
+        self.candidates_per_page = 6
+        self.all_candidates = []
+        
+        # 初始化核心组件
+        self.init_core_components()
+        
+        # 创建界面 - 按照图片精确比例
+        self.create_exact_layout()
+        
+        # 绑定事件
+        self.bind_events()
+        
+        # 启动时直接进入全屏模式
+        self.root.after(50, self.start_fullscreen)
+        
+        logger.info("1920*1080分辨率适配主窗口初始化完成")
+    
+    def create_global_tts_engine(self):
+        """创建全局TTS引擎"""
+        try:
+            import pyttsx3
+            self.global_tts_engine = pyttsx3.init()
+            if self.global_tts_engine:
+                # 设置语音参数
+                self.global_tts_engine.setProperty('rate', 150)  # 语速
+                self.global_tts_engine.setProperty('volume', 0.8)  # 音量
+                logger.info("全局TTS引擎创建成功")
+            else:
+                logger.error("无法创建全局TTS引擎")
+                self.global_tts_engine = None
+        except Exception as e:
+            logger.error(f"创建全局TTS引擎失败: {e}")
+            self.global_tts_engine = None
+    
+    def on_calibration_complete(self, success: bool):
+        """校准完成回调函数"""
+        try:
+            if success:
+                logger.info("校准完成")
+                messagebox.showinfo("校准完成", "眼动追踪校准已完成！")
+            else:
+                logger.warning("校准失败")
+                messagebox.showwarning("校准失败", "眼动追踪校准失败，请重试。")
+        except Exception as e:
+            logger.error(f"校准完成回调处理失败: {e}")
+    
+    def init_core_components(self):
+        """初始化核心组件"""
+        try:
+            # 眼动追踪相关
+            self.eye_tracker = EyeTracker()
+            # 初始化摄像头
+            if self.camera_available:
+                camera_success = self.eye_tracker.initialize_camera()
+                if not camera_success:
+                    logger.warning("摄像头初始化失败，注视交互功能可能无法正常工作")
+            self.blink_detector = BlinkDetector()
+            self.calibration_system = CalibrationSystem()
+            
+            # 输入系统
+            self.pinyin_processor = PinyinInputProcessor()
+            self.word_predictor = WordPredictor()
+            self.tts_engine = TTSEngine()
+            
+            # 校准界面
+            self.calibration_ui = CalibrationUI(self.root, self.on_calibration_complete)
+            
+            logger.info("核心组件初始化完成")
+        except Exception as e:
+            logger.error(f"核心组件初始化失败: {e}")
+            messagebox.showerror("初始化错误", f"系统初始化失败: {e}")
+    
+    def create_exact_layout(self):
+        """创建完全按照图片比例的布局 - 重新构建正确界面"""
+        # 主容器 - 使用全部可用空间
+        main_container = tk.Frame(self.root, bg='#f0f0f0')
+        main_container.pack(fill=tk.BOTH, expand=True, padx=5, pady=5)
+        
+        # 配置主容器的行权重，实现更合理的比例布局
+        main_container.rowconfigure(0, weight=75)  # 键盘区域占75%
+        main_container.rowconfigure(1, weight=20)  # 候选词区域占20%
+        main_container.rowconfigure(2, weight=5)   # 输出区域占5%
+        main_container.columnconfigure(0, weight=1)
+        
+        # 1. 键盘区域 (占75%)
+        self.create_keyboard_section(main_container)
+
+        # 2. 拼音输入和候选词区域 (占20%)
+        self.create_input_candidate_section(main_container)
+
+        # 3. 输出文本区域 (占5%)
+        self.create_output_section(main_container)
+    
+    def create_keyboard_section(self, parent):
+        """创建键盘区域 - 使用比例布局自动适应屏幕"""
+        # 键盘容器 - 使用网格布局实现比例
+        keyboard_container = tk.Frame(parent, bg='#f0f0f0')
+        keyboard_container.grid(row=0, column=0, sticky='nsew', padx=5, pady=(5, 2))
+
+        # 保存容器引用用于后续缩放
+        self.keyboard_container = keyboard_container
+        
+        # 键盘网格框架
+        keyboard_frame = tk.Frame(keyboard_container, bg='white', relief='solid', bd=2)
+        keyboard_frame.pack(fill=tk.BOTH, expand=True)
+        
+        # 按照图片的8列4行布局 (包括右侧功能列)
+        keyboard_layout = [
+            ['E', 'I', 'O', 'A', 'U', 'Y', 'W', '吃饭'],
+            ['D', 'F', 'G', 'T', 'N', 'M', 'L', '喝水'],
+            ['S', 'R', 'H', 'J', 'K', 'C', 'V', '散步'],
+            ['P', 'B', 'Q', 'X', 'Z', '退格', '清空', '厕所']
+        ]
+        
+        self.keyboard_buttons = {}
+        
+        # 配置网格权重 - 固定尺寸
+        for i in range(8):
+            keyboard_frame.columnconfigure(i, weight=1)
+        for i in range(4):
+            keyboard_frame.rowconfigure(i, weight=1)
+        
+        # 创建按键
+        for row_idx, row in enumerate(keyboard_layout):
+            for col_idx, key in enumerate(row):
+                # 根据按键类型设置样式
+                if col_idx == 7:  # 右侧功能列
+                    bg_color = '#e6f3ff'  # 浅蓝色
+                    font_size = self.font_sizes['function_button']
+                elif key in ['退格', '清空']:  # 特殊功能键
+                    bg_color = '#ffe6e6'  # 浅红色
+                    font_size = self.font_sizes['function_button']
+                else:  # 普通字母键
+                    bg_color = 'white'
+                    font_size = self.font_sizes['letter_button']
+                
+                btn = tk.Button(
+                    keyboard_frame,
+                    text=key,
+                    font=('Arial', font_size, 'bold'),
+                    bg=bg_color,
+                    relief='solid',
+                    bd=1,
+                    command=lambda k=key: self.on_key_click(k)
+                )
+                btn.grid(row=row_idx, column=col_idx, sticky='nsew', padx=2, pady=2)
+                
+                # 强制设置按钮尺寸 - 适配1920*1080分辨率
+                btn.configure(width=10, height=3)  # 适中的按钮尺寸
+                self.keyboard_buttons[key] = btn
+    
+    def create_input_candidate_section(self, parent):
+        """创建拼音输入和候选词区域 - 重新构建正确界面"""
+        # 输入候选词容器 - 使用网格布局实现比例
+        input_container = tk.Frame(parent, bg='#f0f0f0')
+        input_container.grid(row=1, column=0, sticky='nsew', padx=5, pady=2)
+
+        # 保存容器引用用于后续缩放
+        self.input_container = input_container
+
+        # 拼音输入行
+        input_row = tk.Frame(input_container, bg='#f0f0f0', height=40)
+        input_row.pack(fill=tk.X, pady=(0, 5))
+        input_row.pack_propagate(False)
+
+        # 拼音输入框架
+        input_frame = tk.Frame(input_row, bg='white', relief='solid', bd=1)
+        input_frame.pack(fill=tk.BOTH, expand=True)
+
+        # 配置网格布局
+        input_frame.columnconfigure(0, weight=0)  # 标签列，固定宽度
+        input_frame.columnconfigure(1, weight=1)  # 输入框列，可扩展
+        input_frame.rowconfigure(0, weight=1)
+
+        # 拼音输入标签
+        input_label = tk.Label(
+            input_frame,
+            text="拼音输入:",
+            font=('Arial', self.font_sizes['label_text'], 'bold'),
+            bg='white',
+            fg='#333333'
+        )
+        input_label.grid(row=0, column=0, sticky='nsw', padx=(10, 5), pady=5)
+
+        # 拼音输入文本框
+        self.input_text = tk.Text(
+            input_frame,
+            height=1,
+            font=('Arial', self.font_sizes['input_text']),
+            bg='white',
+            fg='#333333',
+            relief='flat',
+            wrap=tk.WORD,
+            state='disabled'
+        )
+        self.input_text.grid(row=0, column=1, sticky='nsew', padx=(0, 10), pady=5)
+
+        # 候选词区域
+        candidate_row = tk.Frame(input_container, bg='#f0f0f0')
+        candidate_row.pack(fill=tk.BOTH, expand=True, pady=(5, 0))
+
+        # 候选词框架
+        candidate_frame = tk.Frame(candidate_row, bg='white', relief='solid', bd=1)
+        candidate_frame.pack(fill=tk.BOTH, expand=True)
+
+        # 候选词标签行
+        candidate_label_row = tk.Frame(candidate_frame, bg='white', height=25)
+        candidate_label_row.pack(fill=tk.X, pady=(5, 0))
+        candidate_label_row.pack_propagate(False)
+
+        # 候选词标签
+        candidate_label = tk.Label(
+            candidate_label_row,
+            text="候选词:",
+            font=('Arial', self.font_sizes['label_text'], 'bold'),
+            bg='white',
+            fg='#333333'
+        )
+        candidate_label.pack(side=tk.LEFT, padx=(10, 0))
+
+        # 候选词按钮容器
+        self.candidate_panel = tk.Frame(candidate_frame, bg='white', height=60)
+        self.candidate_panel.pack(fill=tk.X, padx=10, pady=5)
+        self.candidate_panel.pack_propagate(False)
+
+        # 候选词按钮网格 - 7列1行布局（5个候选词 + 2个翻页按钮）
+        for i in range(7):
+            self.candidate_panel.columnconfigure(i, weight=1)
+        self.candidate_panel.rowconfigure(0, weight=1)
+
+        # 创建候选词按钮 - 一行5个候选词 + 2个翻页按钮
+        self.candidate_buttons = []
+        row_buttons = []
+        for col in range(5):  # 前5列是候选词按钮
+            btn = tk.Button(
+                self.candidate_panel,
+                text="",
+                font=('Arial', self.font_sizes['candidate_button'], 'bold'),
+                bg='#f8f9fa',
+                fg='#333333',
+                relief='solid',
+                bd=1,
+                command=lambda idx=col: self.on_candidate_click(idx)
+            )
+            btn.grid(row=0, column=col, sticky='nsew', padx=1, pady=1)
+            btn.configure(width=4, height=2)  # 缩小宽度
+            row_buttons.append(btn)
+        self.candidate_buttons.append(row_buttons)
+
+        # 上一页按钮 - 第6列
+        self.prev_button = tk.Button(
+            self.candidate_panel,
+            text="◀ 上一页",
+            font=('Arial', self.font_sizes['navigation_button'], 'bold'),
+            bg='#e6f3ff',
+            fg='#333333',
+            relief='solid',
+            bd=1,
+            command=self.prev_candidates
+        )
+        self.prev_button.grid(row=0, column=5, sticky='nsew', padx=1, pady=1)
+        self.prev_button.configure(width=4, height=2)
+
+        # 下一页按钮 - 第7列
+        self.next_button = tk.Button(
+            self.candidate_panel,
+            text="下一页 ▶",
+            font=('Arial', self.font_sizes['navigation_button'], 'bold'),
+            bg='#e6f3ff',
+            fg='#333333',
+            relief='solid',
+            bd=1,
+            command=self.next_candidates
+        )
+        self.next_button.grid(row=0, column=6, sticky='nsew', padx=1, pady=1)
+        self.next_button.configure(width=4, height=2)
+    
+    def create_output_section(self, parent):
+        """创建输出文本区域 - 采用和候选词容器一样的样式"""
+        # 输出容器 - 使用网格布局实现比例
+        output_container = tk.Frame(parent, bg='#f0f0f0')
+        output_container.grid(row=2, column=0, sticky='nsew', padx=5, pady=(2, 5))
+
+        # 保存容器引用用于后续缩放
+        self.output_container = output_container
+
+        # 输出框架
+        output_frame = tk.Frame(output_container, bg='white', relief='solid', bd=1)
+        output_frame.pack(fill=tk.BOTH, expand=True)
+
+        # 输出按钮容器 - 直接使用，不创建标签行
+        self.output_panel = tk.Frame(output_frame, bg='white', height=60)
+        self.output_panel.pack(fill=tk.BOTH, expand=True, padx=10, pady=10)  # 使用fill=tk.BOTH, expand=True
+        self.output_panel.pack_propagate(False)
+
+        # 输出按钮网格 - 3列1行布局（文本框 + 朗读按钮 + 清空按钮）
+        for i in range(3):
+            self.output_panel.columnconfigure(i, weight=1)
+        self.output_panel.rowconfigure(0, weight=1)
+
+        # 输出文本框 - 第1列
+        self.output_text = tk.Text(
+            self.output_panel,
+            height=2,
+            font=('Arial', self.font_sizes['output_text']),
+            bg='white',
+            fg='#333333',
+            relief='flat',
+            wrap=tk.WORD,
+            state='normal'  # 改为normal状态，允许显示文字
+        )
+        self.output_text.grid(row=0, column=0, sticky='nsew', padx=(0, 5), pady=1)
+
+        # 朗读按钮 - 第2列
+        self.speak_button = tk.Button(
+            self.output_panel,
+            text="🔊 朗读",
+            font=('Arial', self.font_sizes['function_button'], 'bold'),
+            bg='#e6f3ff',
+            fg='#333333',
+            relief='solid',
+            bd=1,
+            command=self.speak_text
+        )
+        self.speak_button.grid(row=0, column=1, sticky='nsew', padx=1, pady=1)
+        self.speak_button.configure(width=24, height=2)  # 增加一倍宽度
+
+        # 清空按钮 - 第3列
+        self.clear_button = tk.Button(
+            self.output_panel,
+            text="🗑️ 清空",
+            font=('Arial', self.font_sizes['function_button'], 'bold'),
+            bg='#ffe6e6',
+            fg='#333333',
+            relief='solid',
+            bd=1,
+            command=self.clear_output
+        )
+        self.clear_button.grid(row=0, column=2, sticky='nsew', padx=1, pady=1)
+        self.clear_button.configure(width=24, height=2)  # 增加一倍宽度
+    
+    def bind_events(self):
+        """绑定事件"""
+        self.root.protocol("WM_DELETE_WINDOW", self.on_closing)
+        self.root.bind('<Key>', self.on_key_press)
+        # 绑定F1键到校准功能
+        self.root.bind('<F1>', self.on_calibration_shortcut)
+        # 绑定Escape退出全屏
+        self.root.bind('<Escape>', self.exit_fullscreen)
+        
+
+    
+    def on_key_click(self, key):
+        """处理按键点击"""
+        try:
+            if key in ['吃饭', '喝水', '散步']:
+                # 功能按键 - 直接输出到文本区域
+                self.output_text.insert(tk.END, key)
+                logger.info(f"功能按键点击: {key}")
+                # 恢复TTS功能，使用简单的speak方法
+                if self.tts_engine and self.tts_engine.is_available():
+                    success = self.tts_engine.speak(key)
+                    logger.info(f"TTS speak结果: {success}")
+                else:
+                    logger.error("TTS引擎不可用")
+            elif key == '厕所':
+                # 厕所功能 - 直接输出到文本区域
+                self.output_text.insert(tk.END, key)
+                logger.info(f"厕所功能点击: {key}")
+                # 恢复TTS功能，使用简单的speak方法
+                if self.tts_engine and self.tts_engine.is_available():
+                    success = self.tts_engine.speak(key)
+                    logger.info(f"TTS speak结果: {success}")
+                else:
+                    logger.error("TTS引擎不可用")
+            elif key == '退格':
+                self.pinyin_processor.remove_character()
+                self.current_input = self.pinyin_processor.get_current_input()
+                self.update_input_display()
+                self.update_candidates()
+            elif key == '清空':
+                self.pinyin_processor.clear_input()
+                self.current_input = ""
+                self.update_input_display()
+                self.clear_candidates()
+            else:
+                # 普通字母键
+                result = self.pinyin_processor.add_character(key.lower())
+                if result.get("success"):
+                    self.current_input = self.pinyin_processor.get_current_input()
+                    self.update_input_display()
+                    self.update_candidates()
+        except Exception as e:
+            logger.error(f"按键处理失败: {e}")
+    
+    def update_input_display(self):
+        """更新输入显示"""
+        self.input_text.config(state='normal')
+        self.input_text.delete(1.0, tk.END)
+        if self.current_input:
+            self.input_text.insert(1.0, self.current_input)
+        self.input_text.config(state='disabled')
+    
+    def update_candidates(self):
+        """更新候选词"""
+        if self.current_input:
+            # 获取所有候选词
+            candidates = self.word_predictor.predict_words(self.current_input)
+            self.all_candidates = [word for word, confidence in candidates]
+            self.candidate_page = 0
+            self.display_current_page()
+        else:
+            self.clear_candidates()
+    
+    def display_current_page(self):
+        """显示当前页的候选词"""
+        start_idx = self.candidate_page * self.candidates_per_page
+        end_idx = start_idx + self.candidates_per_page
+        current_candidates = self.all_candidates[start_idx:end_idx]
+        
+        # 更新候选词按钮
+        for i, row_buttons in enumerate(self.candidate_buttons):
+            for j, btn in enumerate(row_buttons):
+                if i * 5 + j < len(current_candidates):
+                    btn.config(text=current_candidates[i * 5 + j], state='normal')
+                else:
+                    btn.config(text="", state='disabled')
+        
+        # 更新翻页按钮状态
+        self.prev_button.config(state='normal' if self.candidate_page > 0 else 'disabled')
+        self.next_button.config(state='normal' if end_idx < len(self.all_candidates) else 'disabled')
+    
+    def clear_candidates(self):
+        """清空候选词"""
+        for row_buttons in self.candidate_buttons:
+            for btn in row_buttons:
+                btn.config(text="", state='disabled')
+        self.prev_button.config(state='disabled')
+        self.next_button.config(state='disabled')
+        self.all_candidates = []
+        self.candidate_page = 0
+    
+    def on_candidate_click(self, index):
+        """处理候选词点击"""
+        try:
+            word = self.all_candidates[index]
+            
+            if word:
+                # 添加到输出文本
+                self.selected_text += word
+                self.update_output_display()
+                
+                # 正确重置拼音处理器状态
+                self.pinyin_processor.clear_input()
+                self.current_input = ""
+                self.update_input_display()
+                
+                # 清空候选词
+                self.clear_candidates()
+                
+                # 恢复TTS功能
+                if self.tts_engine and self.tts_engine.is_available():
+                    success = self.tts_engine.speak(word)
+                    logger.info(f"候选词TTS结果: {success}")
+                else:
+                    logger.error("TTS引擎不可用")
+                
+                logger.info(f"选择候选词: {word}")
+        except Exception as e:
+            logger.error(f"候选词点击处理失败: {e}")
+    
+    def prev_candidates(self):
+        """上一页候选词"""
+        if self.candidate_page > 0:
+            self.candidate_page -= 1
+            self.display_current_page()
+    
+    def next_candidates(self):
+        """下一页候选词"""
+        max_page = (len(self.all_candidates) - 1) // self.candidates_per_page
+        if self.candidate_page < max_page:
+            self.candidate_page += 1
+            self.display_current_page()
+    
+    def speak_text(self):
+        """朗读输出文本"""
+        try:
+            text = self.output_text.get(1.0, tk.END).strip()
+            if text:
+                # 恢复TTS功能，使用立即朗读
+                if self.tts_engine and self.tts_engine.is_available():
+                    success = self.tts_engine.speak_immediately(text)
+                    logger.info(f"朗读按钮TTS结果: {success}")
+                else:
+                    logger.error("TTS引擎不可用")
+                logger.info(f"朗读按钮点击，文本: {text}")
+        except Exception as e:
+            logger.error(f"朗读失败: {e}")
+    
+    def clear_output(self):
+        """清空输出文本"""
+        self.selected_text = ""
+        self.output_text.delete(1.0, tk.END)
+    
+    def update_output_display(self):
+        """更新输出显示"""
+        self.output_text.delete(1.0, tk.END)
+        if self.selected_text:
+            self.output_text.insert(1.0, self.selected_text)
+    
+    def on_key_press(self, event):
+        """处理键盘按键事件"""
+        # 忽略F1键，避免与校准快捷键冲突
+        if event.keysym == 'F1':
+            return
+        
+        key = event.char.upper()
+        if key in self.keyboard_buttons:
+            self.on_key_click(key)
+
+    def on_calibration_shortcut(self, event):
+        """处理F1校准快捷键"""
+        try:
+            # 检查校准界面是否已经显示，避免重复启动
+            if not self.calibration_ui.is_calibration_visible():
+                self.start_calibration()
+                logger.info("通过F1快捷键启动校准")
+            else:
+                logger.info("校准界面已显示，忽略重复启动")
+        except Exception as e:
+            logger.error(f"快捷键校准启动失败: {e}")
+            messagebox.showerror("校准错误", f"校准启动失败: {e}")
+
+    def start_calibration(self):
+        """启动校准功能"""
+        try:
+            # 显示校准界面
+            self.calibration_ui.show_calibration()
+            logger.info("校准功能已启动")
+        except Exception as e:
+            logger.error(f"校准启动失败: {e}")
+            messagebox.showerror("校准错误", f"校准启动失败: {e}")
+
+    def exit_fullscreen(self, event=None):
+        """退出全屏模式"""
+        try:
+            if self.is_fullscreen:
+                self.is_fullscreen = False
+                self.root.attributes('-fullscreen', False)
+                logger.info("通过Escape键退出全屏模式")
+        except Exception as e:
+            logger.error(f"退出全屏失败: {e}")
+    
+    def start_fullscreen(self):
+        """启动时直接进入全屏模式"""
+        try:
+            # 立即设置窗口为全屏
+            self.root.attributes('-fullscreen', True)
+            self.root.update()  # 强制更新界面
+            
+            logger.info("启动全屏模式")
+            
+        except Exception as e:
+            logger.error(f"启动全屏失败: {e}")
+    
+    def restore_main_interface(self):
+        """恢复主界面"""
+        try:
+            # 重新创建主界面布局
+            self.create_exact_layout()
+            
+            # 重新绑定事件
+            self.bind_events()
+            
+            # 重新启动注视交互
+            if self.is_running:
+                self.schedule_gaze_update()
+            
+            logger.info("主界面已恢复")
+        except Exception as e:
+            logger.error(f"恢复主界面失败: {e}")
+    
+    def recreate_main_interface(self):
+        """重新创建主界面"""
+        try:
+            # 停止注视交互
+            self.is_running = False
+            
+            # 清除所有现有组件
+            for widget in self.root.winfo_children():
+                widget.destroy()
+            
+            # 重新创建主界面布局
+            self.create_exact_layout()
+            
+            # 重新绑定事件
+            self.bind_events()
+            
+            # 重新启动注视交互
+            self.is_running = True
+            self.schedule_gaze_update()
+            
+            # 重新进入全屏模式
+            self.root.attributes('-fullscreen', True)
+            
+            logger.info("主界面已重新创建")
+        except Exception as e:
+            logger.error(f"重新创建主界面失败: {e}")
+            # 如果重新创建失败，尝试简单的恢复
+            try:
+                self.create_exact_layout()
+                self.bind_events()
+                logger.info("使用简单恢复方法")
+            except Exception as e2:
+                logger.error(f"简单恢复也失败: {e2}")
+    
+    def update_gaze_interaction(self):
+        """更新注视交互 - 暂时禁用以避免错误影响输入功能"""
+        # 暂时完全禁用注视交互，专注于修复输入问题
+        return
+        
+        # 原始代码暂时注释掉
+        # try:
+        #     if not self.is_running:
+        #         return
+        #     
+        #     # 获取摄像头帧
+        #     frame = self.eye_tracker.capture_frame()
+        #     if frame is None:
+        #         return
+        #     
+        #     # 处理帧并获取注视点
+        #     result = self.eye_tracker.process_frame(frame)
+        #     if not result["success"] or result["gaze_point"] is None:
+        #         return
+        #     
+        #     gaze_point = result["gaze_point"]
+        #     self.current_gaze_point = gaze_point
+        #     
+        #     # 简化注视交互，避免错误影响输入功能
+        #     # 暂时注释掉候选词面板的注视交互，专注于修复输入问题
+        #     # if hasattr(self, 'candidate_panel') and hasattr(self.candidate_panel, 'is_panel_visible'):
+        #     #     if self.candidate_panel.is_panel_visible():
+        #     #         result = self.candidate_panel.update_gaze_interaction(gaze_point)
+        #     #         if result:
+        #     #             word, index = result
+        #     #             self.on_candidate_click(index)
+        #     
+        #     # 检查键盘按钮的注视交互
+        #     self.update_keyboard_gaze_interaction(gaze_point)
+        #     
+        # except Exception as e:
+        #     # 降低错误日志频率，避免日志刷屏
+        #     pass
+    
+    def update_keyboard_gaze_interaction(self, gaze_point: Tuple[int, int]):
+        """更新键盘按钮的注视交互 - 暂时简化"""
+        # 暂时简化注视交互，专注于修复输入问题
+        return
+        
+        # 原始代码暂时注释掉
+        # try:
+        #     # 检查哪个键盘按钮被注视
+        #     hovered_key = None
+        #     for key, button in self.keyboard_buttons.items():
+        #         if self.is_point_in_button(gaze_point, button):
+        #             hovered_key = key
+        #             break
+        #     
+        #     # 更新按钮外观
+        #     if hasattr(self, 'current_hovered_key'):
+        #         if self.current_hovered_key != hovered_key:
+        #             # 重置之前按钮的外观
+        #             if self.current_hovered_key in self.keyboard_buttons:
+        #                 self.reset_keyboard_button_appearance(self.current_hovered_key)
+        #     
+        #     if hovered_key:
+        #         # 设置当前按钮为注视锁定状态
+        #         self.set_keyboard_button_gaze_locked(hovered_key)
+        #         self.current_hovered_key = hovered_key
+        #     else:
+        #         self.current_hovered_key = None
+        #         
+        # except Exception as e:
+        #     logger.error(f"键盘注视交互更新失败: {e}")
+    
+    def is_point_in_button(self, point: Tuple[int, int], button: tk.Button) -> bool:
+        """检查点是否在按钮内"""
+        try:
+            button_x = button.winfo_rootx()
+            button_y = button.winfo_rooty()
+            button_width = button.winfo_width()
+            button_height = button.winfo_height()
+            
+            return (button_x <= point[0] <= button_x + button_width and
+                    button_y <= point[1] <= button_y + button_height)
+        except:
+            return False
+    
+    def reset_keyboard_button_appearance(self, key: str):
+        """重置键盘按钮外观"""
+        if key not in self.keyboard_buttons:
+            return
+        
+        button = self.keyboard_buttons[key]
+        
+        # 根据按键类型设置默认颜色
+        if key in ['吃饭', '喝水', '散步', '厕所']:  # 右侧功能列
+            bg_color = '#e6f3ff'  # 浅蓝色
+        elif key in ['退格', '清空']:  # 特殊功能键
+            bg_color = '#ffe6e6'  # 浅红色
+        else:  # 普通字母键
+            bg_color = 'white'
+        
+        button.config(bg=bg_color)
+    
+    def set_keyboard_button_gaze_locked(self, key: str):
+        """设置键盘按钮为注视锁定状态"""
+        if key not in self.keyboard_buttons:
+            return
+        
+        button = self.keyboard_buttons[key]
+        button.config(bg='#e6f3ff')  # 浅蓝色背景
+    
+    def on_closing(self):
+        """处理窗口关闭事件"""
+        try:
+            if self.is_running:
+                self.eye_tracker.stop()
+            self.root.destroy()
+        except Exception as e:
+            logger.error(f"关闭窗口时出错: {e}")
+    
+    def run(self):
+        """运行主程序"""
+        try:
+            if not self.camera_available:
+                result = messagebox.askyesno(
+                    "摄像头检查",
+                    "未检测到可用的摄像头设备\n\n是否仍要启动程序？\n（某些功能可能无法正常使用）"
+                )
+                if not result:
+                    self.root.destroy()
+                    return
+            
+            # 设置注视交互更新定时器
+            self.is_running = True
+            self.schedule_gaze_update()
+            
+            self.root.mainloop()
+        except Exception as e:
+            logger.error(f"运行主程序时出错: {e}")
+            messagebox.showerror("运行错误", f"程序运行出错: {e}")
+    
+    def schedule_gaze_update(self):
+        """安排注视交互更新"""
+        try:
+            if self.is_running:
+                self.update_gaze_interaction()
+                # 每100毫秒更新一次注视交互
+                self.root.after(100, self.schedule_gaze_update)
+        except Exception as e:
+            logger.error(f"注视交互更新调度失败: {e}")
+
+
+def main():
+    """主函数"""
+    app = ExactLayoutWindow()
+    app.run()
+
+
+if __name__ == "__main__":
+    main()
