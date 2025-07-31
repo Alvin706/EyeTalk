@@ -484,25 +484,51 @@ class ExactLayoutWindow:
     def on_key_click(self, key):
         """处理按键点击"""
         try:
-            if key in ['吃饭', '喝水', '散步']:
-                # 功能按键 - 直接输出到文本区域
-                self.output_text.insert(tk.END, key)
+            if key == '喝水':
+                # 喝水功能 - 输出"我想喝水"
+                output_text = "我想喝水"
+                self.output_text.insert(tk.END, output_text)
                 logger.info(f"功能按键点击: {key}")
                 # 使用改进的TTS功能
                 from input_system.tts_engine import speak_text as tts_speak
                 try:
-                    success = tts_speak(key)
+                    success = tts_speak(output_text)
+                    logger.info(f"TTS speak结果: {success}")
+                except Exception as tts_error:
+                    logger.error(f"功能按键TTS朗读失败: {tts_error}")
+            elif key == '吃饭':
+                # 吃饭功能 - 输出"我想吃饭"
+                output_text = "我想吃饭"
+                self.output_text.insert(tk.END, output_text)
+                logger.info(f"功能按键点击: {key}")
+                # 使用改进的TTS功能
+                from input_system.tts_engine import speak_text as tts_speak
+                try:
+                    success = tts_speak(output_text)
+                    logger.info(f"TTS speak结果: {success}")
+                except Exception as tts_error:
+                    logger.error(f"功能按键TTS朗读失败: {tts_error}")
+            elif key == '散步':
+                # 散步功能 - 输出"我想散步"
+                output_text = "我想散步"
+                self.output_text.insert(tk.END, output_text)
+                logger.info(f"功能按键点击: {key}")
+                # 使用改进的TTS功能
+                from input_system.tts_engine import speak_text as tts_speak
+                try:
+                    success = tts_speak(output_text)
                     logger.info(f"TTS speak结果: {success}")
                 except Exception as tts_error:
                     logger.error(f"功能按键TTS朗读失败: {tts_error}")
             elif key == '厕所':
-                # 厕所功能 - 直接输出到文本区域
-                self.output_text.insert(tk.END, key)
+                # 厕所功能 - 输出"我想上厕所"
+                output_text = "我想上厕所"
+                self.output_text.insert(tk.END, output_text)
                 logger.info(f"厕所功能点击: {key}")
                 # 使用改进的TTS功能
                 from input_system.tts_engine import speak_text as tts_speak
                 try:
-                    success = tts_speak(key)
+                    success = tts_speak(output_text)
                     logger.info(f"TTS speak结果: {success}")
                 except Exception as tts_error:
                     logger.error(f"厕所功能TTS朗读失败: {tts_error}")

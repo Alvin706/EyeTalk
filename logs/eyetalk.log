@@ -257,3 +257,385 @@
 2025-07-31 14:59:50,242 - main - INFO - EyeTalk 系统正常退出
 2025-07-31 14:59:50,299 - core.mock_camera - INFO - 模拟摄像头已释放
 2025-07-31 14:59:50,299 - core.mock_camera - INFO - 模拟眼动追踪器摄像头已释放
+2025-07-31 15:11:19,867 - main - INFO - EyeTalk 系统启动
+2025-07-31 15:11:19,923 - main - WARNING - 未检测到可用的摄像头设备
+2025-07-31 15:11:19,924 - main - INFO - 启动主窗口界面
+2025-07-31 15:11:20,160 - ui.main_window - INFO - 使用模拟眼动追踪器
+2025-07-31 15:11:20,160 - core.mock_camera - INFO - 模拟摄像头初始化完成，分辨率: 640x480
+2025-07-31 15:11:20,160 - core.mock_camera - INFO - 模拟眼动追踪器初始化完成
+2025-07-31 15:11:20,160 - core.blink_detector - INFO - 眨眼检测器初始化完成
+2025-07-31 15:11:20,160 - core.calibration - INFO - 校准系统初始化完成
+2025-07-31 15:11:20,256 - utils.file_utils - INFO - 成功加载JSON文件: data/enhanced_pinyin_dict.json
+2025-07-31 15:11:20,259 - input_system.pinyin_input - INFO - 拼音输入处理器初始化完成，词典包含 89246 个拼音
+2025-07-31 15:11:20,357 - utils.file_utils - INFO - 成功加载JSON文件: data/enhanced_pinyin_dict.json
+2025-07-31 15:11:20,357 - utils.file_utils - INFO - 成功加载JSON文件: data/single_letter_predictions.json
+2025-07-31 15:11:28,265 - input_system.word_predictor - INFO - THUOCL词汇预测器初始化完成，词频统计包含 122403 个词
+2025-07-31 15:11:28,265 - input_system.tts_engine - INFO - 初始化TTS引擎，平台: Darwin, 驱动: nsss
+2025-07-31 15:11:28,647 - input_system.tts_engine - INFO - 语速设置为: 150
+2025-07-31 15:11:28,648 - input_system.tts_engine - INFO - 音量设置为: 0.8
+2025-07-31 15:11:28,769 - input_system.tts_engine - INFO - 设置语音: Meijia (索引: 93)
+2025-07-31 15:11:28,769 - input_system.tts_engine - INFO - 语音合成工作线程已启动
+2025-07-31 15:11:28,769 - input_system.tts_engine - INFO - TTS引擎初始化成功
+2025-07-31 15:11:28,769 - input_system.tts_engine - INFO - TTS引擎初始化完成
+2025-07-31 15:11:28,787 - ui.calibration_ui - INFO - 校准界面初始化完成
+2025-07-31 15:11:28,787 - ui.main_window - INFO - 核心组件初始化完成
+2025-07-31 15:11:28,804 - ui.main_window - INFO - 1920*1080分辨率适配主窗口初始化完成
+2025-07-31 15:11:30,823 - ui.main_window - INFO - 启动全屏模式
+2025-07-31 15:11:33,923 - ui.main_window - INFO - 功能按键点击: 吃饭
+2025-07-31 15:11:33,923 - input_system.tts_engine - INFO - 添加语音任务: 我想吃饭
+2025-07-31 15:11:33,923 - ui.main_window - INFO - TTS speak结果: True
+2025-07-31 15:11:33,923 - input_system.tts_engine - INFO - 开始朗读: 我想吃饭
+2025-07-31 15:11:33,938 - input_system.tts_engine - INFO - 朗读完成: 我想吃饭
+2025-07-31 15:11:35,995 - ui.main_window - INFO - 功能按键点击: 喝水
+2025-07-31 15:11:35,995 - input_system.tts_engine - INFO - 添加语音任务: 我想喝水
+2025-07-31 15:11:35,995 - ui.main_window - INFO - TTS speak结果: True
+2025-07-31 15:11:35,995 - input_system.tts_engine - INFO - 开始朗读: 我想喝水
+2025-07-31 15:11:35,998 - input_system.tts_engine - INFO - 朗读完成: 我想喝水
+2025-07-31 15:11:37,323 - ui.main_window - INFO - 功能按键点击: 散步
+2025-07-31 15:11:37,323 - input_system.tts_engine - INFO - 添加语音任务: 我想散步
+2025-07-31 15:11:37,323 - ui.main_window - INFO - TTS speak结果: True
+2025-07-31 15:11:37,323 - input_system.tts_engine - INFO - 开始朗读: 我想散步
+2025-07-31 15:11:37,326 - input_system.tts_engine - INFO - 朗读完成: 我想散步
+2025-07-31 15:11:38,907 - ui.main_window - INFO - 厕所功能点击: 厕所
+2025-07-31 15:11:38,907 - input_system.tts_engine - INFO - 添加语音任务: 我想上厕所
+2025-07-31 15:11:38,907 - ui.main_window - INFO - TTS speak结果: True
+2025-07-31 15:11:38,907 - input_system.tts_engine - INFO - 开始朗读: 我想上厕所
+2025-07-31 15:11:38,910 - input_system.tts_engine - INFO - 朗读完成: 我想上厕所
+2025-07-31 15:11:41,004 - ui.main_window - INFO - 功能按键点击: 散步
+2025-07-31 15:11:41,004 - input_system.tts_engine - INFO - 添加语音任务: 我想散步
+2025-07-31 15:11:41,004 - input_system.tts_engine - INFO - 开始朗读: 我想散步
+2025-07-31 15:11:41,004 - ui.main_window - INFO - TTS speak结果: True
+2025-07-31 15:11:41,008 - input_system.tts_engine - INFO - 朗读完成: 我想散步
+2025-07-31 15:11:42,250 - ui.main_window - INFO - 功能按键点击: 喝水
+2025-07-31 15:11:42,250 - input_system.tts_engine - INFO - 添加语音任务: 我想喝水
+2025-07-31 15:11:42,251 - ui.main_window - INFO - TTS speak结果: True
+2025-07-31 15:11:42,250 - input_system.tts_engine - INFO - 开始朗读: 我想喝水
+2025-07-31 15:11:42,253 - input_system.tts_engine - INFO - 朗读完成: 我想喝水
+2025-07-31 15:11:44,602 - ui.main_window - INFO - 功能按键点击: 吃饭
+2025-07-31 15:11:44,603 - input_system.tts_engine - INFO - 添加语音任务: 我想吃饭
+2025-07-31 15:11:44,603 - ui.main_window - INFO - TTS speak结果: True
+2025-07-31 15:11:44,603 - input_system.tts_engine - INFO - 开始朗读: 我想吃饭
+2025-07-31 15:11:44,605 - input_system.tts_engine - INFO - 朗读完成: 我想吃饭
+2025-07-31 15:11:46,603 - ui.main_window - INFO - 功能按键点击: 吃饭
+2025-07-31 15:11:46,603 - input_system.tts_engine - INFO - 添加语音任务: 我想吃饭
+2025-07-31 15:11:46,603 - input_system.tts_engine - INFO - 开始朗读: 我想吃饭
+2025-07-31 15:11:46,603 - ui.main_window - INFO - TTS speak结果: True
+2025-07-31 15:11:46,605 - input_system.tts_engine - INFO - 朗读完成: 我想吃饭
+2025-07-31 15:11:49,083 - ui.main_window - INFO - 功能按键点击: 喝水
+2025-07-31 15:11:49,084 - input_system.tts_engine - INFO - 添加语音任务: 我想喝水
+2025-07-31 15:11:49,084 - ui.main_window - INFO - TTS speak结果: True
+2025-07-31 15:11:49,084 - input_system.tts_engine - INFO - 开始朗读: 我想喝水
+2025-07-31 15:11:49,088 - input_system.tts_engine - INFO - 朗读完成: 我想喝水
+2025-07-31 15:11:50,771 - ui.main_window - INFO - 功能按键点击: 散步
+2025-07-31 15:11:50,771 - input_system.tts_engine - INFO - 添加语音任务: 我想散步
+2025-07-31 15:11:50,771 - ui.main_window - INFO - TTS speak结果: True
+2025-07-31 15:11:50,771 - input_system.tts_engine - INFO - 开始朗读: 我想散步
+2025-07-31 15:11:50,774 - input_system.tts_engine - INFO - 朗读完成: 我想散步
+2025-07-31 15:11:52,338 - ui.main_window - INFO - 厕所功能点击: 厕所
+2025-07-31 15:11:52,338 - input_system.tts_engine - INFO - 添加语音任务: 我想上厕所
+2025-07-31 15:11:52,339 - ui.main_window - INFO - TTS speak结果: True
+2025-07-31 15:11:52,338 - input_system.tts_engine - INFO - 开始朗读: 我想上厕所
+2025-07-31 15:11:52,456 - input_system.tts_engine - INFO - 朗读完成: 我想上厕所
+2025-07-31 15:11:54,260 - ui.main_window - INFO - 厕所功能点击: 厕所
+2025-07-31 15:11:54,260 - input_system.tts_engine - INFO - 添加语音任务: 我想上厕所
+2025-07-31 15:11:54,261 - ui.main_window - INFO - TTS speak结果: True
+2025-07-31 15:11:54,260 - input_system.tts_engine - INFO - 开始朗读: 我想上厕所
+2025-07-31 15:11:54,264 - input_system.tts_engine - INFO - 朗读完成: 我想上厕所
+2025-07-31 15:11:58,795 - ui.main_window - INFO - 厕所功能点击: 厕所
+2025-07-31 15:11:58,795 - input_system.tts_engine - INFO - 添加语音任务: 我想上厕所
+2025-07-31 15:11:58,795 - ui.main_window - INFO - TTS speak结果: True
+2025-07-31 15:11:58,795 - input_system.tts_engine - INFO - 开始朗读: 我想上厕所
+2025-07-31 15:11:58,798 - input_system.tts_engine - INFO - 朗读完成: 我想上厕所
+2025-07-31 15:12:02,891 - input_system.tts_engine - INFO - 添加语音任务: 中
+2025-07-31 15:12:02,891 - input_system.tts_engine - INFO - 开始朗读: 中
+2025-07-31 15:12:02,891 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 15:12:02,892 - ui.main_window - INFO - 选择候选词: 中
+2025-07-31 15:12:02,896 - input_system.tts_engine - INFO - 朗读完成: 中
+2025-07-31 15:12:05,484 - input_system.tts_engine - INFO - 添加语音任务: 请
+2025-07-31 15:12:05,484 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 15:12:05,484 - ui.main_window - INFO - 选择候选词: 请
+2025-07-31 15:12:05,484 - input_system.tts_engine - INFO - 开始朗读: 请
+2025-07-31 15:12:05,487 - input_system.tts_engine - INFO - 朗读完成: 请
+2025-07-31 15:12:20,954 - input_system.tts_engine - INFO - 添加语音任务: 你
+2025-07-31 15:12:20,954 - input_system.tts_engine - INFO - 开始朗读: 你
+2025-07-31 15:12:20,955 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 15:12:20,955 - ui.main_window - INFO - 选择候选词: 你
+2025-07-31 15:12:20,958 - input_system.tts_engine - INFO - 朗读完成: 你
+2025-07-31 15:12:23,036 - input_system.tts_engine - INFO - 添加语音任务: 好
+2025-07-31 15:12:23,037 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 15:12:23,036 - input_system.tts_engine - INFO - 开始朗读: 好
+2025-07-31 15:12:23,037 - ui.main_window - INFO - 选择候选词: 好
+2025-07-31 15:12:23,040 - input_system.tts_engine - INFO - 朗读完成: 好
+2025-07-31 15:12:24,731 - input_system.tts_engine - INFO - 添加语音任务: 中请你好
+2025-07-31 15:12:24,732 - input_system.tts_engine - INFO - 开始朗读: 中请你好
+2025-07-31 15:12:24,732 - ui.main_window - INFO - 朗读按钮TTS结果: True
+2025-07-31 15:12:24,732 - ui.main_window - INFO - 朗读按钮点击，文本: 中请你好
+2025-07-31 15:12:24,735 - input_system.tts_engine - INFO - 朗读完成: 中请你好
+2025-07-31 15:12:26,507 - input_system.tts_engine - INFO - 添加语音任务: 中请你好
+2025-07-31 15:12:26,507 - input_system.tts_engine - INFO - 开始朗读: 中请你好
+2025-07-31 15:12:26,507 - ui.main_window - INFO - 朗读按钮TTS结果: True
+2025-07-31 15:12:26,507 - ui.main_window - INFO - 朗读按钮点击，文本: 中请你好
+2025-07-31 15:12:26,509 - input_system.tts_engine - INFO - 朗读完成: 中请你好
+2025-07-31 15:12:35,620 - input_system.tts_engine - INFO - 添加语音任务: 你好
+2025-07-31 15:12:35,621 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 15:12:35,620 - input_system.tts_engine - INFO - 开始朗读: 你好
+2025-07-31 15:12:35,622 - ui.main_window - INFO - 选择候选词: 你好
+2025-07-31 15:12:35,627 - input_system.tts_engine - INFO - 朗读完成: 你好
+2025-07-31 15:12:44,922 - input_system.tts_engine - INFO - 添加语音任务: 你好
+2025-07-31 15:12:44,923 - input_system.tts_engine - INFO - 开始朗读: 你好
+2025-07-31 15:12:44,923 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 15:12:44,923 - ui.main_window - INFO - 选择候选词: 你好
+2025-07-31 15:12:44,926 - input_system.tts_engine - INFO - 朗读完成: 你好
+2025-07-31 15:12:51,091 - input_system.tts_engine - INFO - 添加语音任务: 我
+2025-07-31 15:12:51,091 - input_system.tts_engine - INFO - 开始朗读: 我
+2025-07-31 15:12:51,091 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 15:12:51,092 - ui.main_window - INFO - 选择候选词: 我
+2025-07-31 15:12:51,094 - input_system.tts_engine - INFO - 朗读完成: 我
+2025-07-31 15:12:54,251 - input_system.tts_engine - INFO - 添加语音任务: 是
+2025-07-31 15:12:54,251 - input_system.tts_engine - INFO - 开始朗读: 是
+2025-07-31 15:12:54,252 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 15:12:54,252 - ui.main_window - INFO - 选择候选词: 是
+2025-07-31 15:12:54,255 - input_system.tts_engine - INFO - 朗读完成: 是
+2025-07-31 15:12:57,492 - input_system.tts_engine - INFO - 添加语音任务: 下
+2025-07-31 15:12:57,493 - input_system.tts_engine - INFO - 开始朗读: 下
+2025-07-31 15:12:57,493 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 15:12:57,494 - ui.main_window - INFO - 选择候选词: 下
+2025-07-31 15:12:57,497 - input_system.tts_engine - INFO - 朗读完成: 下
+2025-07-31 15:13:01,708 - input_system.tts_engine - INFO - 添加语音任务: 天
+2025-07-31 15:13:01,708 - input_system.tts_engine - INFO - 开始朗读: 天
+2025-07-31 15:13:01,708 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 15:13:01,709 - ui.main_window - INFO - 选择候选词: 天
+2025-07-31 15:13:01,711 - input_system.tts_engine - INFO - 朗读完成: 天
+2025-07-31 15:13:04,132 - input_system.tts_engine - INFO - 添加语音任务: 你好我是下天
+2025-07-31 15:13:04,132 - input_system.tts_engine - INFO - 开始朗读: 你好我是下天
+2025-07-31 15:13:04,132 - ui.main_window - INFO - 朗读按钮TTS结果: True
+2025-07-31 15:13:04,133 - ui.main_window - INFO - 朗读按钮点击，文本: 你好我是下天
+2025-07-31 15:13:04,136 - input_system.tts_engine - INFO - 朗读完成: 你好我是下天
+2025-07-31 15:13:09,563 - input_system.tts_engine - INFO - 添加语音任务: 一
+2025-07-31 15:13:09,563 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 15:13:09,563 - input_system.tts_engine - INFO - 开始朗读: 一
+2025-07-31 15:13:09,563 - ui.main_window - INFO - 选择候选词: 一
+2025-07-31 15:13:09,565 - input_system.tts_engine - INFO - 朗读完成: 一
+2025-07-31 15:13:27,580 - input_system.tts_engine - INFO - 添加语音任务: 名
+2025-07-31 15:13:27,580 - input_system.tts_engine - INFO - 开始朗读: 名
+2025-07-31 15:13:27,580 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 15:13:27,581 - ui.main_window - INFO - 选择候选词: 名
+2025-07-31 15:13:27,583 - input_system.tts_engine - INFO - 朗读完成: 名
+2025-07-31 15:14:08,778 - input_system.tts_engine - INFO - 添加语音任务: 乘
+2025-07-31 15:14:08,778 - input_system.tts_engine - INFO - 开始朗读: 乘
+2025-07-31 15:14:08,780 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 15:14:08,780 - ui.main_window - INFO - 选择候选词: 乘
+2025-07-31 15:14:08,784 - input_system.tts_engine - INFO - 朗读完成: 乘
+2025-07-31 15:14:14,747 - input_system.tts_engine - INFO - 添加语音任务: 叙
+2025-07-31 15:14:14,747 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 15:14:14,747 - input_system.tts_engine - INFO - 开始朗读: 叙
+2025-07-31 15:14:14,747 - ui.main_window - INFO - 选择候选词: 叙
+2025-07-31 15:14:14,750 - input_system.tts_engine - INFO - 朗读完成: 叙
+2025-07-31 15:14:32,930 - input_system.tts_engine - INFO - 添加语音任务: 元
+2025-07-31 15:14:32,930 - input_system.tts_engine - INFO - 开始朗读: 元
+2025-07-31 15:14:32,931 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 15:14:32,931 - ui.main_window - INFO - 选择候选词: 元
+2025-07-31 15:14:32,935 - input_system.tts_engine - INFO - 朗读完成: 元
+2025-07-31 15:14:34,730 - input_system.tts_engine - INFO - 添加语音任务: 你好我是下天一名乘叙元
+2025-07-31 15:14:34,730 - input_system.tts_engine - INFO - 开始朗读: 你好我是下天一名乘叙元
+2025-07-31 15:14:34,730 - ui.main_window - INFO - 朗读按钮TTS结果: True
+2025-07-31 15:14:34,730 - ui.main_window - INFO - 朗读按钮点击，文本: 你好我是下天一名乘叙元
+2025-07-31 15:14:34,731 - input_system.tts_engine - INFO - 朗读完成: 你好我是下天一名乘叙元
+2025-07-31 15:14:38,588 - input_system.tts_engine - INFO - 添加语音任务: 你好我是下天一名乘叙元
+2025-07-31 15:14:38,588 - input_system.tts_engine - INFO - 开始朗读: 你好我是下天一名乘叙元
+2025-07-31 15:14:38,589 - ui.main_window - INFO - 朗读按钮TTS结果: True
+2025-07-31 15:14:38,589 - ui.main_window - INFO - 朗读按钮点击，文本: 你好我是下天一名乘叙元
+2025-07-31 15:14:38,593 - input_system.tts_engine - INFO - 朗读完成: 你好我是下天一名乘叙元
+2025-07-31 15:14:43,969 - ui.main_window - INFO - 功能按键点击: 吃饭
+2025-07-31 15:14:43,969 - input_system.tts_engine - INFO - 添加语音任务: 我想吃饭
+2025-07-31 15:14:43,969 - input_system.tts_engine - INFO - 开始朗读: 我想吃饭
+2025-07-31 15:14:43,969 - ui.main_window - INFO - TTS speak结果: True
+2025-07-31 15:14:43,971 - input_system.tts_engine - INFO - 朗读完成: 我想吃饭
+2025-07-31 15:14:45,786 - ui.main_window - INFO - 功能按键点击: 喝水
+2025-07-31 15:14:45,786 - input_system.tts_engine - INFO - 添加语音任务: 我想喝水
+2025-07-31 15:14:45,786 - ui.main_window - INFO - TTS speak结果: True
+2025-07-31 15:14:45,786 - input_system.tts_engine - INFO - 开始朗读: 我想喝水
+2025-07-31 15:14:45,789 - input_system.tts_engine - INFO - 朗读完成: 我想喝水
+2025-07-31 15:14:47,594 - ui.main_window - INFO - 功能按键点击: 散步
+2025-07-31 15:14:47,595 - input_system.tts_engine - INFO - 添加语音任务: 我想散步
+2025-07-31 15:14:47,595 - input_system.tts_engine - INFO - 开始朗读: 我想散步
+2025-07-31 15:14:47,595 - ui.main_window - INFO - TTS speak结果: True
+2025-07-31 15:14:47,598 - input_system.tts_engine - INFO - 朗读完成: 我想散步
+2025-07-31 15:14:50,978 - ui.main_window - INFO - 功能按键点击: 散步
+2025-07-31 15:14:50,978 - input_system.tts_engine - INFO - 添加语音任务: 我想散步
+2025-07-31 15:14:50,978 - ui.main_window - INFO - TTS speak结果: True
+2025-07-31 15:14:50,978 - input_system.tts_engine - INFO - 开始朗读: 我想散步
+2025-07-31 15:14:50,980 - input_system.tts_engine - INFO - 朗读完成: 我想散步
+2025-07-31 15:14:55,164 - ui.main_window - INFO - 通过Escape键退出全屏模式
+2025-07-31 15:14:57,370 - core.mock_camera - INFO - 模拟摄像头已释放
+2025-07-31 15:14:57,370 - core.mock_camera - INFO - 模拟眼动追踪器摄像头已释放
+2025-07-31 15:14:57,370 - core.blink_detector - INFO - 眨眼统计信息已重置
+2025-07-31 15:14:57,381 - main - INFO - EyeTalk 系统正常退出
+2025-07-31 15:14:57,430 - core.mock_camera - INFO - 模拟摄像头已释放
+2025-07-31 15:14:57,431 - core.mock_camera - INFO - 模拟眼动追踪器摄像头已释放
+2025-07-31 15:49:45,767 - main - INFO - EyeTalk 系统启动
+2025-07-31 15:49:45,829 - main - WARNING - 未检测到可用的摄像头设备
+2025-07-31 15:49:45,829 - main - INFO - 启动主窗口界面
+2025-07-31 15:49:46,062 - ui.main_window - INFO - 使用模拟眼动追踪器
+2025-07-31 15:49:46,063 - core.mock_camera - INFO - 模拟摄像头初始化完成，分辨率: 640x480
+2025-07-31 15:49:46,063 - core.mock_camera - INFO - 模拟眼动追踪器初始化完成
+2025-07-31 15:49:46,063 - core.blink_detector - INFO - 眨眼检测器初始化完成
+2025-07-31 15:49:46,063 - core.calibration - INFO - 校准系统初始化完成
+2025-07-31 15:49:46,159 - utils.file_utils - INFO - 成功加载JSON文件: data/enhanced_pinyin_dict.json
+2025-07-31 15:49:46,162 - input_system.pinyin_input - INFO - 拼音输入处理器初始化完成，词典包含 89246 个拼音
+2025-07-31 15:49:46,261 - utils.file_utils - INFO - 成功加载JSON文件: data/enhanced_pinyin_dict.json
+2025-07-31 15:49:46,261 - utils.file_utils - INFO - 成功加载JSON文件: data/single_letter_predictions.json
+2025-07-31 15:49:54,179 - input_system.word_predictor - INFO - THUOCL词汇预测器初始化完成，词频统计包含 122403 个词
+2025-07-31 15:49:54,180 - input_system.tts_engine - INFO - 初始化TTS引擎，平台: Darwin, 驱动: nsss
+2025-07-31 15:49:54,417 - input_system.tts_engine - INFO - 语速设置为: 150
+2025-07-31 15:49:54,417 - input_system.tts_engine - INFO - 音量设置为: 0.8
+2025-07-31 15:49:54,522 - input_system.tts_engine - INFO - 设置语音: Meijia (索引: 93)
+2025-07-31 15:49:54,522 - input_system.tts_engine - INFO - 语音合成工作线程已启动
+2025-07-31 15:49:54,522 - input_system.tts_engine - INFO - TTS引擎初始化成功
+2025-07-31 15:49:54,522 - input_system.tts_engine - INFO - TTS引擎初始化完成
+2025-07-31 15:49:54,538 - ui.calibration_ui - INFO - 校准界面初始化完成
+2025-07-31 15:49:54,538 - ui.main_window - INFO - 核心组件初始化完成
+2025-07-31 15:49:54,556 - ui.main_window - INFO - 1920*1080分辨率适配主窗口初始化完成
+2025-07-31 15:49:56,451 - ui.main_window - INFO - 启动全屏模式
+2025-07-31 15:49:58,731 - input_system.tts_engine - INFO - 添加语音任务: 就
+2025-07-31 15:49:58,731 - input_system.tts_engine - INFO - 开始朗读: 就
+2025-07-31 15:49:58,732 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 15:49:58,733 - ui.main_window - INFO - 选择候选词: 就
+2025-07-31 15:49:58,750 - input_system.tts_engine - INFO - 朗读完成: 就
+2025-07-31 15:50:00,466 - input_system.tts_engine - INFO - 添加语音任务: 请
+2025-07-31 15:50:00,466 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 15:50:00,466 - input_system.tts_engine - INFO - 开始朗读: 请
+2025-07-31 15:50:00,466 - ui.main_window - INFO - 选择候选词: 请
+2025-07-31 15:50:00,468 - input_system.tts_engine - INFO - 朗读完成: 请
+2025-07-31 15:50:01,883 - input_system.tts_engine - INFO - 添加语音任务: 不
+2025-07-31 15:50:01,883 - input_system.tts_engine - INFO - 开始朗读: 不
+2025-07-31 15:50:01,883 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 15:50:01,884 - ui.main_window - INFO - 选择候选词: 不
+2025-07-31 15:50:01,886 - input_system.tts_engine - INFO - 朗读完成: 不
+2025-07-31 15:50:03,314 - input_system.tts_engine - INFO - 添加语音任务: 跑
+2025-07-31 15:50:03,314 - input_system.tts_engine - INFO - 开始朗读: 跑
+2025-07-31 15:50:03,314 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 15:50:03,315 - ui.main_window - INFO - 选择候选词: 跑
+2025-07-31 15:50:03,316 - input_system.tts_engine - INFO - 朗读完成: 跑
+2025-07-31 15:50:05,082 - input_system.tts_engine - INFO - 添加语音任务: 地
+2025-07-31 15:50:05,082 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 15:50:05,082 - input_system.tts_engine - INFO - 开始朗读: 地
+2025-07-31 15:50:05,082 - ui.main_window - INFO - 选择候选词: 地
+2025-07-31 15:50:05,085 - input_system.tts_engine - INFO - 朗读完成: 地
+2025-07-31 15:50:06,178 - ui.main_window - INFO - 功能按键点击: 喝水
+2025-07-31 15:50:06,179 - input_system.tts_engine - INFO - 添加语音任务: 我想喝水
+2025-07-31 15:50:06,179 - ui.main_window - INFO - TTS speak结果: True
+2025-07-31 15:50:06,179 - input_system.tts_engine - INFO - 开始朗读: 我想喝水
+2025-07-31 15:50:06,183 - input_system.tts_engine - INFO - 朗读完成: 我想喝水
+2025-07-31 15:50:07,523 - ui.main_window - INFO - 功能按键点击: 吃饭
+2025-07-31 15:50:07,523 - input_system.tts_engine - INFO - 添加语音任务: 我想吃饭
+2025-07-31 15:50:07,524 - ui.main_window - INFO - TTS speak结果: True
+2025-07-31 15:50:07,523 - input_system.tts_engine - INFO - 开始朗读: 我想吃饭
+2025-07-31 15:50:07,528 - input_system.tts_engine - INFO - 朗读完成: 我想吃饭
+2025-07-31 15:50:08,618 - ui.main_window - INFO - 功能按键点击: 散步
+2025-07-31 15:50:08,618 - input_system.tts_engine - INFO - 添加语音任务: 我想散步
+2025-07-31 15:50:08,618 - input_system.tts_engine - INFO - 开始朗读: 我想散步
+2025-07-31 15:50:08,619 - ui.main_window - INFO - TTS speak结果: True
+2025-07-31 15:50:08,631 - input_system.tts_engine - INFO - 朗读完成: 我想散步
+2025-07-31 15:50:11,483 - ui.main_window - INFO - 功能按键点击: 散步
+2025-07-31 15:50:11,484 - input_system.tts_engine - INFO - 添加语音任务: 我想散步
+2025-07-31 15:50:11,484 - input_system.tts_engine - INFO - 开始朗读: 我想散步
+2025-07-31 15:50:11,484 - ui.main_window - INFO - TTS speak结果: True
+2025-07-31 15:50:11,488 - input_system.tts_engine - INFO - 朗读完成: 我想散步
+2025-07-31 15:50:14,538 - ui.main_window - INFO - 功能按键点击: 散步
+2025-07-31 15:50:14,538 - input_system.tts_engine - INFO - 添加语音任务: 我想散步
+2025-07-31 15:50:14,538 - input_system.tts_engine - INFO - 开始朗读: 我想散步
+2025-07-31 15:50:14,539 - ui.main_window - INFO - TTS speak结果: True
+2025-07-31 15:50:14,542 - input_system.tts_engine - INFO - 朗读完成: 我想散步
+2025-07-31 15:50:15,186 - ui.main_window - INFO - 厕所功能点击: 厕所
+2025-07-31 15:50:15,186 - input_system.tts_engine - INFO - 添加语音任务: 我想上厕所
+2025-07-31 15:50:15,187 - ui.main_window - INFO - TTS speak结果: True
+2025-07-31 15:50:15,186 - input_system.tts_engine - INFO - 开始朗读: 我想上厕所
+2025-07-31 15:50:15,190 - input_system.tts_engine - INFO - 朗读完成: 我想上厕所
+2025-07-31 15:50:17,802 - ui.main_window - INFO - 功能按键点击: 散步
+2025-07-31 15:50:17,802 - input_system.tts_engine - INFO - 添加语音任务: 我想散步
+2025-07-31 15:50:17,803 - ui.main_window - INFO - TTS speak结果: True
+2025-07-31 15:50:17,802 - input_system.tts_engine - INFO - 开始朗读: 我想散步
+2025-07-31 15:50:17,806 - input_system.tts_engine - INFO - 朗读完成: 我想散步
+2025-07-31 15:50:19,370 - ui.main_window - INFO - 功能按键点击: 喝水
+2025-07-31 15:50:19,370 - input_system.tts_engine - INFO - 添加语音任务: 我想喝水
+2025-07-31 15:50:19,371 - input_system.tts_engine - INFO - 开始朗读: 我想喝水
+2025-07-31 15:50:19,371 - ui.main_window - INFO - TTS speak结果: True
+2025-07-31 15:50:19,375 - input_system.tts_engine - INFO - 朗读完成: 我想喝水
+2025-07-31 15:50:20,097 - ui.main_window - INFO - 功能按键点击: 吃饭
+2025-07-31 15:50:20,098 - input_system.tts_engine - INFO - 添加语音任务: 我想吃饭
+2025-07-31 15:50:20,098 - ui.main_window - INFO - TTS speak结果: True
+2025-07-31 15:50:20,098 - input_system.tts_engine - INFO - 开始朗读: 我想吃饭
+2025-07-31 15:50:20,101 - input_system.tts_engine - INFO - 朗读完成: 我想吃饭
+2025-07-31 15:50:22,437 - ui.main_window - INFO - 通过Escape键退出全屏模式
+2025-07-31 15:50:35,432 - main - INFO - EyeTalk 系统启动
+2025-07-31 15:50:35,468 - main - WARNING - 未检测到可用的摄像头设备
+2025-07-31 15:50:35,468 - main - INFO - 启动主窗口界面
+2025-07-31 15:50:35,626 - ui.main_window - INFO - 使用模拟眼动追踪器
+2025-07-31 15:50:35,626 - core.mock_camera - INFO - 模拟摄像头初始化完成，分辨率: 640x480
+2025-07-31 15:50:35,626 - core.mock_camera - INFO - 模拟眼动追踪器初始化完成
+2025-07-31 15:50:35,626 - core.blink_detector - INFO - 眨眼检测器初始化完成
+2025-07-31 15:50:35,626 - core.calibration - INFO - 校准系统初始化完成
+2025-07-31 15:50:35,700 - utils.file_utils - INFO - 成功加载JSON文件: data/enhanced_pinyin_dict.json
+2025-07-31 15:50:35,703 - input_system.pinyin_input - INFO - 拼音输入处理器初始化完成，词典包含 89246 个拼音
+2025-07-31 15:50:35,786 - utils.file_utils - INFO - 成功加载JSON文件: data/enhanced_pinyin_dict.json
+2025-07-31 15:50:35,787 - utils.file_utils - INFO - 成功加载JSON文件: data/single_letter_predictions.json
+2025-07-31 15:50:43,674 - input_system.word_predictor - INFO - THUOCL词汇预测器初始化完成，词频统计包含 122403 个词
+2025-07-31 15:50:43,674 - input_system.tts_engine - INFO - 初始化TTS引擎，平台: Darwin, 驱动: nsss
+2025-07-31 15:50:43,879 - input_system.tts_engine - INFO - 语速设置为: 150
+2025-07-31 15:50:43,880 - input_system.tts_engine - INFO - 音量设置为: 0.8
+2025-07-31 15:50:43,988 - input_system.tts_engine - INFO - 设置语音: Meijia (索引: 93)
+2025-07-31 15:50:43,989 - input_system.tts_engine - INFO - 语音合成工作线程已启动
+2025-07-31 15:50:43,989 - input_system.tts_engine - INFO - TTS引擎初始化成功
+2025-07-31 15:50:43,989 - input_system.tts_engine - INFO - TTS引擎初始化完成
+2025-07-31 15:50:44,002 - ui.calibration_ui - INFO - 校准界面初始化完成
+2025-07-31 15:50:44,002 - ui.main_window - INFO - 核心组件初始化完成
+2025-07-31 15:50:44,015 - ui.main_window - INFO - 1920*1080分辨率适配主窗口初始化完成
+2025-07-31 15:50:45,814 - ui.main_window - INFO - 启动全屏模式
+2025-07-31 15:50:47,930 - ui.main_window - INFO - 功能按键点击: 吃饭
+2025-07-31 15:50:47,930 - input_system.tts_engine - INFO - 添加语音任务: 我想吃饭
+2025-07-31 15:50:47,931 - input_system.tts_engine - INFO - 开始朗读: 我想吃饭
+2025-07-31 15:50:47,931 - ui.main_window - INFO - TTS speak结果: True
+2025-07-31 15:50:47,947 - input_system.tts_engine - INFO - 朗读完成: 我想吃饭
+2025-07-31 15:50:50,371 - ui.main_window - INFO - 功能按键点击: 喝水
+2025-07-31 15:50:50,371 - input_system.tts_engine - INFO - 添加语音任务: 我想喝水
+2025-07-31 15:50:50,371 - ui.main_window - INFO - TTS speak结果: True
+2025-07-31 15:50:50,371 - input_system.tts_engine - INFO - 开始朗读: 我想喝水
+2025-07-31 15:50:50,376 - input_system.tts_engine - INFO - 朗读完成: 我想喝水
+2025-07-31 15:50:52,258 - ui.main_window - INFO - 功能按键点击: 散步
+2025-07-31 15:50:52,258 - input_system.tts_engine - INFO - 添加语音任务: 我想散步
+2025-07-31 15:50:52,259 - ui.main_window - INFO - TTS speak结果: True
+2025-07-31 15:50:52,258 - input_system.tts_engine - INFO - 开始朗读: 我想散步
+2025-07-31 15:50:52,261 - input_system.tts_engine - INFO - 朗读完成: 我想散步
+2025-07-31 15:50:53,978 - ui.main_window - INFO - 厕所功能点击: 厕所
+2025-07-31 15:50:53,978 - input_system.tts_engine - INFO - 添加语音任务: 我想上厕所
+2025-07-31 15:50:53,978 - ui.main_window - INFO - TTS speak结果: True
+2025-07-31 15:50:53,978 - input_system.tts_engine - INFO - 开始朗读: 我想上厕所
+2025-07-31 15:50:53,981 - input_system.tts_engine - INFO - 朗读完成: 我想上厕所
+2025-07-31 15:50:59,265 - ui.main_window - INFO - 厕所功能点击: 厕所
+2025-07-31 15:50:59,266 - input_system.tts_engine - INFO - 添加语音任务: 我想上厕所
+2025-07-31 15:50:59,266 - ui.main_window - INFO - TTS speak结果: True
+2025-07-31 15:50:59,266 - input_system.tts_engine - INFO - 开始朗读: 我想上厕所
+2025-07-31 15:50:59,269 - input_system.tts_engine - INFO - 朗读完成: 我想上厕所
+2025-07-31 15:51:01,882 - ui.main_window - INFO - 功能按键点击: 散步
+2025-07-31 15:51:01,882 - input_system.tts_engine - INFO - 添加语音任务: 我想散步
+2025-07-31 15:51:01,883 - input_system.tts_engine - INFO - 开始朗读: 我想散步
+2025-07-31 15:51:01,883 - ui.main_window - INFO - TTS speak结果: True
+2025-07-31 15:51:01,886 - input_system.tts_engine - INFO - 朗读完成: 我想散步
+2025-07-31 15:51:04,026 - ui.main_window - INFO - 功能按键点击: 喝水
+2025-07-31 15:51:04,026 - input_system.tts_engine - INFO - 添加语音任务: 我想喝水
+2025-07-31 15:51:04,027 - ui.main_window - INFO - TTS speak结果: True
+2025-07-31 15:51:04,026 - input_system.tts_engine - INFO - 开始朗读: 我想喝水
+2025-07-31 15:51:04,030 - input_system.tts_engine - INFO - 朗读完成: 我想喝水
+2025-07-31 15:51:05,354 - ui.main_window - INFO - 功能按键点击: 吃饭
+2025-07-31 15:51:05,355 - input_system.tts_engine - INFO - 添加语音任务: 我想吃饭
+2025-07-31 15:51:05,355 - ui.main_window - INFO - TTS speak结果: True
+2025-07-31 15:51:05,355 - input_system.tts_engine - INFO - 开始朗读: 我想吃饭
+2025-07-31 15:51:05,359 - input_system.tts_engine - INFO - 朗读完成: 我想吃饭
+2025-07-31 15:51:06,672 - ui.main_window - INFO - 通过Escape键退出全屏模式
+2025-07-31 15:51:10,250 - core.mock_camera - INFO - 模拟摄像头已释放
+2025-07-31 15:51:10,252 - core.mock_camera - INFO - 模拟眼动追踪器摄像头已释放
+2025-07-31 15:51:10,252 - core.blink_detector - INFO - 眨眼统计信息已重置
+2025-07-31 15:51:10,268 - main - INFO - EyeTalk 系统正常退出
+2025-07-31 15:51:10,322 - core.mock_camera - INFO - 模拟摄像头已释放
+2025-07-31 15:51:10,322 - core.mock_camera - INFO - 模拟眼动追踪器摄像头已释放
