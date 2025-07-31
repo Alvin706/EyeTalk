@@ -202,7 +202,7 @@ class PinyinKeyboard:
         if self.on_key_press:
             self.on_key_press(char.lower())
         
-        logger.debug(f"按键点击: {char}")
+        logger.info(f"按键点击: {char}")
     
     def on_special_key_clicked(self, key_name: str):
         """处理特殊按键点击"""
@@ -226,7 +226,7 @@ class PinyinKeyboard:
         if self.on_key_press:
             self.on_key_press(key_name)
         
-        logger.debug(f"特殊按键点击: {key_name}")
+        logger.info(f"特殊按键点击: {key_name}")
     
     def update_input_display(self):
         """更新输入显示"""

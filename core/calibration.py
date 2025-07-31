@@ -101,7 +101,7 @@ class CalibrationSystem:
             screen_points.append((screen_x, screen_y))
         
         self.calibration_data["calibration_points"] = screen_points
-        logger.debug(f"计算得到校准点坐标: {screen_points}")
+        logger.info(f"计算得到校准点坐标: {screen_points}")
     
     def get_current_calibration_point(self) -> Optional[Tuple[int, int]]:
         """

@@ -9,14 +9,16 @@ from tkinter import ttk, messagebox
 import sys
 import os
 from typing import Optional, Dict, Any, Tuple
+import time # Added for gaze interaction timing
 
 # 添加项目根目录到Python路径
 sys.path.append(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
-from config.settings import UI_CONFIG, EYE_TRACKING_CONFIG, PATHS
+from config.settings import UI_CONFIG, EYE_TRACKING_CONFIG, GAZE_CONFIG, PATHS
 from core.eye_tracker import EyeTracker
 from core.blink_detector import BlinkDetector
 from core.calibration import CalibrationSystem
+from core.mock_camera import MockEyeTracker
 from input_system.pinyin_input import PinyinInputProcessor
 from input_system.word_predictor import WordPredictor
 from input_system.tts_engine import TTSEngine
@@ -113,23 +115,76 @@ class ExactLayoutWindow:
         try:
             if success:
                 logger.info("校准完成")
-                messagebox.showinfo("校准完成", "眼动追踪校准已完成！")
+                # 移除消息框，避免干扰界面恢复
+                # messagebox.showinfo("校准完成", "眼动追踪校准已完成！")
             else:
                 logger.warning("校准失败")
-                messagebox.showwarning("校准失败", "眼动追踪校准失败，请重试。")
+                # 移除消息框，避免干扰界面恢复
+                # messagebox.showwarning("校准失败", "眼动追踪校准失败，请重试。")
+                
+            # 重启系统以确保界面状态正确
+            logger.info("校准完成，准备重启系统")
+            self._restart_system()
+            
         except Exception as e:
             logger.error(f"校准完成回调处理失败: {e}")
+            # 即使出错也要尝试重启
+            try:
+                self._restart_system()
+            except Exception as e2:
+                logger.error(f"重启系统也失败: {e2}")
+    
+    def _restart_system(self):
+        """重启系统"""
+        try:
+            import subprocess
+            import sys
+            import os
+            
+            logger.info("正在重启系统...")
+            
+            # 获取当前Python解释器路径
+            python_executable = sys.executable
+            
+            # 获取当前脚本路径
+            script_path = os.path.abspath(sys.argv[0])
+            
+            # 构建重启命令
+            if os.name == 'nt':  # Windows
+                restart_cmd = [python_executable, script_path]
+            else:  # macOS/Linux
+                restart_cmd = [python_executable, script_path]
+            
+            # 启动新进程
+            subprocess.Popen(restart_cmd)
+            
+            # 退出当前进程
+            os._exit(0)
+            
+        except Exception as e:
+            logger.error(f"重启系统失败: {e}")
+            # 如果重启失败，至少退出当前窗口
+            try:
+                self.root.quit()
+            except:
+                pass
     
     def init_core_components(self):
         """初始化核心组件"""
         try:
             # 眼动追踪相关
-            self.eye_tracker = EyeTracker()
-            # 初始化摄像头
             if self.camera_available:
+                self.eye_tracker = EyeTracker()
+                # 初始化摄像头
                 camera_success = self.eye_tracker.initialize_camera()
                 if not camera_success:
-                    logger.warning("摄像头初始化失败，注视交互功能可能无法正常工作")
+                    logger.warning("摄像头初始化失败，使用模拟眼动追踪器")
+                    self.eye_tracker = MockEyeTracker()
+                    self.camera_available = False
+            else:
+                logger.info("使用模拟眼动追踪器")
+                self.eye_tracker = MockEyeTracker()
+            
             self.blink_detector = BlinkDetector()
             self.calibration_system = CalibrationSystem()
             
@@ -680,9 +735,32 @@ class ExactLayoutWindow:
     def start_calibration(self):
         """启动校准功能"""
         try:
+            # 检查校准界面是否已经显示
+            if self.calibration_ui.is_calibration_visible():
+                logger.info("校准界面已显示，忽略重复启动")
+                return
+            
+            # 启动校准系统
+            screen_width = self.root.winfo_screenwidth()
+            screen_height = self.root.winfo_screenheight()
+            
+            calibration_started = self.calibration_system.start_calibration(screen_width, screen_height)
+            
+            if not calibration_started:
+                logger.error("校准系统启动失败")
+                messagebox.showerror("校准错误", "校准系统启动失败")
+                return
+            
             # 显示校准界面
             self.calibration_ui.show_calibration()
+            
+            # 确保注视交互正在运行
+            if not self.is_running:
+                self.is_running = True
+                self.schedule_gaze_update()
+            
             logger.info("校准功能已启动")
+            
         except Exception as e:
             logger.error(f"校准启动失败: {e}")
             messagebox.showerror("校准错误", f"校准启动失败: {e}")
@@ -712,19 +790,58 @@ class ExactLayoutWindow:
     def restore_main_interface(self):
         """恢复主界面"""
         try:
-            # 重新创建主界面布局
-            self.create_exact_layout()
+            logger.info("开始恢复主界面")
             
-            # 重新绑定事件
-            self.bind_events()
+            # 停止注视交互
+            self.is_running = False
             
-            # 重新启动注视交互
-            if self.is_running:
+            # 检查是否有现有的主界面组件
+            existing_widgets = []
+            for widget in self.root.winfo_children():
+                if widget != self.calibration_ui.calibration_frame:
+                    existing_widgets.append(widget)
+            
+            if existing_widgets:
+                # 如果有现有组件，尝试重新显示它们
+                logger.info("重新显示现有界面组件")
+                for widget in existing_widgets:
+                    try:
+                        widget.pack()
+                    except Exception as e:
+                        logger.warning(f"重新显示组件失败: {e}")
+                        widget.destroy()
+                
+                # 重新绑定事件
+                self.bind_events()
+                
+                # 重新启动注视交互
+                self.is_running = True
                 self.schedule_gaze_update()
-            
-            logger.info("主界面已恢复")
+                
+                # 确保全屏模式
+                self.root.attributes('-fullscreen', True)
+                
+                # 强制更新界面
+                self.root.update()
+                
+                # 恢复输入状态
+                self.update_input_display()
+                self.update_candidates()
+                self.update_output_display()
+                
+                logger.info("主界面已恢复（使用现有组件）")
+            else:
+                # 如果没有现有组件，重新创建
+                logger.info("重新创建主界面")
+                self.recreate_main_interface()
+                
         except Exception as e:
             logger.error(f"恢复主界面失败: {e}")
+            # 如果恢复失败，尝试重新创建
+            try:
+                self.recreate_main_interface()
+            except Exception as e2:
+                logger.error(f"重新创建主界面也失败: {e2}")
     
     def recreate_main_interface(self):
         """重新创建主界面"""
@@ -732,9 +849,10 @@ class ExactLayoutWindow:
             # 停止注视交互
             self.is_running = False
             
-            # 清除所有现有组件
+            # 清除所有现有组件（除了校准界面）
             for widget in self.root.winfo_children():
-                widget.destroy()
+                if widget != self.calibration_ui.calibration_frame:
+                    widget.destroy()
             
             # 重新创建主界面布局
             self.create_exact_layout()
@@ -749,6 +867,14 @@ class ExactLayoutWindow:
             # 重新进入全屏模式
             self.root.attributes('-fullscreen', True)
             
+            # 强制更新界面
+            self.root.update()
+            
+            # 恢复输入状态
+            self.update_input_display()
+            self.update_candidates()
+            self.update_output_display()
+            
             logger.info("主界面已重新创建")
         except Exception as e:
             logger.error(f"重新创建主界面失败: {e}")
@@ -761,74 +887,80 @@ class ExactLayoutWindow:
                 logger.error(f"简单恢复也失败: {e2}")
     
     def update_gaze_interaction(self):
-        """更新注视交互 - 暂时禁用以避免错误影响输入功能"""
-        # 暂时完全禁用注视交互，专注于修复输入问题
-        return
-        
-        # 原始代码暂时注释掉
-        # try:
-        #     if not self.is_running:
-        #         return
-        #     
-        #     # 获取摄像头帧
-        #     frame = self.eye_tracker.capture_frame()
-        #     if frame is None:
-        #         return
-        #     
-        #     # 处理帧并获取注视点
-        #     result = self.eye_tracker.process_frame(frame)
-        #     if not result["success"] or result["gaze_point"] is None:
-        #         return
-        #     
-        #     gaze_point = result["gaze_point"]
-        #     self.current_gaze_point = gaze_point
-        #     
-        #     # 简化注视交互，避免错误影响输入功能
-        #     # 暂时注释掉候选词面板的注视交互，专注于修复输入问题
-        #     # if hasattr(self, 'candidate_panel') and hasattr(self.candidate_panel, 'is_panel_visible'):
-        #     #     if self.candidate_panel.is_panel_visible():
-        #     #         result = self.candidate_panel.update_gaze_interaction(gaze_point)
-        #     #         if result:
-        #     #             word, index = result
-        #     #             self.on_candidate_click(index)
-        #     
-        #     # 检查键盘按钮的注视交互
-        #     self.update_keyboard_gaze_interaction(gaze_point)
-        #     
-        # except Exception as e:
-        #     # 降低错误日志频率，避免日志刷屏
-        #     pass
+        """更新注视交互"""
+        try:
+            if not self.is_running:
+                return
+            
+            # 检查摄像头是否可用
+            if not self.camera_available or not self.eye_tracker.is_camera_open:
+                return
+            
+            # 获取摄像头帧
+            frame = self.eye_tracker.capture_frame()
+            if frame is None:
+                return
+            
+            # 处理帧并获取注视点
+            result = self.eye_tracker.process_frame(frame)
+            if not result["success"] or result["gaze_point"] is None:
+                return
+            
+            gaze_point = result["gaze_point"]
+            self.current_gaze_point = gaze_point
+            
+            # 如果正在校准，更新校准进度
+            if self.calibration_ui.is_calibration_visible():
+                calibration_result = self.calibration_system.update_calibration(gaze_point)
+                self.calibration_ui.update_calibration_progress(calibration_result)
+                return
+            
+            # 应用校准变换（如果已校准）
+            if self.calibration_system.is_calibrated():
+                calibrated_gaze = self.calibration_system.apply_calibration(gaze_point)
+            else:
+                calibrated_gaze = gaze_point
+            
+            # 更新键盘注视交互
+            self.update_keyboard_gaze_interaction(calibrated_gaze)
+            
+        except Exception as e:
+            logger.error(f"注视交互更新失败: {e}")
+            # 如果出错，暂时禁用注视交互
+            self.is_running = False
     
     def update_keyboard_gaze_interaction(self, gaze_point: Tuple[int, int]):
-        """更新键盘按钮的注视交互 - 暂时简化"""
-        # 暂时简化注视交互，专注于修复输入问题
-        return
-        
-        # 原始代码暂时注释掉
-        # try:
-        #     # 检查哪个键盘按钮被注视
-        #     hovered_key = None
-        #     for key, button in self.keyboard_buttons.items():
-        #         if self.is_point_in_button(gaze_point, button):
-        #             hovered_key = key
-        #             break
-        #     
-        #     # 更新按钮外观
-        #     if hasattr(self, 'current_hovered_key'):
-        #         if self.current_hovered_key != hovered_key:
-        #             # 重置之前按钮的外观
-        #             if self.current_hovered_key in self.keyboard_buttons:
-        #                 self.reset_keyboard_button_appearance(self.current_hovered_key)
-        #     
-        #     if hovered_key:
-        #         # 设置当前按钮为注视锁定状态
-        #         self.set_keyboard_button_gaze_locked(hovered_key)
-        #         self.current_hovered_key = hovered_key
-        #     else:
-        #         self.current_hovered_key = None
-        #         
-        # except Exception as e:
-        #     logger.error(f"键盘注视交互更新失败: {e}")
+        """更新键盘按钮的注视交互"""
+        try:
+            if not hasattr(self, 'keyboard_buttons'):
+                return
+            
+            # 检查注视点是否在某个按钮上
+            for key, button in self.keyboard_buttons.items():
+                if self.is_point_in_button(gaze_point, button):
+                    # 如果注视点在这个按钮上
+                    if not hasattr(button, '_gaze_locked') or not button._gaze_locked:
+                        # 开始注视计时
+                        button._gaze_start_time = time.time()
+                        button._gaze_locked = True
+                        self.set_keyboard_button_gaze_locked(key)
+                    
+                    # 检查是否达到注视时间阈值
+                    dwell_time = GAZE_CONFIG["dwell_time"]
+                    if time.time() - button._gaze_start_time >= dwell_time:
+                        # 触发按钮点击
+                        self.on_key_click(key)
+                        # 重置注视状态
+                        button._gaze_locked = False
+                        self.reset_keyboard_button_appearance(key)
+                else:
+                    # 如果注视点不在这个按钮上，重置状态
+                    if hasattr(button, '_gaze_locked') and button._gaze_locked:
+                        button._gaze_locked = False
+                        self.reset_keyboard_button_appearance(key)
+                        
+        except Exception as e:
+            logger.error(f"键盘注视交互更新失败: {e}")
     
     def is_point_in_button(self, point: Tuple[int, int], button: tk.Button) -> bool:
         """检查点是否在按钮内"""
@@ -872,10 +1004,29 @@ class ExactLayoutWindow:
         """处理窗口关闭事件"""
         try:
             if self.is_running:
-                self.eye_tracker.stop()
+                self.is_running = False
+                
+                # 停止眼动追踪器
+                if hasattr(self.eye_tracker, 'release_camera'):
+                    self.eye_tracker.release_camera()
+                elif hasattr(self.eye_tracker, 'stop'):
+                    self.eye_tracker.stop()
+                
+                # 停止TTS引擎
+                if hasattr(self, 'tts_engine'):
+                    self.tts_engine.stop_speaking()
+                
+                # 停止眨眼检测器
+                if hasattr(self, 'blink_detector'):
+                    self.blink_detector.reset_statistics()
+                
             self.root.destroy()
         except Exception as e:
             logger.error(f"关闭窗口时出错: {e}")
+            try:
+                self.root.destroy()
+            except:
+                pass
     
     def run(self):
         """运行主程序"""

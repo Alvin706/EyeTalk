@@ -848,9 +848,12 @@ class WordPredictor:
             self.context_words.pop(0)
         
         # 保存用户历史
-        self._save_user_history()
-        
-        logger.debug(f"记录用户选择: {word} ({pinyin})")
+        try:
+            # 保存用户历史数据
+            self._save_user_history()
+            logger.info("用户历史数据保存成功")
+        except Exception as e:
+            logger.error(f"保存用户历史数据失败: {e}")
     
     def get_word_suggestions(self, partial_input: str) -> List[str]:
         """
@@ -877,7 +880,7 @@ class WordPredictor:
     def clear_context(self):
         """清空上下文"""
         self.context_words.clear()
-        logger.debug("上下文已清空")
+        logger.info("上下文已清空")
     
     def get_prediction_statistics(self) -> Dict[str, Any]:
         """

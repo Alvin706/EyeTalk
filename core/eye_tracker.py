@@ -9,7 +9,7 @@ import numpy as np
 from typing import Optional, Tuple, List, Dict, Any
 import time
 
-from config.settings import EYE_TRACKING_CONFIG, CAMERA_CONFIG, DEBUG_CONFIG
+from config.settings import EYE_TRACKING_CONFIG, CAMERA_CONFIG
 from utils.logger import get_logger
 from utils.math_utils import calculate_ear, smooth_point, calculate_gaze_direction
 
@@ -90,6 +90,14 @@ class EyeTracker:
         except Exception as e:
             logger.error(f"摄像头初始化失败: {e}")
             return False
+    
+    def stop(self):
+        """停止眼动追踪器"""
+        try:
+            self.release_camera()
+            logger.info("眼动追踪器已停止")
+        except Exception as e:
+            logger.error(f"停止眼动追踪器失败: {e}")
     
     def release_camera(self):
         """释放摄像头资源"""
@@ -247,30 +255,27 @@ class EyeTracker:
         """
         debug_frame = frame.copy()
         
-        if DEBUG_CONFIG["show_landmarks"]:
-            # 绘制眼部关键点
-            for point in eye_info["left_eye_points"]:
-                cv2.circle(debug_frame, point, 2, (0, 255, 0), -1)
-            for point in eye_info["right_eye_points"]:
-                cv2.circle(debug_frame, point, 2, (0, 255, 0), -1)
-            
-            # 绘制眼部中心点
-            cv2.circle(debug_frame, eye_info["left_eye_center"], 3, (255, 0, 0), -1)
-            cv2.circle(debug_frame, eye_info["right_eye_center"], 3, (255, 0, 0), -1)
-            
-            # 绘制鼻尖
-            cv2.circle(debug_frame, eye_info["nose_tip"], 3, (0, 0, 255), -1)
+        # 绘制眼部关键点
+        for point in eye_info["left_eye_points"]:
+            cv2.circle(debug_frame, point, 2, (0, 255, 0), -1)
+        for point in eye_info["right_eye_points"]:
+            cv2.circle(debug_frame, point, 2, (0, 255, 0), -1)
         
-        if DEBUG_CONFIG["show_gaze_point"]:
-            # 绘制注视点
-            cv2.circle(debug_frame, gaze_point, 5, (255, 255, 0), -1)
-            cv2.putText(debug_frame, f"Gaze: {gaze_point}", 
-                       (10, 30), cv2.FONT_HERSHEY_SIMPLEX, 0.7, (255, 255, 0), 2)
+        # 绘制眼部中心点
+        cv2.circle(debug_frame, eye_info["left_eye_center"], 3, (255, 0, 0), -1)
+        cv2.circle(debug_frame, eye_info["right_eye_center"], 3, (255, 0, 0), -1)
         
-        if DEBUG_CONFIG["show_fps"]:
-            # 显示FPS
-            cv2.putText(debug_frame, f"FPS: {self.fps:.1f}", 
-                       (10, 60), cv2.FONT_HERSHEY_SIMPLEX, 0.7, (0, 255, 0), 2)
+        # 绘制鼻尖
+        cv2.circle(debug_frame, eye_info["nose_tip"], 3, (0, 0, 255), -1)
+        
+        # 绘制注视点
+        cv2.circle(debug_frame, gaze_point, 5, (255, 255, 0), -1)
+        cv2.putText(debug_frame, f"Gaze: {gaze_point}", 
+                   (10, 30), cv2.FONT_HERSHEY_SIMPLEX, 0.7, (255, 255, 0), 2)
+        
+        # 显示FPS
+        cv2.putText(debug_frame, f"FPS: {self.fps:.1f}", 
+                   (10, 60), cv2.FONT_HERSHEY_SIMPLEX, 0.7, (0, 255, 0), 2)
         
         return debug_frame
     

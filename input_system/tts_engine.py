@@ -101,26 +101,21 @@ class TTSEngine:
             logger.error(f"TTS引擎初始化异常: {e}")
             self.engine = None
     
-    def set_rate(self, rate: int):
+    def set_rate(self, rate: float):
         """设置语速"""
-        if self.engine:
-            try:
-                self.engine.setProperty('rate', rate)
-                self.rate = rate
-                logger.debug(f"语速设置为: {rate}")
-            except Exception as e:
-                logger.error(f"设置语速失败: {e}")
+        try:
+            self.engine.setProperty('rate', rate)
+            logger.info(f"语速设置为: {rate}")
+        except Exception as e:
+            logger.error(f"设置语速失败: {e}")
     
     def set_volume(self, volume: float):
         """设置音量"""
-        if self.engine:
-            try:
-                volume = max(0.0, min(1.0, volume))
-                self.engine.setProperty('volume', volume)
-                self.volume = volume
-                logger.debug(f"音量设置为: {volume}")
-            except Exception as e:
-                logger.error(f"设置音量失败: {e}")
+        try:
+            self.engine.setProperty('volume', volume)
+            logger.info(f"音量设置为: {volume}")
+        except Exception as e:
+            logger.error(f"设置音量失败: {e}")
     
     def set_voice(self, voice_index: int):
         """设置语音"""
@@ -158,19 +153,19 @@ class TTSEngine:
                 logger.error(f"设置语音失败: {e}")
     
     def start_worker_thread(self):
-        """启动工作线程"""
-        if self.worker_thread is None or not self.worker_thread.is_alive():
+        """启动语音合成工作线程"""
+        if not self.worker_thread or not self.worker_thread.is_alive():
             self.is_running = True
             self.worker_thread = threading.Thread(target=self._worker_loop, daemon=True)
             self.worker_thread.start()
-            logger.debug("语音合成工作线程已启动")
+            logger.info("语音合成工作线程已启动")
     
     def stop_worker_thread(self):
-        """停止工作线程"""
+        """停止语音合成工作线程"""
         self.is_running = False
         if self.worker_thread and self.worker_thread.is_alive():
-            self.worker_thread.join(timeout=2.0)
-            logger.debug("语音合成工作线程已停止")
+            self.worker_thread.join(timeout=1.0)
+            logger.info("语音合成工作线程已停止")
     
     def _worker_loop(self):
         """工作线程主循环"""
@@ -207,7 +202,7 @@ class TTSEngine:
         
         try:
             self.speech_queue.put((text, 0))
-            logger.debug(f"添加语音任务: {text}")
+            logger.info(f"添加语音任务: {text}")
             return True
                 
         except Exception as e:
@@ -267,7 +262,7 @@ class TTSEngine:
             self.status = TTSStatus.IDLE
             self.successful_speeches += 1
             
-            logger.debug(f"朗读完成: {text}")
+            logger.info(f"朗读完成: {text}")
             return True
             
         except Exception as e:
@@ -314,7 +309,7 @@ class TTSEngine:
             try:
                 self.engine.stop()
                 self.status = TTSStatus.IDLE
-                logger.debug("停止语音朗读")
+                logger.info("停止语音朗读")
             except Exception as e:
                 logger.error(f"停止朗读失败: {e}")
     
@@ -324,7 +319,7 @@ class TTSEngine:
             while not self.speech_queue.empty():
                 self.speech_queue.get_nowait()
                 self.speech_queue.task_done()
-            logger.debug("语音队列已清空")
+            logger.info("语音队列已清空")
         except queue.Empty:
             pass
         except Exception as e:

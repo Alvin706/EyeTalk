@@ -117,13 +117,13 @@ class CandidatePanel:
         """显示候选词面板"""
         self.panel_frame.pack(pady=10, fill=tk.X)
         self.is_visible = True
-        logger.debug("候选词面板已显示")
+        logger.info("候选词面板已显示")
     
     def hide_panel(self):
         """隐藏候选词面板"""
         self.panel_frame.pack_forget()
         self.is_visible = False
-        logger.debug("候选词面板已隐藏")
+        logger.info("候选词面板已隐藏")
     
     def update_candidates(self, candidates: List[str]):
         """
@@ -135,10 +135,10 @@ class CandidatePanel:
         # 检查是否需要更新（避免重复更新）
         new_candidates = candidates[:self.max_candidates]
         if hasattr(self, 'candidates') and new_candidates == self.candidates:
-            logger.debug("候选词未变化，跳过更新")
+            logger.info("候选词未变化，跳过更新")
             return
 
-        logger.debug(f"更新候选词: {new_candidates}")
+        logger.info(f"更新候选词: {new_candidates}")
         self.candidates = new_candidates
 
         # 清除旧的按钮

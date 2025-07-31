@@ -5,12 +5,13 @@ EyeTalk 系统配置文件
 
 import os
 
-# 系统基础配置
+# 系统配置
 SYSTEM_CONFIG = {
     "app_name": "EyeTalk",
     "version": "1.0.0",
-    "debug": True,
-    "log_level": "INFO"
+    "description": "眼语中文眼动输入辅助系统",
+    "author": "EyeTalk Team",
+    "license": "MIT"
 }
 
 # 摄像头配置
@@ -133,12 +134,4 @@ PERFORMANCE_CONFIG = {
     "processing_threads": 2,  # 处理线程数
     "buffer_size": 10,  # 缓冲区大小
     "memory_limit": 512  # 内存限制（MB）
-}
-
-# 调试配置
-DEBUG_CONFIG = {
-    "show_landmarks": True,  # 显示关键点
-    "show_gaze_point": True,  # 显示注视点
-    "show_fps": True,  # 显示帧率
-    "save_debug_images": False  # 保存调试图像
 }

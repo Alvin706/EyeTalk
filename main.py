@@ -201,27 +201,21 @@ def main():
 
 def show_help():
     """显示帮助信息"""
-    help_text = f"""
-{SYSTEM_CONFIG['app_name']} v{SYSTEM_CONFIG['version']} - 使用帮助
+    help_text = """
+EyeTalk 眼语中文眼动输入辅助系统
 
-用法:
-    python main.py              启动程序
-    python main.py --help       显示此帮助信息
-    python main.py --version    显示版本信息
-    python main.py --check      检查系统环境
+使用方法:
+    python main.py [选项]
 
 选项:
-    --help, -h      显示帮助信息
-    --version, -v   显示版本信息
-    --check, -c     检查系统环境和依赖
-    --debug, -d     启用调试模式
+    --help, -h     显示此帮助信息
+    --version, -v  显示版本信息
+    --check, -c    检查系统环境
 
 示例:
     python main.py              # 正常启动
     python main.py --check      # 检查环境
-    python main.py --debug      # 调试模式启动
-
-更多信息请参考 README.md 文件。
+    python main.py --version    # 显示版本
 """
     print(help_text)
 
@@ -280,9 +274,6 @@ if __name__ == "__main__":
         elif arg in ['--check', '-c']:
             check_environment()
             sys.exit(0)
-        elif arg in ['--debug', '-d']:
-            # 启用调试模式
-            os.environ['EYETALK_DEBUG'] = '1'
         elif arg in ['--requirements', '-r']:
             show_system_requirements()
             sys.exit(0)

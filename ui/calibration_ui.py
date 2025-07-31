@@ -208,14 +208,30 @@ class CalibrationUI:
             # 隐藏校准框架
             self.calibration_frame.pack_forget()
             
-            # 直接调用主窗口的重新创建方法
-            if hasattr(self.parent, 'recreate_main_interface'):
-                self.parent.recreate_main_interface()
+            # 使用更安全的恢复方式，而不是重新创建整个界面
+            if hasattr(self.parent, 'restore_main_interface'):
+                self.parent.restore_main_interface()
+            else:
+                # 如果restore_main_interface不存在，尝试简单的恢复
+                try:
+                    # 重新显示主界面的所有组件
+                    for widget in self.parent.winfo_children():
+                        if widget != self.calibration_frame:
+                            widget.pack()
+                except Exception as e:
+                    logger.error(f"简单恢复主界面失败: {e}")
             
             self.is_visible = False
             logger.info("校准界面已隐藏")
         except Exception as e:
             logger.error(f"隐藏校准界面失败: {e}")
+            # 如果隐藏失败，尝试强制退出
+            try:
+                self.calibration_frame.pack_forget()
+                self.is_visible = False
+                logger.info("强制隐藏校准界面")
+            except Exception as e2:
+                logger.error(f"强制隐藏也失败: {e2}")
     
     def start_calibration(self):
         """开始校准"""
@@ -241,14 +257,68 @@ class CalibrationUI:
     def exit_calibration(self, event=None):
         """退出校准"""
         try:
+            logger.info("开始退出校准")
+            
+            # 隐藏校准界面
             self.hide_calibration()
             
+            # 调用回调函数
             if self.on_calibration_complete:
-                self.on_calibration_complete(False)
+                try:
+                    self.on_calibration_complete(False)
+                except Exception as e:
+                    logger.error(f"校准完成回调失败: {e}")
             
-            logger.info("退出校准")
+            # 重启系统
+            logger.info("准备重启系统")
+            self._restart_system()
+            
+            logger.info("退出校准完成")
         except Exception as e:
             logger.error(f"退出校准失败: {e}")
+            # 如果退出失败，尝试强制退出并重启
+            try:
+                self.calibration_frame.pack_forget()
+                self.is_visible = False
+                logger.info("强制退出校准并重启")
+                self._restart_system()
+            except Exception as e2:
+                logger.error(f"强制退出也失败: {e2}")
+    
+    def _restart_system(self):
+        """重启系统"""
+        try:
+            import subprocess
+            import sys
+            import os
+            
+            logger.info("正在重启系统...")
+            
+            # 获取当前Python解释器路径
+            python_executable = sys.executable
+            
+            # 获取当前脚本路径
+            script_path = os.path.abspath(sys.argv[0])
+            
+            # 构建重启命令
+            if os.name == 'nt':  # Windows
+                restart_cmd = [python_executable, script_path]
+            else:  # macOS/Linux
+                restart_cmd = [python_executable, script_path]
+            
+            # 启动新进程
+            subprocess.Popen(restart_cmd)
+            
+            # 退出当前进程
+            os._exit(0)
+            
+        except Exception as e:
+            logger.error(f"重启系统失败: {e}")
+            # 如果重启失败，至少退出当前窗口
+            try:
+                self.parent.root.quit()
+            except:
+                pass
     
     def update_calibration_progress(self, progress_info: Dict[str, Any]):
         """

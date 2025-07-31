@@ -137,11 +137,11 @@ class BlinkDetector:
             # EAR值低于阈值，可能在眨眼
             self.blink_counter += 1
             
+            # 检测眨眼开始
             if not self.is_blinking and self.blink_counter >= self.consecutive_frames:
-                # 开始眨眼
                 self.is_blinking = True
-                self.blink_start_time = current_time
-                logger.debug("检测到眨眼开始")
+                self.blink_start_time = time.time()
+                logger.info("检测到眨眼开始")
             
             result["is_blinking"] = self.is_blinking
             
@@ -167,7 +167,7 @@ class BlinkDetector:
                     else:
                         blink_type = "natural"
                         self.natural_blinks += 1
-                        logger.debug(f"检测到自然眨眼，持续时间: {blink_duration:.2f}秒")
+                        logger.info(f"检测到自然眨眼，持续时间: {blink_duration:.2f}秒")
                     
                     # 计算置信度
                     confidence = min(1.0, blink_duration / self.blink_duration_max)
