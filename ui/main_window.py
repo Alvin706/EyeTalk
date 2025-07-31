@@ -43,8 +43,8 @@ class ExactLayoutWindow:
         self.target_width = 1920
         self.target_height = 1080
         
-        # 全屏状态变量 - 启动时直接全屏
-        self.is_fullscreen = True
+        # 最大化状态变量 - 启动时直接最大化
+        self.is_maximized = True
 
         # 记录原始组件尺寸 - 适配1920*1080
         self.original_sizes = {
@@ -57,11 +57,12 @@ class ExactLayoutWindow:
         
         # 统一字体大小设置 - 适配1920*1080分辨率，加大字体
         self.font_sizes = {
-            'letter_button': 36,       # 字母按钮字体 - 加大
+            'letter_button': 26,       # 字母按钮字体 - 加大
             'function_button': 28,     # 功能按钮字体 - 加大
+            'speak_clear_button': 19,  # 朗读和清空按钮专用字体 - 较小
             'candidate_button': 32,    # 候选词按钮字体 - 加大
             'navigation_button': 30,   # 翻页按钮字体 - 加大
-            'output_text': 32,         # 输出文本字体 - 加大
+            'output_text': 24,         # 输出文本字体 - 加大
             'input_text': 18,          # 输入文本字体 - 加大
             'label_text': 22           # 标签字体 - 加大
         }
@@ -88,9 +89,9 @@ class ExactLayoutWindow:
         # 绑定事件
         self.bind_events()
         
-        # 启动时直接进入全屏模式
-        self.root.after(50, self.start_fullscreen)
-        
+        # 启动时直接进入最大化模式
+        self.root.after(50, self.start_maximized)
+        # self.root.after(50, self.start_fullscreen)
         logger.info("1920*1080分辨率适配主窗口初始化完成")
     
     def create_global_tts_engine(self):
@@ -208,8 +209,8 @@ class ExactLayoutWindow:
         main_container.pack(fill=tk.BOTH, expand=True, padx=5, pady=5)
         
         # 配置主容器的行权重，实现更合理的比例布局
-        main_container.rowconfigure(0, weight=75)  # 键盘区域占75%
-        main_container.rowconfigure(1, weight=20)  # 候选词区域占20%
+        main_container.rowconfigure(0, weight=60)  # 键盘区域占60%
+        main_container.rowconfigure(1, weight=35)  # 候选词区域占35%
         main_container.rowconfigure(2, weight=5)   # 输出区域占5%
         main_container.columnconfigure(0, weight=1)
         
@@ -372,7 +373,7 @@ class ExactLayoutWindow:
                 command=lambda idx=col: self.on_candidate_click(idx)
             )
             btn.grid(row=0, column=col, sticky='nsew', padx=1, pady=1)
-            btn.configure(width=4)  # 缩小宽度
+            btn.configure(width=4, height=2)  # 增加高度
             row_buttons.append(btn)
         self.candidate_buttons.append(row_buttons)
 
@@ -388,7 +389,7 @@ class ExactLayoutWindow:
             command=self.prev_candidates
         )
         self.prev_button.grid(row=0, column=5, sticky='nsew', padx=1, pady=1)
-        self.prev_button.configure(width=4)
+        self.prev_button.configure(width=4, height=2)
         self.prev_button.config(state='disabled')  # 初始状态为禁用
 
         # 下一页按钮 - 第7列
@@ -403,7 +404,7 @@ class ExactLayoutWindow:
             command=self.next_candidates
         )
         self.next_button.grid(row=0, column=6, sticky='nsew', padx=1, pady=1)
-        self.next_button.configure(width=4)
+        self.next_button.configure(width=4, height=2)
         self.next_button.config(state='disabled')  # 初始状态为禁用
     
     def create_output_section(self, parent):
@@ -446,7 +447,7 @@ class ExactLayoutWindow:
         self.speak_button = tk.Button(
             self.output_panel,
             text="🔊 朗读",
-            font=('Arial', self.font_sizes['function_button'], 'bold'),
+            font=('Arial', self.font_sizes['speak_clear_button'], 'bold'),
             bg='#e6f3ff',
             fg='#333333',
             relief='solid',
@@ -460,7 +461,7 @@ class ExactLayoutWindow:
         self.clear_button = tk.Button(
             self.output_panel,
             text="🗑️ 清空",
-            font=('Arial', self.font_sizes['function_button'], 'bold'),
+            font=('Arial', self.font_sizes['speak_clear_button'], 'bold'),
             bg='#ffe6e6',
             fg='#333333',
             relief='solid',
@@ -476,8 +477,8 @@ class ExactLayoutWindow:
         self.root.bind('<Key>', self.on_key_press)
         # 绑定F1键到校准功能
         self.root.bind('<F1>', self.on_calibration_shortcut)
-        # 绑定Escape退出全屏
-        self.root.bind('<Escape>', self.exit_fullscreen)
+        # 绑定Escape退出最大化
+        self.root.bind('<Escape>', self.exit_maximized)
         
 
     
@@ -490,7 +491,7 @@ class ExactLayoutWindow:
                 self.output_text.insert(tk.END, output_text)
                 logger.info(f"功能按键点击: {key}")
                 # 使用改进的TTS功能
-                from input_system.tts_engine import speak_text as tts_speak
+                from input_system.tts_engine import speak_immediately as tts_speak
                 try:
                     success = tts_speak(output_text)
                     logger.info(f"TTS speak结果: {success}")
@@ -502,7 +503,7 @@ class ExactLayoutWindow:
                 self.output_text.insert(tk.END, output_text)
                 logger.info(f"功能按键点击: {key}")
                 # 使用改进的TTS功能
-                from input_system.tts_engine import speak_text as tts_speak
+                from input_system.tts_engine import speak_immediately as tts_speak
                 try:
                     success = tts_speak(output_text)
                     logger.info(f"TTS speak结果: {success}")
@@ -514,7 +515,7 @@ class ExactLayoutWindow:
                 self.output_text.insert(tk.END, output_text)
                 logger.info(f"功能按键点击: {key}")
                 # 使用改进的TTS功能
-                from input_system.tts_engine import speak_text as tts_speak
+                from input_system.tts_engine import speak_immediately as tts_speak
                 try:
                     success = tts_speak(output_text)
                     logger.info(f"TTS speak结果: {success}")
@@ -526,7 +527,7 @@ class ExactLayoutWindow:
                 self.output_text.insert(tk.END, output_text)
                 logger.info(f"厕所功能点击: {key}")
                 # 使用改进的TTS功能
-                from input_system.tts_engine import speak_text as tts_speak
+                from input_system.tts_engine import speak_immediately as tts_speak
                 try:
                     success = tts_speak(output_text)
                     logger.info(f"TTS speak结果: {success}")
@@ -656,14 +657,18 @@ class ExactLayoutWindow:
                 # 清空候选词
                 self.clear_candidates()
                 
-                # 朗读当前选择的词（使用改进的TTS功能）
-                from input_system.tts_engine import speak_text as tts_speak
-                try:
-                    success = tts_speak(word)
-                    logger.info(f"候选词TTS结果: {success}")
-                except Exception as tts_error:
-                    logger.error(f"候选词TTS朗读失败: {tts_error}")
-                    success = False
+                # 异步朗读当前选择的词，避免阻塞UI
+                def async_speak():
+                    from input_system.tts_engine import speak_immediately as tts_speak
+                    try:
+                        success = tts_speak(word)
+                        logger.info(f"候选词TTS结果: {success}")
+                    except Exception as tts_error:
+                        logger.error(f"候选词TTS朗读失败: {tts_error}")
+                        success = False
+                
+                # 使用after方法异步执行TTS，不阻塞UI
+                self.root.after(10, async_speak)
                 
                 logger.info(f"选择候选词: {word}")
         except Exception as e:
@@ -687,39 +692,45 @@ class ExactLayoutWindow:
         try:
             text = self.output_text.get(1.0, tk.END).strip()
             if text:
-                # 使用改进的TTS功能，支持长文本朗读
-                from input_system.tts_engine import speak_text as tts_speak, speak_multiple
-                
-                # 如果文本较长，尝试分段朗读
-                if len(text) > 50:  # 如果文本超过50个字符，分段处理
-                    # 按句号、问号、感叹号分割
-                    sentences = []
-                    current_sentence = ""
-                    for char in text:
-                        current_sentence += char
-                        if char in ['。', '！', '？', '.', '!', '?']:
+                # 异步朗读，避免阻塞UI
+                def async_speak():
+                    # 使用改进的TTS功能，支持长文本朗读
+                    from input_system.tts_engine import speak_immediately as tts_speak, speak_multiple
+                    
+                    # 如果文本较长，尝试分段朗读
+                    if len(text) > 50:  # 如果文本超过50个字符，分段处理
+                        # 按句号、问号、感叹号分割
+                        sentences = []
+                        current_sentence = ""
+                        for char in text:
+                            current_sentence += char
+                            if char in ['。', '！', '？', '.', '!', '?']:
+                                sentences.append(current_sentence.strip())
+                                current_sentence = ""
+                        
+                        # 添加最后一段（如果没有标点符号结尾）
+                        if current_sentence.strip():
                             sentences.append(current_sentence.strip())
-                            current_sentence = ""
-                    
-                    # 添加最后一段（如果没有标点符号结尾）
-                    if current_sentence.strip():
-                        sentences.append(current_sentence.strip())
-                    
-                    # 使用连续朗读功能
-                    if sentences:
-                        success = speak_multiple(sentences)
-                        logger.info(f"连续朗读TTS结果: {success}")
-                        logger.info(f"朗读按钮点击，分段文本: {sentences}")
+                        
+                        # 使用连续朗读功能
+                        if sentences:
+                            success = speak_multiple(sentences)
+                            logger.info(f"连续朗读TTS结果: {success}")
+                            logger.info(f"朗读按钮点击，分段文本: {sentences}")
+                        else:
+                            # 如果分割失败，使用原来的方法
+                            success = tts_speak(text)
+                            logger.info(f"朗读按钮TTS结果: {success}")
+                            logger.info(f"朗读按钮点击，文本: {text}")
                     else:
-                        # 如果分割失败，使用原来的方法
+                        # 短文本直接朗读
                         success = tts_speak(text)
                         logger.info(f"朗读按钮TTS结果: {success}")
                         logger.info(f"朗读按钮点击，文本: {text}")
-                else:
-                    # 短文本直接朗读
-                    success = tts_speak(text)
-                    logger.info(f"朗读按钮TTS结果: {success}")
-                    logger.info(f"朗读按钮点击，文本: {text}")
+                
+                # 使用after方法异步执行TTS，不阻塞UI
+                self.root.after(10, async_speak)
+                
         except Exception as e:
             logger.error(f"朗读失败: {e}")
     
@@ -791,27 +802,27 @@ class ExactLayoutWindow:
             logger.error(f"校准启动失败: {e}")
             messagebox.showerror("校准错误", f"校准启动失败: {e}")
 
-    def exit_fullscreen(self, event=None):
-        """退出全屏模式"""
+    def exit_maximized(self, event=None):
+        """退出最大化模式"""
         try:
-            if self.is_fullscreen:
-                self.is_fullscreen = False
-                self.root.attributes('-fullscreen', False)
-                logger.info("通过Escape键退出全屏模式")
+            if self.is_maximized:
+                self.is_maximized = False
+                self.root.state('normal')
+                logger.info("通过Escape键退出最大化模式")
         except Exception as e:
-            logger.error(f"退出全屏失败: {e}")
+            logger.error(f"退出最大化失败: {e}")
     
-    def start_fullscreen(self):
-        """启动时直接进入全屏模式"""
+    def start_maximized(self):
+        """启动时直接进入最大化模式"""
         try:
-            # 立即设置窗口为全屏
-            self.root.attributes('-fullscreen', True)
+            # 立即设置窗口为最大化
+            self.root.state('zoomed')  # Windows使用'zoomed'
             self.root.update()  # 强制更新界面
             
-            logger.info("启动全屏模式")
+            logger.info("启动最大化模式")
             
         except Exception as e:
-            logger.error(f"启动全屏失败: {e}")
+            logger.error(f"启动最大化失败: {e}")
     
     def restore_main_interface(self):
         """恢复主界面"""
@@ -844,8 +855,8 @@ class ExactLayoutWindow:
                 self.is_running = True
                 self.schedule_gaze_update()
                 
-                # 确保全屏模式
-                self.root.attributes('-fullscreen', True)
+                # 确保最大化模式
+                self.root.state('zoomed')
                 
                 # 强制更新界面
                 self.root.update()
@@ -890,8 +901,8 @@ class ExactLayoutWindow:
             self.is_running = True
             self.schedule_gaze_update()
             
-            # 重新进入全屏模式
-            self.root.attributes('-fullscreen', True)
+            # 重新进入最大化模式
+            self.root.state('zoomed')
             
             # 强制更新界面
             self.root.update()

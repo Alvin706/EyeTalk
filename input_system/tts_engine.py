@@ -70,10 +70,14 @@ class TTSEngine:
     def _initialize_engine(self):
         """初始化pyttsx3引擎"""
         try:
-            # 根据平台选择驱动
+            # 在Windows上，不创建引擎实例，避免干扰
             if platform.system() == "Windows":
-                driver = "sapi5"
-            elif platform.system() == "Darwin":  # macOS
+                logger.info(f"Windows平台，跳过引擎初始化以避免干扰")
+                self.is_initialized = True
+                return
+            
+            # 根据平台选择驱动
+            if platform.system() == "Darwin":  # macOS
                 driver = "nsss"
             else:  # Linux
                 driver = "espeak"
@@ -223,14 +227,31 @@ class TTSEngine:
             return False
         
         try:
-            # 清空队列
-            self.clear_queue()
-            
-            # 停止当前朗读
-            self.stop_speaking()
-            
-            # 立即朗读
-            return self._speak_text(text)
+            # 在Windows上，完全绕过单例模式，使用独立的pyttsx3实例
+            if platform.system() == "Windows":
+                logger.info(f"Windows直接朗读: {text}")
+                try:
+                    # 完全绕过单例模式，就像成功的test_bypass_singleton.py一样
+                    engine = pyttsx3.init(driverName="sapi5")
+                    engine.setProperty('rate', 150)
+                    engine.setProperty('volume', 0.8)
+                    voices = engine.getProperty('voices')
+                    if voices:
+                        engine.setProperty('voice', voices[0].id)
+                    
+                    logger.info(f"开始朗读: {text}")
+                    engine.say(text)
+                    engine.runAndWait()
+                    logger.info(f"朗读完成: {text}")
+                    return True
+                except Exception as e:
+                    logger.error(f"Windows直接朗读失败: {e}")
+                    return False
+            else:
+                # 在非Windows系统上通过工作线程
+                self.speech_queue.put((text, 0))
+                logger.info(f"添加立即朗读任务: {text}")
+                return True
                 
         except Exception as e:
             logger.error(f"立即朗读失败: {e}")
@@ -246,18 +267,36 @@ class TTSEngine:
         Returns:
             bool: 朗读是否成功
         """
-        if not self.engine:
-            return False
-        
         try:
             self.status = TTSStatus.SPEAKING
             self.total_speeches += 1
             
             logger.info(f"开始朗读: {text}")
             
-            # 设置文本并朗读
-            self.engine.say(text)
-            self.engine.runAndWait()
+            # 在Windows上，每次朗读都创建新引擎
+            if platform.system() == "Windows":
+                # 创建新引擎
+                engine = pyttsx3.init(driverName="sapi5")
+                
+                # 设置参数
+                engine.setProperty('rate', self.rate)
+                engine.setProperty('volume', self.volume)
+                
+                # 设置语音
+                voices = engine.getProperty('voices')
+                if voices and self.voice_index < len(voices):
+                    engine.setProperty('voice', voices[self.voice_index].id)
+                
+                # 执行语音合成
+                engine.say(text)
+                engine.runAndWait()
+                
+            else:
+                # 在非Windows系统上使用原有方法
+                if not self.engine:
+                    return False
+                self.engine.say(text)
+                self.engine.runAndWait()
             
             self.status = TTSStatus.IDLE
             self.successful_speeches += 1
@@ -332,6 +371,8 @@ class TTSEngine:
     def is_available(self) -> bool:
         """检查TTS引擎是否可用"""
         return self.is_initialized and self.status != TTSStatus.ERROR
+    
+
     
     def get_statistics(self) -> Dict[str, Any]:
         """获取统计信息"""
@@ -472,3 +513,4 @@ def test_tts():
     """测试TTS功能"""
     engine = get_tts_engine()
     return engine.test_speech()
+

@@ -639,3 +639,1080 @@
 2025-07-31 15:51:10,268 - main - INFO - EyeTalk 系统正常退出
 2025-07-31 15:51:10,322 - core.mock_camera - INFO - 模拟摄像头已释放
 2025-07-31 15:51:10,322 - core.mock_camera - INFO - 模拟眼动追踪器摄像头已释放
+2025-07-31 23:14:04,250 - main - INFO - EyeTalk 系统启动
+2025-07-31 23:14:06,547 - main - INFO - 启动主窗口界面
+2025-07-31 23:14:06,654 - core.eye_tracker - INFO - 眼动追踪器初始化完成
+2025-07-31 23:14:11,621 - core.eye_tracker - INFO - 摄像头初始化成功，索引: 0
+2025-07-31 23:14:11,622 - core.blink_detector - INFO - 眨眼检测器初始化完成
+2025-07-31 23:14:11,622 - core.calibration - INFO - 校准系统初始化完成
+2025-07-31 23:14:11,778 - utils.file_utils - INFO - 成功加载JSON文件: data\enhanced_pinyin_dict.json
+2025-07-31 23:14:11,785 - input_system.pinyin_input - INFO - 拼音输入处理器初始化完成，词典包含 89246 个拼音
+2025-07-31 23:14:11,966 - utils.file_utils - INFO - 成功加载JSON文件: data\enhanced_pinyin_dict.json
+2025-07-31 23:14:11,967 - utils.file_utils - INFO - 成功加载JSON文件: data/single_letter_predictions.json
+2025-07-31 23:14:27,322 - input_system.word_predictor - INFO - THUOCL词汇预测器初始化完成，词频统计包含 122403 个词
+2025-07-31 23:14:27,322 - input_system.tts_engine - INFO - 初始化TTS引擎，平台: Windows, 驱动: sapi5
+2025-07-31 23:14:27,499 - input_system.tts_engine - INFO - 语速设置为: 150
+2025-07-31 23:14:27,499 - input_system.tts_engine - INFO - 音量设置为: 0.8
+2025-07-31 23:14:27,501 - input_system.tts_engine - INFO - 设置语音: Microsoft Huihui Desktop - Chinese (Simplified) (索引: 0)
+2025-07-31 23:14:27,501 - input_system.tts_engine - INFO - 语音合成工作线程已启动
+2025-07-31 23:14:27,501 - input_system.tts_engine - INFO - TTS引擎初始化成功
+2025-07-31 23:14:27,502 - input_system.tts_engine - INFO - TTS引擎初始化完成
+2025-07-31 23:14:27,642 - ui.calibration_ui - INFO - 校准界面初始化完成
+2025-07-31 23:14:27,643 - ui.main_window - INFO - 核心组件初始化完成
+2025-07-31 23:14:28,012 - ui.main_window - INFO - 1920*1080分辨率适配主窗口初始化完成
+2025-07-31 23:14:28,636 - ui.main_window - INFO - 启动全屏模式
+2025-07-31 23:14:30,353 - input_system.tts_engine - INFO - 添加语音任务: 方
+2025-07-31 23:14:30,353 - input_system.tts_engine - INFO - 开始朗读: 方
+2025-07-31 23:14:30,354 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 23:14:30,354 - ui.main_window - INFO - 选择候选词: 方
+2025-07-31 23:14:32,233 - input_system.tts_engine - INFO - 朗读完成: 方
+2025-07-31 23:14:33,635 - input_system.tts_engine - INFO - 添加语音任务: 方
+2025-07-31 23:14:33,635 - input_system.tts_engine - INFO - 开始朗读: 方
+2025-07-31 23:14:33,636 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 23:14:33,636 - ui.main_window - INFO - 选择候选词: 方
+2025-07-31 23:14:33,771 - input_system.tts_engine - INFO - 朗读完成: 方
+2025-07-31 23:14:37,937 - input_system.tts_engine - INFO - 添加语音任务: 分
+2025-07-31 23:14:37,938 - input_system.tts_engine - INFO - 开始朗读: 分
+2025-07-31 23:14:37,938 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 23:14:37,939 - ui.main_window - INFO - 选择候选词: 分
+2025-07-31 23:14:38,071 - input_system.tts_engine - INFO - 朗读完成: 分
+2025-07-31 23:14:39,882 - input_system.tts_engine - INFO - 添加语音任务: 发
+2025-07-31 23:14:39,883 - input_system.tts_engine - INFO - 开始朗读: 发
+2025-07-31 23:14:39,883 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 23:14:39,884 - ui.main_window - INFO - 选择候选词: 发
+2025-07-31 23:14:40,014 - input_system.tts_engine - INFO - 朗读完成: 发
+2025-07-31 23:14:43,754 - input_system.tts_engine - INFO - 添加语音任务: 风
+2025-07-31 23:14:43,754 - input_system.tts_engine - INFO - 开始朗读: 风
+2025-07-31 23:14:43,755 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 23:14:43,755 - ui.main_window - INFO - 选择候选词: 风
+2025-07-31 23:14:43,892 - input_system.tts_engine - INFO - 朗读完成: 风
+2025-07-31 23:14:45,380 - input_system.tts_engine - INFO - 添加语音任务: 发
+2025-07-31 23:14:45,380 - input_system.tts_engine - INFO - 开始朗读: 发
+2025-07-31 23:14:45,381 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 23:14:45,382 - ui.main_window - INFO - 选择候选词: 发
+2025-07-31 23:14:45,523 - input_system.tts_engine - INFO - 朗读完成: 发
+2025-07-31 23:14:48,507 - input_system.tts_engine - INFO - 添加语音任务: 方
+2025-07-31 23:14:48,508 - input_system.tts_engine - INFO - 开始朗读: 方
+2025-07-31 23:14:48,508 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 23:14:48,509 - ui.main_window - INFO - 选择候选词: 方
+2025-07-31 23:14:48,646 - input_system.tts_engine - INFO - 朗读完成: 方
+2025-07-31 23:14:53,740 - input_system.tts_engine - INFO - 添加语音任务: 方
+2025-07-31 23:14:53,740 - input_system.tts_engine - INFO - 开始朗读: 方
+2025-07-31 23:14:53,741 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 23:14:53,741 - ui.main_window - INFO - 选择候选词: 方
+2025-07-31 23:14:53,877 - input_system.tts_engine - INFO - 朗读完成: 方
+2025-07-31 23:14:59,834 - ui.main_window - INFO - 功能按键点击: 吃饭
+2025-07-31 23:14:59,835 - input_system.tts_engine - INFO - 添加语音任务: 我想吃饭
+2025-07-31 23:14:59,835 - input_system.tts_engine - INFO - 开始朗读: 我想吃饭
+2025-07-31 23:14:59,835 - ui.main_window - INFO - TTS speak结果: True
+2025-07-31 23:14:59,967 - input_system.tts_engine - INFO - 朗读完成: 我想吃饭
+2025-07-31 23:15:01,292 - ui.main_window - INFO - 功能按键点击: 吃饭
+2025-07-31 23:15:01,293 - input_system.tts_engine - INFO - 添加语音任务: 我想吃饭
+2025-07-31 23:15:01,293 - input_system.tts_engine - INFO - 开始朗读: 我想吃饭
+2025-07-31 23:15:01,293 - ui.main_window - INFO - TTS speak结果: True
+2025-07-31 23:15:01,427 - input_system.tts_engine - INFO - 朗读完成: 我想吃饭
+2025-07-31 23:15:02,283 - ui.main_window - INFO - 功能按键点击: 吃饭
+2025-07-31 23:15:02,284 - input_system.tts_engine - INFO - 添加语音任务: 我想吃饭
+2025-07-31 23:15:02,284 - input_system.tts_engine - INFO - 开始朗读: 我想吃饭
+2025-07-31 23:15:02,285 - ui.main_window - INFO - TTS speak结果: True
+2025-07-31 23:15:02,404 - input_system.tts_engine - INFO - 朗读完成: 我想吃饭
+2025-07-31 23:15:04,403 - ui.main_window - INFO - 通过Escape键退出全屏模式
+2025-07-31 23:15:43,969 - core.eye_tracker - INFO - 摄像头资源已释放
+2025-07-31 23:15:43,969 - core.blink_detector - INFO - 眨眼统计信息已重置
+2025-07-31 23:15:44,000 - main - INFO - EyeTalk 系统正常退出
+2025-07-31 23:15:44,062 - core.eye_tracker - INFO - 摄像头资源已释放
+2025-07-31 23:16:30,780 - main - INFO - EyeTalk 系统启动
+2025-07-31 23:16:33,058 - main - INFO - 启动主窗口界面
+2025-07-31 23:16:33,132 - core.eye_tracker - INFO - 眼动追踪器初始化完成
+2025-07-31 23:16:38,111 - core.eye_tracker - INFO - 摄像头初始化成功，索引: 0
+2025-07-31 23:16:38,111 - core.blink_detector - INFO - 眨眼检测器初始化完成
+2025-07-31 23:16:38,111 - core.calibration - INFO - 校准系统初始化完成
+2025-07-31 23:16:38,276 - utils.file_utils - INFO - 成功加载JSON文件: data\enhanced_pinyin_dict.json
+2025-07-31 23:16:38,280 - input_system.pinyin_input - INFO - 拼音输入处理器初始化完成，词典包含 89246 个拼音
+2025-07-31 23:16:38,466 - utils.file_utils - INFO - 成功加载JSON文件: data\enhanced_pinyin_dict.json
+2025-07-31 23:16:38,467 - utils.file_utils - INFO - 成功加载JSON文件: data/single_letter_predictions.json
+2025-07-31 23:17:02,836 - input_system.word_predictor - INFO - THUOCL词汇预测器初始化完成，词频统计包含 122403 个词
+2025-07-31 23:17:02,836 - input_system.tts_engine - INFO - 初始化TTS引擎，平台: Windows, 驱动: sapi5
+2025-07-31 23:17:03,009 - input_system.tts_engine - INFO - 语速设置为: 150
+2025-07-31 23:17:03,009 - input_system.tts_engine - INFO - 音量设置为: 0.8
+2025-07-31 23:17:03,009 - input_system.tts_engine - INFO - 设置语音: Microsoft Huihui Desktop - Chinese (Simplified) (索引: 0)
+2025-07-31 23:17:03,013 - input_system.tts_engine - INFO - 语音合成工作线程已启动
+2025-07-31 23:17:03,013 - input_system.tts_engine - INFO - TTS引擎初始化成功
+2025-07-31 23:17:03,013 - input_system.tts_engine - INFO - TTS引擎初始化完成
+2025-07-31 23:17:03,151 - ui.calibration_ui - INFO - 校准界面初始化完成
+2025-07-31 23:17:03,151 - ui.main_window - INFO - 核心组件初始化完成
+2025-07-31 23:17:03,515 - ui.main_window - INFO - 1920*1080分辨率适配主窗口初始化完成
+2025-07-31 23:17:04,142 - ui.main_window - INFO - 启动全屏模式
+2025-07-31 23:17:11,613 - input_system.tts_engine - INFO - 添加语音任务: 发
+2025-07-31 23:17:11,613 - input_system.tts_engine - INFO - 开始朗读: 发
+2025-07-31 23:17:11,614 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 23:17:11,614 - ui.main_window - INFO - 选择候选词: 发
+2025-07-31 23:17:13,450 - input_system.tts_engine - INFO - 添加语音任务: 方
+2025-07-31 23:17:13,451 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 23:17:13,451 - ui.main_window - INFO - 选择候选词: 方
+2025-07-31 23:17:13,475 - input_system.tts_engine - INFO - 朗读完成: 发
+2025-07-31 23:17:13,475 - input_system.tts_engine - INFO - 开始朗读: 方
+2025-07-31 23:17:13,607 - input_system.tts_engine - INFO - 朗读完成: 方
+2025-07-31 23:17:15,371 - input_system.tts_engine - INFO - 添加语音任务: 发方
+2025-07-31 23:17:15,371 - input_system.tts_engine - INFO - 开始朗读: 发方
+2025-07-31 23:17:15,372 - ui.main_window - INFO - 朗读按钮TTS结果: True
+2025-07-31 23:17:15,373 - ui.main_window - INFO - 朗读按钮点击，文本: 发方
+2025-07-31 23:17:15,508 - input_system.tts_engine - INFO - 朗读完成: 发方
+2025-07-31 23:17:16,484 - input_system.tts_engine - INFO - 添加语音任务: 风
+2025-07-31 23:17:16,484 - input_system.tts_engine - INFO - 开始朗读: 风
+2025-07-31 23:17:16,484 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 23:17:16,485 - ui.main_window - INFO - 选择候选词: 风
+2025-07-31 23:17:16,681 - input_system.tts_engine - INFO - 朗读完成: 风
+2025-07-31 23:17:18,948 - input_system.tts_engine - INFO - 添加语音任务: 方
+2025-07-31 23:17:18,948 - input_system.tts_engine - INFO - 开始朗读: 方
+2025-07-31 23:17:18,948 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 23:17:18,949 - ui.main_window - INFO - 选择候选词: 方
+2025-07-31 23:17:19,085 - input_system.tts_engine - INFO - 朗读完成: 方
+2025-07-31 23:17:22,964 - input_system.tts_engine - INFO - 添加语音任务: 方
+2025-07-31 23:17:22,964 - input_system.tts_engine - INFO - 开始朗读: 方
+2025-07-31 23:17:22,964 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 23:17:22,965 - ui.main_window - INFO - 选择候选词: 方
+2025-07-31 23:17:23,091 - input_system.tts_engine - INFO - 朗读完成: 方
+2025-07-31 23:17:25,492 - input_system.tts_engine - INFO - 添加语音任务: 方
+2025-07-31 23:17:25,492 - input_system.tts_engine - INFO - 开始朗读: 方
+2025-07-31 23:17:25,492 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 23:17:25,493 - ui.main_window - INFO - 选择候选词: 方
+2025-07-31 23:17:25,634 - input_system.tts_engine - INFO - 朗读完成: 方
+2025-07-31 23:17:28,532 - input_system.tts_engine - INFO - 添加语音任务: 发
+2025-07-31 23:17:28,532 - input_system.tts_engine - INFO - 开始朗读: 发
+2025-07-31 23:17:28,532 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 23:17:28,533 - ui.main_window - INFO - 选择候选词: 发
+2025-07-31 23:17:28,672 - input_system.tts_engine - INFO - 朗读完成: 发
+2025-07-31 23:17:29,847 - input_system.tts_engine - INFO - 添加语音任务: 发
+2025-07-31 23:17:29,847 - input_system.tts_engine - INFO - 开始朗读: 发
+2025-07-31 23:17:29,847 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 23:17:29,848 - ui.main_window - INFO - 选择候选词: 发
+2025-07-31 23:17:29,968 - input_system.tts_engine - INFO - 朗读完成: 发
+2025-07-31 23:17:30,745 - input_system.tts_engine - INFO - 添加语音任务: 发
+2025-07-31 23:17:30,745 - input_system.tts_engine - INFO - 开始朗读: 发
+2025-07-31 23:17:30,745 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 23:17:30,746 - ui.main_window - INFO - 选择候选词: 发
+2025-07-31 23:17:30,882 - input_system.tts_engine - INFO - 朗读完成: 发
+2025-07-31 23:18:13,468 - ui.main_window - INFO - 通过Escape键退出全屏模式
+2025-07-31 23:18:17,283 - core.eye_tracker - INFO - 摄像头资源已释放
+2025-07-31 23:18:17,283 - core.blink_detector - INFO - 眨眼统计信息已重置
+2025-07-31 23:18:17,309 - main - INFO - EyeTalk 系统正常退出
+2025-07-31 23:18:17,426 - core.eye_tracker - INFO - 摄像头资源已释放
+2025-07-31 23:21:22,907 - main - INFO - EyeTalk 系统启动
+2025-07-31 23:21:25,173 - main - INFO - 启动主窗口界面
+2025-07-31 23:21:25,247 - core.eye_tracker - INFO - 眼动追踪器初始化完成
+2025-07-31 23:21:30,181 - core.eye_tracker - INFO - 摄像头初始化成功，索引: 0
+2025-07-31 23:21:30,181 - core.blink_detector - INFO - 眨眼检测器初始化完成
+2025-07-31 23:21:30,181 - core.calibration - INFO - 校准系统初始化完成
+2025-07-31 23:21:30,345 - utils.file_utils - INFO - 成功加载JSON文件: data\enhanced_pinyin_dict.json
+2025-07-31 23:21:30,351 - input_system.pinyin_input - INFO - 拼音输入处理器初始化完成，词典包含 89246 个拼音
+2025-07-31 23:21:30,553 - utils.file_utils - INFO - 成功加载JSON文件: data\enhanced_pinyin_dict.json
+2025-07-31 23:21:30,553 - utils.file_utils - INFO - 成功加载JSON文件: data/single_letter_predictions.json
+2025-07-31 23:21:46,749 - input_system.word_predictor - INFO - THUOCL词汇预测器初始化完成，词频统计包含 122403 个词
+2025-07-31 23:21:46,749 - input_system.tts_engine - INFO - 初始化TTS引擎，平台: Windows, 驱动: sapi5
+2025-07-31 23:21:46,931 - input_system.tts_engine - INFO - 语速设置为: 150
+2025-07-31 23:21:46,931 - input_system.tts_engine - INFO - 音量设置为: 0.8
+2025-07-31 23:21:46,935 - input_system.tts_engine - INFO - 设置语音: Microsoft Huihui Desktop - Chinese (Simplified) (索引: 0)
+2025-07-31 23:21:46,936 - input_system.tts_engine - INFO - 语音合成工作线程已启动
+2025-07-31 23:21:46,936 - input_system.tts_engine - INFO - TTS引擎初始化成功
+2025-07-31 23:21:46,936 - input_system.tts_engine - INFO - TTS引擎初始化完成
+2025-07-31 23:21:47,072 - ui.calibration_ui - INFO - 校准界面初始化完成
+2025-07-31 23:21:47,076 - ui.main_window - INFO - 核心组件初始化完成
+2025-07-31 23:21:47,441 - ui.main_window - INFO - 1920*1080分辨率适配主窗口初始化完成
+2025-07-31 23:21:48,083 - ui.main_window - INFO - 启动全屏模式
+2025-07-31 23:21:51,499 - ui.main_window - INFO - 通过Escape键退出全屏模式
+2025-07-31 23:21:58,726 - core.eye_tracker - INFO - 摄像头资源已释放
+2025-07-31 23:21:58,726 - core.blink_detector - INFO - 眨眼统计信息已重置
+2025-07-31 23:21:58,756 - main - INFO - EyeTalk 系统正常退出
+2025-07-31 23:21:58,820 - core.eye_tracker - INFO - 摄像头资源已释放
+2025-07-31 23:24:27,824 - main - INFO - EyeTalk 系统启动
+2025-07-31 23:24:30,134 - main - INFO - 启动主窗口界面
+2025-07-31 23:24:30,210 - core.eye_tracker - INFO - 眼动追踪器初始化完成
+2025-07-31 23:24:35,085 - core.eye_tracker - INFO - 摄像头初始化成功，索引: 0
+2025-07-31 23:24:35,086 - core.blink_detector - INFO - 眨眼检测器初始化完成
+2025-07-31 23:24:35,086 - core.calibration - INFO - 校准系统初始化完成
+2025-07-31 23:24:35,233 - utils.file_utils - INFO - 成功加载JSON文件: data\enhanced_pinyin_dict.json
+2025-07-31 23:24:35,237 - input_system.pinyin_input - INFO - 拼音输入处理器初始化完成，词典包含 89246 个拼音
+2025-07-31 23:24:35,412 - utils.file_utils - INFO - 成功加载JSON文件: data\enhanced_pinyin_dict.json
+2025-07-31 23:24:35,412 - utils.file_utils - INFO - 成功加载JSON文件: data/single_letter_predictions.json
+2025-07-31 23:25:00,726 - input_system.word_predictor - INFO - THUOCL词汇预测器初始化完成，词频统计包含 122403 个词
+2025-07-31 23:25:00,726 - input_system.tts_engine - INFO - 初始化TTS引擎，平台: Windows, 驱动: sapi5
+2025-07-31 23:25:00,894 - input_system.tts_engine - INFO - 语速设置为: 150
+2025-07-31 23:25:00,897 - input_system.tts_engine - INFO - 音量设置为: 0.8
+2025-07-31 23:25:00,897 - input_system.tts_engine - INFO - 设置语音: Microsoft Huihui Desktop - Chinese (Simplified) (索引: 0)
+2025-07-31 23:25:00,899 - input_system.tts_engine - INFO - 语音合成工作线程已启动
+2025-07-31 23:25:00,899 - input_system.tts_engine - INFO - TTS引擎初始化成功
+2025-07-31 23:25:00,900 - input_system.tts_engine - INFO - TTS引擎初始化完成
+2025-07-31 23:25:01,037 - ui.calibration_ui - INFO - 校准界面初始化完成
+2025-07-31 23:25:01,037 - ui.main_window - INFO - 核心组件初始化完成
+2025-07-31 23:25:01,410 - ui.main_window - INFO - 1920*1080分辨率适配主窗口初始化完成
+2025-07-31 23:25:02,065 - ui.main_window - INFO - 启动全屏模式
+2025-07-31 23:25:08,370 - ui.main_window - INFO - 通过Escape键退出全屏模式
+2025-07-31 23:25:11,346 - core.eye_tracker - INFO - 摄像头资源已释放
+2025-07-31 23:25:11,346 - core.blink_detector - INFO - 眨眼统计信息已重置
+2025-07-31 23:25:11,371 - main - INFO - EyeTalk 系统正常退出
+2025-07-31 23:25:11,441 - core.eye_tracker - INFO - 摄像头资源已释放
+2025-07-31 23:26:29,885 - main - INFO - EyeTalk 系统启动
+2025-07-31 23:26:32,158 - main - INFO - 启动主窗口界面
+2025-07-31 23:26:32,238 - core.eye_tracker - INFO - 眼动追踪器初始化完成
+2025-07-31 23:26:37,139 - core.eye_tracker - INFO - 摄像头初始化成功，索引: 0
+2025-07-31 23:26:37,139 - core.blink_detector - INFO - 眨眼检测器初始化完成
+2025-07-31 23:26:37,139 - core.calibration - INFO - 校准系统初始化完成
+2025-07-31 23:26:37,313 - utils.file_utils - INFO - 成功加载JSON文件: data\enhanced_pinyin_dict.json
+2025-07-31 23:26:37,317 - input_system.pinyin_input - INFO - 拼音输入处理器初始化完成，词典包含 89246 个拼音
+2025-07-31 23:26:37,561 - utils.file_utils - INFO - 成功加载JSON文件: data\enhanced_pinyin_dict.json
+2025-07-31 23:26:37,561 - utils.file_utils - INFO - 成功加载JSON文件: data/single_letter_predictions.json
+2025-07-31 23:27:02,318 - input_system.word_predictor - INFO - THUOCL词汇预测器初始化完成，词频统计包含 122403 个词
+2025-07-31 23:27:02,318 - input_system.tts_engine - INFO - 初始化TTS引擎，平台: Windows, 驱动: sapi5
+2025-07-31 23:27:02,501 - input_system.tts_engine - INFO - 语速设置为: 150
+2025-07-31 23:27:02,501 - input_system.tts_engine - INFO - 音量设置为: 0.8
+2025-07-31 23:27:02,505 - input_system.tts_engine - INFO - 设置语音: Microsoft Huihui Desktop - Chinese (Simplified) (索引: 0)
+2025-07-31 23:27:02,505 - input_system.tts_engine - INFO - 语音合成工作线程已启动
+2025-07-31 23:27:02,505 - input_system.tts_engine - INFO - TTS引擎初始化成功
+2025-07-31 23:27:02,509 - input_system.tts_engine - INFO - TTS引擎初始化完成
+2025-07-31 23:27:02,652 - ui.calibration_ui - INFO - 校准界面初始化完成
+2025-07-31 23:27:02,652 - ui.main_window - INFO - 核心组件初始化完成
+2025-07-31 23:27:03,035 - ui.main_window - INFO - 1920*1080分辨率适配主窗口初始化完成
+2025-07-31 23:27:03,689 - ui.main_window - INFO - 启动全屏模式
+2025-07-31 23:27:40,948 - input_system.tts_engine - INFO - 添加语音任务: 也
+2025-07-31 23:27:40,948 - input_system.tts_engine - INFO - 开始朗读: 也
+2025-07-31 23:27:40,948 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 23:27:40,949 - ui.main_window - INFO - 选择候选词: 也
+2025-07-31 23:27:42,658 - input_system.tts_engine - INFO - 添加语音任务: 也
+2025-07-31 23:27:42,660 - ui.main_window - INFO - 朗读按钮TTS结果: True
+2025-07-31 23:27:42,660 - ui.main_window - INFO - 朗读按钮点击，文本: 也
+2025-07-31 23:27:42,797 - input_system.tts_engine - INFO - 朗读完成: 也
+2025-07-31 23:27:42,797 - input_system.tts_engine - INFO - 开始朗读: 也
+2025-07-31 23:27:42,928 - input_system.tts_engine - INFO - 朗读完成: 也
+2025-07-31 23:27:43,802 - input_system.tts_engine - INFO - 添加语音任务: 也
+2025-07-31 23:27:43,802 - input_system.tts_engine - INFO - 开始朗读: 也
+2025-07-31 23:27:43,803 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 23:27:43,803 - ui.main_window - INFO - 选择候选词: 也
+2025-07-31 23:27:43,918 - input_system.tts_engine - INFO - 朗读完成: 也
+2025-07-31 23:27:51,362 - ui.main_window - INFO - 通过Escape键退出全屏模式
+2025-07-31 23:28:02,034 - core.eye_tracker - INFO - 摄像头资源已释放
+2025-07-31 23:28:02,034 - core.blink_detector - INFO - 眨眼统计信息已重置
+2025-07-31 23:28:02,079 - main - INFO - EyeTalk 系统正常退出
+2025-07-31 23:28:02,188 - core.eye_tracker - INFO - 摄像头资源已释放
+2025-07-31 23:29:38,613 - main - INFO - EyeTalk 系统启动
+2025-07-31 23:29:40,874 - main - INFO - 启动主窗口界面
+2025-07-31 23:29:40,950 - core.eye_tracker - INFO - 眼动追踪器初始化完成
+2025-07-31 23:29:45,837 - core.eye_tracker - INFO - 摄像头初始化成功，索引: 0
+2025-07-31 23:29:45,841 - core.blink_detector - INFO - 眨眼检测器初始化完成
+2025-07-31 23:29:45,841 - core.calibration - INFO - 校准系统初始化完成
+2025-07-31 23:29:46,000 - utils.file_utils - INFO - 成功加载JSON文件: data\enhanced_pinyin_dict.json
+2025-07-31 23:29:46,008 - input_system.pinyin_input - INFO - 拼音输入处理器初始化完成，词典包含 89246 个拼音
+2025-07-31 23:29:46,189 - utils.file_utils - INFO - 成功加载JSON文件: data\enhanced_pinyin_dict.json
+2025-07-31 23:29:46,189 - utils.file_utils - INFO - 成功加载JSON文件: data/single_letter_predictions.json
+2025-07-31 23:30:10,913 - input_system.word_predictor - INFO - THUOCL词汇预测器初始化完成，词频统计包含 122403 个词
+2025-07-31 23:30:10,913 - input_system.tts_engine - INFO - 初始化TTS引擎，平台: Windows, 驱动: sapi5
+2025-07-31 23:30:11,090 - input_system.tts_engine - INFO - 语速设置为: 150
+2025-07-31 23:30:11,094 - input_system.tts_engine - INFO - 音量设置为: 0.8
+2025-07-31 23:30:11,094 - input_system.tts_engine - INFO - 设置语音: Microsoft Huihui Desktop - Chinese (Simplified) (索引: 0)
+2025-07-31 23:30:11,094 - input_system.tts_engine - INFO - 语音合成工作线程已启动
+2025-07-31 23:30:11,094 - input_system.tts_engine - INFO - TTS引擎初始化成功
+2025-07-31 23:30:11,094 - input_system.tts_engine - INFO - TTS引擎初始化完成
+2025-07-31 23:30:11,239 - ui.calibration_ui - INFO - 校准界面初始化完成
+2025-07-31 23:30:11,239 - ui.main_window - INFO - 核心组件初始化完成
+2025-07-31 23:30:11,611 - ui.main_window - INFO - 1920*1080分辨率适配主窗口初始化完成
+2025-07-31 23:30:12,272 - ui.main_window - INFO - 启动全屏模式
+2025-07-31 23:30:17,956 - ui.main_window - INFO - 通过Escape键退出全屏模式
+2025-07-31 23:30:27,742 - core.eye_tracker - INFO - 摄像头资源已释放
+2025-07-31 23:30:27,742 - core.blink_detector - INFO - 眨眼统计信息已重置
+2025-07-31 23:30:27,767 - main - INFO - EyeTalk 系统正常退出
+2025-07-31 23:30:27,874 - core.eye_tracker - INFO - 摄像头资源已释放
+2025-07-31 23:31:06,983 - main - INFO - EyeTalk 系统启动
+2025-07-31 23:31:09,276 - main - INFO - 启动主窗口界面
+2025-07-31 23:31:09,354 - core.eye_tracker - INFO - 眼动追踪器初始化完成
+2025-07-31 23:31:14,246 - core.eye_tracker - INFO - 摄像头初始化成功，索引: 0
+2025-07-31 23:31:14,246 - core.blink_detector - INFO - 眨眼检测器初始化完成
+2025-07-31 23:31:14,246 - core.calibration - INFO - 校准系统初始化完成
+2025-07-31 23:31:14,405 - utils.file_utils - INFO - 成功加载JSON文件: data\enhanced_pinyin_dict.json
+2025-07-31 23:31:14,411 - input_system.pinyin_input - INFO - 拼音输入处理器初始化完成，词典包含 89246 个拼音
+2025-07-31 23:31:14,591 - utils.file_utils - INFO - 成功加载JSON文件: data\enhanced_pinyin_dict.json
+2025-07-31 23:31:14,595 - utils.file_utils - INFO - 成功加载JSON文件: data/single_letter_predictions.json
+2025-07-31 23:31:39,758 - input_system.word_predictor - INFO - THUOCL词汇预测器初始化完成，词频统计包含 122403 个词
+2025-07-31 23:31:39,758 - input_system.tts_engine - INFO - 初始化TTS引擎，平台: Windows, 驱动: sapi5
+2025-07-31 23:31:39,949 - input_system.tts_engine - INFO - 语速设置为: 150
+2025-07-31 23:31:39,949 - input_system.tts_engine - INFO - 音量设置为: 0.8
+2025-07-31 23:31:39,951 - input_system.tts_engine - INFO - 设置语音: Microsoft Huihui Desktop - Chinese (Simplified) (索引: 0)
+2025-07-31 23:31:39,952 - input_system.tts_engine - INFO - 语音合成工作线程已启动
+2025-07-31 23:31:39,952 - input_system.tts_engine - INFO - TTS引擎初始化成功
+2025-07-31 23:31:39,952 - input_system.tts_engine - INFO - TTS引擎初始化完成
+2025-07-31 23:31:40,093 - ui.calibration_ui - INFO - 校准界面初始化完成
+2025-07-31 23:31:40,094 - ui.main_window - INFO - 核心组件初始化完成
+2025-07-31 23:31:40,466 - ui.main_window - INFO - 1920*1080分辨率适配主窗口初始化完成
+2025-07-31 23:31:41,148 - ui.main_window - INFO - 启动全屏模式
+2025-07-31 23:31:44,117 - input_system.tts_engine - INFO - 添加语音任务: 有
+2025-07-31 23:31:44,118 - input_system.tts_engine - INFO - 开始朗读: 有
+2025-07-31 23:31:44,118 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 23:31:44,119 - ui.main_window - INFO - 选择候选词: 有
+2025-07-31 23:31:45,932 - input_system.tts_engine - INFO - 朗读完成: 有
+2025-07-31 23:31:46,306 - input_system.tts_engine - INFO - 添加语音任务: 有
+2025-07-31 23:31:46,306 - input_system.tts_engine - INFO - 开始朗读: 有
+2025-07-31 23:31:46,307 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 23:31:46,307 - ui.main_window - INFO - 选择候选词: 有
+2025-07-31 23:31:46,439 - input_system.tts_engine - INFO - 朗读完成: 有
+2025-07-31 23:31:52,732 - ui.main_window - INFO - 通过Escape键退出全屏模式
+2025-07-31 23:31:58,652 - core.eye_tracker - INFO - 摄像头资源已释放
+2025-07-31 23:31:58,652 - core.blink_detector - INFO - 眨眼统计信息已重置
+2025-07-31 23:31:58,681 - main - INFO - EyeTalk 系统正常退出
+2025-07-31 23:31:58,742 - core.eye_tracker - INFO - 摄像头资源已释放
+2025-07-31 23:33:34,372 - main - INFO - EyeTalk 系统启动
+2025-07-31 23:33:36,652 - main - INFO - 启动主窗口界面
+2025-07-31 23:33:36,728 - core.eye_tracker - INFO - 眼动追踪器初始化完成
+2025-07-31 23:33:41,678 - core.eye_tracker - INFO - 摄像头初始化成功，索引: 0
+2025-07-31 23:33:41,678 - core.blink_detector - INFO - 眨眼检测器初始化完成
+2025-07-31 23:33:41,678 - core.calibration - INFO - 校准系统初始化完成
+2025-07-31 23:33:41,833 - utils.file_utils - INFO - 成功加载JSON文件: data\enhanced_pinyin_dict.json
+2025-07-31 23:33:41,840 - input_system.pinyin_input - INFO - 拼音输入处理器初始化完成，词典包含 89246 个拼音
+2025-07-31 23:33:42,015 - utils.file_utils - INFO - 成功加载JSON文件: data\enhanced_pinyin_dict.json
+2025-07-31 23:33:42,019 - utils.file_utils - INFO - 成功加载JSON文件: data/single_letter_predictions.json
+2025-07-31 23:33:57,848 - input_system.word_predictor - INFO - THUOCL词汇预测器初始化完成，词频统计包含 122403 个词
+2025-07-31 23:33:57,848 - input_system.tts_engine - INFO - 初始化TTS引擎，平台: Windows, 驱动: sapi5
+2025-07-31 23:33:58,033 - input_system.tts_engine - INFO - 语速设置为: 150
+2025-07-31 23:33:58,033 - input_system.tts_engine - INFO - 音量设置为: 0.8
+2025-07-31 23:33:58,033 - input_system.tts_engine - INFO - 设置语音: Microsoft Huihui Desktop - Chinese (Simplified) (索引: 0)
+2025-07-31 23:33:58,037 - input_system.tts_engine - INFO - 语音合成工作线程已启动
+2025-07-31 23:33:58,037 - input_system.tts_engine - INFO - TTS引擎初始化成功
+2025-07-31 23:33:58,037 - input_system.tts_engine - INFO - TTS引擎初始化完成
+2025-07-31 23:33:58,174 - ui.calibration_ui - INFO - 校准界面初始化完成
+2025-07-31 23:33:58,178 - ui.main_window - INFO - 核心组件初始化完成
+2025-07-31 23:33:58,540 - ui.main_window - INFO - 1920*1080分辨率适配主窗口初始化完成
+2025-07-31 23:33:59,202 - ui.main_window - INFO - 启动全屏模式
+2025-07-31 23:34:04,039 - ui.main_window - INFO - 通过Escape键退出全屏模式
+2025-07-31 23:34:08,497 - core.eye_tracker - INFO - 摄像头资源已释放
+2025-07-31 23:34:08,497 - core.blink_detector - INFO - 眨眼统计信息已重置
+2025-07-31 23:34:08,526 - main - INFO - EyeTalk 系统正常退出
+2025-07-31 23:34:08,593 - core.eye_tracker - INFO - 摄像头资源已释放
+2025-07-31 23:35:47,776 - main - INFO - EyeTalk 系统启动
+2025-07-31 23:35:50,283 - main - INFO - 启动主窗口界面
+2025-07-31 23:35:50,362 - core.eye_tracker - INFO - 眼动追踪器初始化完成
+2025-07-31 23:35:55,254 - core.eye_tracker - INFO - 摄像头初始化成功，索引: 0
+2025-07-31 23:35:55,254 - core.blink_detector - INFO - 眨眼检测器初始化完成
+2025-07-31 23:35:55,254 - core.calibration - INFO - 校准系统初始化完成
+2025-07-31 23:35:55,418 - utils.file_utils - INFO - 成功加载JSON文件: data\enhanced_pinyin_dict.json
+2025-07-31 23:35:55,423 - input_system.pinyin_input - INFO - 拼音输入处理器初始化完成，词典包含 89246 个拼音
+2025-07-31 23:35:55,600 - utils.file_utils - INFO - 成功加载JSON文件: data\enhanced_pinyin_dict.json
+2025-07-31 23:35:55,600 - utils.file_utils - INFO - 成功加载JSON文件: data/single_letter_predictions.json
+2025-07-31 23:36:20,845 - input_system.word_predictor - INFO - THUOCL词汇预测器初始化完成，词频统计包含 122403 个词
+2025-07-31 23:36:20,845 - input_system.tts_engine - INFO - 初始化TTS引擎，平台: Windows, 驱动: sapi5
+2025-07-31 23:36:21,023 - input_system.tts_engine - INFO - 语速设置为: 150
+2025-07-31 23:36:21,023 - input_system.tts_engine - INFO - 音量设置为: 0.8
+2025-07-31 23:36:21,027 - input_system.tts_engine - INFO - 设置语音: Microsoft Huihui Desktop - Chinese (Simplified) (索引: 0)
+2025-07-31 23:36:21,029 - input_system.tts_engine - INFO - 语音合成工作线程已启动
+2025-07-31 23:36:21,029 - input_system.tts_engine - INFO - TTS引擎初始化成功
+2025-07-31 23:36:21,029 - input_system.tts_engine - INFO - TTS引擎初始化完成
+2025-07-31 23:36:21,167 - ui.calibration_ui - INFO - 校准界面初始化完成
+2025-07-31 23:36:21,167 - ui.main_window - INFO - 核心组件初始化完成
+2025-07-31 23:36:21,547 - ui.main_window - INFO - 1920*1080分辨率适配主窗口初始化完成
+2025-07-31 23:36:22,230 - ui.main_window - INFO - 启动全屏模式
+2025-07-31 23:36:31,441 - input_system.tts_engine - INFO - 添加语音任务: 一
+2025-07-31 23:36:31,441 - input_system.tts_engine - INFO - 开始朗读: 一
+2025-07-31 23:36:31,442 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 23:36:31,443 - ui.main_window - INFO - 选择候选词: 一
+2025-07-31 23:36:33,201 - input_system.tts_engine - INFO - 朗读完成: 一
+2025-07-31 23:36:36,364 - ui.main_window - INFO - 通过Escape键退出全屏模式
+2025-07-31 23:36:58,477 - core.eye_tracker - INFO - 摄像头资源已释放
+2025-07-31 23:36:58,477 - core.blink_detector - INFO - 眨眼统计信息已重置
+2025-07-31 23:36:58,508 - main - INFO - EyeTalk 系统正常退出
+2025-07-31 23:36:58,573 - core.eye_tracker - INFO - 摄像头资源已释放
+2025-07-31 23:38:36,243 - main - INFO - EyeTalk 系统启动
+2025-07-31 23:38:38,529 - main - INFO - 启动主窗口界面
+2025-07-31 23:38:38,602 - core.eye_tracker - INFO - 眼动追踪器初始化完成
+2025-07-31 23:38:43,467 - core.eye_tracker - INFO - 摄像头初始化成功，索引: 0
+2025-07-31 23:38:43,468 - core.blink_detector - INFO - 眨眼检测器初始化完成
+2025-07-31 23:38:43,468 - core.calibration - INFO - 校准系统初始化完成
+2025-07-31 23:38:43,616 - utils.file_utils - INFO - 成功加载JSON文件: data\enhanced_pinyin_dict.json
+2025-07-31 23:38:43,620 - input_system.pinyin_input - INFO - 拼音输入处理器初始化完成，词典包含 89246 个拼音
+2025-07-31 23:38:43,799 - utils.file_utils - INFO - 成功加载JSON文件: data\enhanced_pinyin_dict.json
+2025-07-31 23:38:43,799 - utils.file_utils - INFO - 成功加载JSON文件: data/single_letter_predictions.json
+2025-07-31 23:39:08,314 - input_system.word_predictor - INFO - THUOCL词汇预测器初始化完成，词频统计包含 122403 个词
+2025-07-31 23:39:08,314 - input_system.tts_engine - INFO - 初始化TTS引擎，平台: Windows, 驱动: sapi5
+2025-07-31 23:39:08,487 - input_system.tts_engine - INFO - 语速设置为: 150
+2025-07-31 23:39:08,488 - input_system.tts_engine - INFO - 音量设置为: 0.8
+2025-07-31 23:39:08,488 - input_system.tts_engine - INFO - 设置语音: Microsoft Huihui Desktop - Chinese (Simplified) (索引: 0)
+2025-07-31 23:39:08,490 - input_system.tts_engine - INFO - 语音合成工作线程已启动
+2025-07-31 23:39:08,490 - input_system.tts_engine - INFO - TTS引擎初始化成功
+2025-07-31 23:39:08,490 - input_system.tts_engine - INFO - TTS引擎初始化完成
+2025-07-31 23:39:08,628 - ui.calibration_ui - INFO - 校准界面初始化完成
+2025-07-31 23:39:08,628 - ui.main_window - INFO - 核心组件初始化完成
+2025-07-31 23:39:09,009 - ui.main_window - INFO - 1920*1080分辨率适配主窗口初始化完成
+2025-07-31 23:39:09,667 - ui.main_window - INFO - 启动全屏模式
+2025-07-31 23:39:15,271 - ui.main_window - INFO - 通过Escape键退出全屏模式
+2025-07-31 23:39:18,807 - core.eye_tracker - INFO - 摄像头资源已释放
+2025-07-31 23:39:18,811 - core.blink_detector - INFO - 眨眼统计信息已重置
+2025-07-31 23:39:18,836 - main - INFO - EyeTalk 系统正常退出
+2025-07-31 23:39:18,906 - core.eye_tracker - INFO - 摄像头资源已释放
+2025-07-31 23:39:29,757 - main - INFO - EyeTalk 系统启动
+2025-07-31 23:39:31,947 - main - INFO - 启动主窗口界面
+2025-07-31 23:39:32,027 - core.eye_tracker - INFO - 眼动追踪器初始化完成
+2025-07-31 23:39:36,888 - core.eye_tracker - INFO - 摄像头初始化成功，索引: 0
+2025-07-31 23:39:36,889 - core.blink_detector - INFO - 眨眼检测器初始化完成
+2025-07-31 23:39:36,889 - core.calibration - INFO - 校准系统初始化完成
+2025-07-31 23:39:37,053 - utils.file_utils - INFO - 成功加载JSON文件: data\enhanced_pinyin_dict.json
+2025-07-31 23:39:37,061 - input_system.pinyin_input - INFO - 拼音输入处理器初始化完成，词典包含 89246 个拼音
+2025-07-31 23:39:37,237 - utils.file_utils - INFO - 成功加载JSON文件: data\enhanced_pinyin_dict.json
+2025-07-31 23:39:37,237 - utils.file_utils - INFO - 成功加载JSON文件: data/single_letter_predictions.json
+2025-07-31 23:40:02,467 - input_system.word_predictor - INFO - THUOCL词汇预测器初始化完成，词频统计包含 122403 个词
+2025-07-31 23:40:02,467 - input_system.tts_engine - INFO - 初始化TTS引擎，平台: Windows, 驱动: sapi5
+2025-07-31 23:40:02,646 - input_system.tts_engine - INFO - 语速设置为: 150
+2025-07-31 23:40:02,646 - input_system.tts_engine - INFO - 音量设置为: 0.8
+2025-07-31 23:40:02,650 - input_system.tts_engine - INFO - 设置语音: Microsoft Huihui Desktop - Chinese (Simplified) (索引: 0)
+2025-07-31 23:40:02,650 - input_system.tts_engine - INFO - 语音合成工作线程已启动
+2025-07-31 23:40:02,650 - input_system.tts_engine - INFO - TTS引擎初始化成功
+2025-07-31 23:40:02,650 - input_system.tts_engine - INFO - TTS引擎初始化完成
+2025-07-31 23:40:02,789 - ui.calibration_ui - INFO - 校准界面初始化完成
+2025-07-31 23:40:02,789 - ui.main_window - INFO - 核心组件初始化完成
+2025-07-31 23:40:03,160 - ui.main_window - INFO - 1920*1080分辨率适配主窗口初始化完成
+2025-07-31 23:40:03,811 - ui.main_window - INFO - 启动全屏模式
+2025-07-31 23:40:18,260 - input_system.tts_engine - INFO - 添加语音任务: 以
+2025-07-31 23:40:18,260 - input_system.tts_engine - INFO - 开始朗读: 以
+2025-07-31 23:40:18,260 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 23:40:18,261 - ui.main_window - INFO - 选择候选词: 以
+2025-07-31 23:40:20,127 - input_system.tts_engine - INFO - 朗读完成: 以
+2025-07-31 23:40:20,458 - ui.main_window - INFO - 功能按键点击: 吃饭
+2025-07-31 23:40:20,459 - input_system.tts_engine - INFO - 添加语音任务: 我想吃饭
+2025-07-31 23:40:20,459 - input_system.tts_engine - INFO - 开始朗读: 我想吃饭
+2025-07-31 23:40:20,459 - ui.main_window - INFO - TTS speak结果: True
+2025-07-31 23:40:20,592 - input_system.tts_engine - INFO - 朗读完成: 我想吃饭
+2025-07-31 23:40:22,611 - ui.main_window - INFO - 功能按键点击: 喝水
+2025-07-31 23:40:22,612 - input_system.tts_engine - INFO - 添加语音任务: 我想喝水
+2025-07-31 23:40:22,612 - input_system.tts_engine - INFO - 开始朗读: 我想喝水
+2025-07-31 23:40:22,612 - ui.main_window - INFO - TTS speak结果: True
+2025-07-31 23:40:22,752 - input_system.tts_engine - INFO - 朗读完成: 我想喝水
+2025-07-31 23:40:23,443 - ui.main_window - INFO - 功能按键点击: 散步
+2025-07-31 23:40:23,443 - input_system.tts_engine - INFO - 添加语音任务: 我想散步
+2025-07-31 23:40:23,443 - input_system.tts_engine - INFO - 开始朗读: 我想散步
+2025-07-31 23:40:23,444 - ui.main_window - INFO - TTS speak结果: True
+2025-07-31 23:40:23,568 - input_system.tts_engine - INFO - 朗读完成: 我想散步
+2025-07-31 23:40:24,459 - ui.main_window - INFO - 功能按键点击: 喝水
+2025-07-31 23:40:24,460 - input_system.tts_engine - INFO - 添加语音任务: 我想喝水
+2025-07-31 23:40:24,460 - input_system.tts_engine - INFO - 开始朗读: 我想喝水
+2025-07-31 23:40:24,460 - ui.main_window - INFO - TTS speak结果: True
+2025-07-31 23:40:24,592 - input_system.tts_engine - INFO - 朗读完成: 我想喝水
+2025-07-31 23:40:24,875 - ui.main_window - INFO - 功能按键点击: 吃饭
+2025-07-31 23:40:24,875 - input_system.tts_engine - INFO - 添加语音任务: 我想吃饭
+2025-07-31 23:40:24,876 - input_system.tts_engine - INFO - 开始朗读: 我想吃饭
+2025-07-31 23:40:24,876 - ui.main_window - INFO - TTS speak结果: True
+2025-07-31 23:40:25,005 - input_system.tts_engine - INFO - 朗读完成: 我想吃饭
+2025-07-31 23:40:28,296 - input_system.tts_engine - INFO - 添加语音任务: 以我想吃饭我想喝水我想散步我想喝水我想吃饭
+2025-07-31 23:40:28,296 - input_system.tts_engine - INFO - 开始朗读: 以我想吃饭我想喝水我想散步我想喝水我想吃饭
+2025-07-31 23:40:28,296 - ui.main_window - INFO - 朗读按钮TTS结果: True
+2025-07-31 23:40:28,297 - ui.main_window - INFO - 朗读按钮点击，文本: 以我想吃饭我想喝水我想散步我想喝水我想吃饭
+2025-07-31 23:40:28,420 - input_system.tts_engine - INFO - 朗读完成: 以我想吃饭我想喝水我想散步我想喝水我想吃饭
+2025-07-31 23:40:29,091 - input_system.tts_engine - INFO - 添加语音任务: 以我想吃饭我想喝水我想散步我想喝水我想吃饭
+2025-07-31 23:40:29,091 - input_system.tts_engine - INFO - 开始朗读: 以我想吃饭我想喝水我想散步我想喝水我想吃饭
+2025-07-31 23:40:29,092 - ui.main_window - INFO - 朗读按钮TTS结果: True
+2025-07-31 23:40:29,093 - ui.main_window - INFO - 朗读按钮点击，文本: 以我想吃饭我想喝水我想散步我想喝水我想吃饭
+2025-07-31 23:40:29,218 - input_system.tts_engine - INFO - 朗读完成: 以我想吃饭我想喝水我想散步我想喝水我想吃饭
+2025-07-31 23:40:30,036 - ui.main_window - INFO - 通过Escape键退出全屏模式
+2025-07-31 23:40:37,234 - core.eye_tracker - INFO - 摄像头资源已释放
+2025-07-31 23:40:37,234 - core.blink_detector - INFO - 眨眼统计信息已重置
+2025-07-31 23:40:37,263 - main - INFO - EyeTalk 系统正常退出
+2025-07-31 23:40:37,336 - core.eye_tracker - INFO - 摄像头资源已释放
+2025-07-31 23:42:30,180 - main - INFO - EyeTalk 系统启动
+2025-07-31 23:42:32,461 - main - INFO - 启动主窗口界面
+2025-07-31 23:42:32,538 - core.eye_tracker - INFO - 眼动追踪器初始化完成
+2025-07-31 23:42:37,400 - core.eye_tracker - INFO - 摄像头初始化成功，索引: 0
+2025-07-31 23:42:37,401 - core.blink_detector - INFO - 眨眼检测器初始化完成
+2025-07-31 23:42:37,401 - core.calibration - INFO - 校准系统初始化完成
+2025-07-31 23:42:37,552 - utils.file_utils - INFO - 成功加载JSON文件: data\enhanced_pinyin_dict.json
+2025-07-31 23:42:37,558 - input_system.pinyin_input - INFO - 拼音输入处理器初始化完成，词典包含 89246 个拼音
+2025-07-31 23:42:37,741 - utils.file_utils - INFO - 成功加载JSON文件: data\enhanced_pinyin_dict.json
+2025-07-31 23:42:37,741 - utils.file_utils - INFO - 成功加载JSON文件: data/single_letter_predictions.json
+2025-07-31 23:43:02,957 - input_system.word_predictor - INFO - THUOCL词汇预测器初始化完成，词频统计包含 122403 个词
+2025-07-31 23:43:02,957 - input_system.tts_engine - INFO - 初始化TTS引擎，平台: Windows, 驱动: sapi5
+2025-07-31 23:43:03,134 - input_system.tts_engine - INFO - 语速设置为: 150
+2025-07-31 23:43:03,134 - input_system.tts_engine - INFO - 音量设置为: 0.8
+2025-07-31 23:43:03,138 - input_system.tts_engine - INFO - 设置语音: Microsoft Huihui Desktop - Chinese (Simplified) (索引: 0)
+2025-07-31 23:43:03,138 - input_system.tts_engine - INFO - 语音合成工作线程已启动
+2025-07-31 23:43:03,138 - input_system.tts_engine - INFO - TTS引擎初始化成功
+2025-07-31 23:43:03,138 - input_system.tts_engine - INFO - TTS引擎初始化完成
+2025-07-31 23:43:03,279 - ui.calibration_ui - INFO - 校准界面初始化完成
+2025-07-31 23:43:03,279 - ui.main_window - INFO - 核心组件初始化完成
+2025-07-31 23:43:03,657 - ui.main_window - INFO - 1920*1080分辨率适配主窗口初始化完成
+2025-07-31 23:43:04,361 - ui.main_window - INFO - 启动最大化模式
+2025-07-31 23:43:21,089 - core.eye_tracker - INFO - 摄像头资源已释放
+2025-07-31 23:43:21,089 - core.blink_detector - INFO - 眨眼统计信息已重置
+2025-07-31 23:43:21,115 - main - INFO - EyeTalk 系统正常退出
+2025-07-31 23:43:21,188 - core.eye_tracker - INFO - 摄像头资源已释放
+2025-07-31 23:48:19,277 - main - INFO - EyeTalk 系统启动
+2025-07-31 23:48:21,563 - main - INFO - 启动主窗口界面
+2025-07-31 23:48:21,639 - core.eye_tracker - INFO - 眼动追踪器初始化完成
+2025-07-31 23:48:26,522 - core.eye_tracker - INFO - 摄像头初始化成功，索引: 0
+2025-07-31 23:48:26,523 - core.blink_detector - INFO - 眨眼检测器初始化完成
+2025-07-31 23:48:26,523 - core.calibration - INFO - 校准系统初始化完成
+2025-07-31 23:48:26,683 - utils.file_utils - INFO - 成功加载JSON文件: data\enhanced_pinyin_dict.json
+2025-07-31 23:48:26,687 - input_system.pinyin_input - INFO - 拼音输入处理器初始化完成，词典包含 89246 个拼音
+2025-07-31 23:48:26,867 - utils.file_utils - INFO - 成功加载JSON文件: data\enhanced_pinyin_dict.json
+2025-07-31 23:48:26,867 - utils.file_utils - INFO - 成功加载JSON文件: data/single_letter_predictions.json
+2025-07-31 23:48:51,983 - input_system.word_predictor - INFO - THUOCL词汇预测器初始化完成，词频统计包含 122403 个词
+2025-07-31 23:48:51,983 - input_system.tts_engine - INFO - 初始化TTS引擎，平台: Windows, 驱动: sapi5
+2025-07-31 23:48:52,162 - input_system.tts_engine - INFO - 语速设置为: 150
+2025-07-31 23:48:52,166 - input_system.tts_engine - INFO - 音量设置为: 0.8
+2025-07-31 23:48:52,166 - input_system.tts_engine - INFO - 设置语音: Microsoft Huihui Desktop - Chinese (Simplified) (索引: 0)
+2025-07-31 23:48:52,166 - input_system.tts_engine - INFO - 语音合成工作线程已启动
+2025-07-31 23:48:52,166 - input_system.tts_engine - INFO - TTS引擎初始化成功
+2025-07-31 23:48:52,170 - input_system.tts_engine - INFO - TTS引擎初始化完成
+2025-07-31 23:48:52,310 - ui.calibration_ui - INFO - 校准界面初始化完成
+2025-07-31 23:48:52,310 - ui.main_window - INFO - 核心组件初始化完成
+2025-07-31 23:48:52,687 - ui.main_window - INFO - 1920*1080分辨率适配主窗口初始化完成
+2025-07-31 23:48:56,266 - input_system.tts_engine - INFO - 开始朗读: 热
+2025-07-31 23:48:56,267 - input_system.tts_engine - INFO - 语速设置为: 150
+2025-07-31 23:48:56,267 - input_system.tts_engine - INFO - 音量设置为: 0.8
+2025-07-31 23:48:56,269 - input_system.tts_engine - INFO - 设置语音: Microsoft Huihui Desktop - Chinese (Simplified) (索引: 0)
+2025-07-31 23:48:58,130 - input_system.tts_engine - INFO - 朗读完成: 热
+2025-07-31 23:48:58,130 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 23:48:58,130 - ui.main_window - INFO - 选择候选词: 热
+2025-07-31 23:48:58,530 - input_system.tts_engine - INFO - 开始朗读: 恶
+2025-07-31 23:48:58,530 - input_system.tts_engine - INFO - 语速设置为: 150
+2025-07-31 23:48:58,530 - input_system.tts_engine - INFO - 音量设置为: 0.8
+2025-07-31 23:48:58,535 - input_system.tts_engine - INFO - 设置语音: Microsoft Huihui Desktop - Chinese (Simplified) (索引: 0)
+2025-07-31 23:48:58,665 - input_system.tts_engine - INFO - 朗读完成: 恶
+2025-07-31 23:48:58,665 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 23:48:58,665 - ui.main_window - INFO - 选择候选词: 恶
+2025-07-31 23:49:01,172 - input_system.tts_engine - INFO - 开始朗读: 倍
+2025-07-31 23:49:01,172 - input_system.tts_engine - INFO - 语速设置为: 150
+2025-07-31 23:49:01,172 - input_system.tts_engine - INFO - 音量设置为: 0.8
+2025-07-31 23:49:01,175 - input_system.tts_engine - INFO - 设置语音: Microsoft Huihui Desktop - Chinese (Simplified) (索引: 0)
+2025-07-31 23:49:01,313 - input_system.tts_engine - INFO - 朗读完成: 倍
+2025-07-31 23:49:01,313 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 23:49:01,313 - ui.main_window - INFO - 选择候选词: 倍
+2025-07-31 23:49:04,160 - ui.main_window - INFO - 通过Escape键退出最大化模式
+2025-07-31 23:49:11,728 - core.eye_tracker - INFO - 摄像头资源已释放
+2025-07-31 23:49:11,728 - core.blink_detector - INFO - 眨眼统计信息已重置
+2025-07-31 23:49:11,757 - main - INFO - EyeTalk 系统正常退出
+2025-07-31 23:49:11,829 - core.eye_tracker - INFO - 摄像头资源已释放
+2025-07-31 23:49:26,455 - main - INFO - EyeTalk 系统启动
+2025-07-31 23:49:28,683 - main - INFO - 启动主窗口界面
+2025-07-31 23:49:28,759 - core.eye_tracker - INFO - 眼动追踪器初始化完成
+2025-07-31 23:49:33,673 - core.eye_tracker - INFO - 摄像头初始化成功，索引: 0
+2025-07-31 23:49:33,674 - core.blink_detector - INFO - 眨眼检测器初始化完成
+2025-07-31 23:49:33,674 - core.calibration - INFO - 校准系统初始化完成
+2025-07-31 23:49:33,842 - utils.file_utils - INFO - 成功加载JSON文件: data\enhanced_pinyin_dict.json
+2025-07-31 23:49:33,849 - input_system.pinyin_input - INFO - 拼音输入处理器初始化完成，词典包含 89246 个拼音
+2025-07-31 23:49:34,034 - utils.file_utils - INFO - 成功加载JSON文件: data\enhanced_pinyin_dict.json
+2025-07-31 23:49:34,035 - utils.file_utils - INFO - 成功加载JSON文件: data/single_letter_predictions.json
+2025-07-31 23:49:58,799 - input_system.word_predictor - INFO - THUOCL词汇预测器初始化完成，词频统计包含 122403 个词
+2025-07-31 23:49:58,799 - input_system.tts_engine - INFO - 初始化TTS引擎，平台: Windows, 驱动: sapi5
+2025-07-31 23:49:58,982 - input_system.tts_engine - INFO - 语速设置为: 150
+2025-07-31 23:49:58,982 - input_system.tts_engine - INFO - 音量设置为: 0.8
+2025-07-31 23:49:58,982 - input_system.tts_engine - INFO - 设置语音: Microsoft Huihui Desktop - Chinese (Simplified) (索引: 0)
+2025-07-31 23:49:58,986 - input_system.tts_engine - INFO - 语音合成工作线程已启动
+2025-07-31 23:49:58,986 - input_system.tts_engine - INFO - TTS引擎初始化成功
+2025-07-31 23:49:58,986 - input_system.tts_engine - INFO - TTS引擎初始化完成
+2025-07-31 23:49:59,127 - ui.calibration_ui - INFO - 校准界面初始化完成
+2025-07-31 23:49:59,127 - ui.main_window - INFO - 核心组件初始化完成
+2025-07-31 23:49:59,508 - ui.main_window - INFO - 1920*1080分辨率适配主窗口初始化完成
+2025-07-31 23:50:00,229 - ui.main_window - INFO - 启动最大化模式
+2025-07-31 23:50:03,035 - ui.main_window - INFO - 功能按键点击: 吃饭
+2025-07-31 23:50:03,036 - input_system.tts_engine - INFO - 开始朗读: 我想吃饭
+2025-07-31 23:50:03,036 - input_system.tts_engine - INFO - 语速设置为: 150
+2025-07-31 23:50:03,037 - input_system.tts_engine - INFO - 音量设置为: 0.8
+2025-07-31 23:50:03,039 - input_system.tts_engine - INFO - 设置语音: Microsoft Huihui Desktop - Chinese (Simplified) (索引: 0)
+2025-07-31 23:50:05,559 - input_system.tts_engine - INFO - 朗读完成: 我想吃饭
+2025-07-31 23:50:05,559 - ui.main_window - INFO - TTS speak结果: True
+2025-07-31 23:50:05,987 - ui.main_window - INFO - 功能按键点击: 喝水
+2025-07-31 23:50:05,987 - input_system.tts_engine - INFO - 开始朗读: 我想喝水
+2025-07-31 23:50:05,988 - input_system.tts_engine - INFO - 语速设置为: 150
+2025-07-31 23:50:05,988 - input_system.tts_engine - INFO - 音量设置为: 0.8
+2025-07-31 23:50:05,990 - input_system.tts_engine - INFO - 设置语音: Microsoft Huihui Desktop - Chinese (Simplified) (索引: 0)
+2025-07-31 23:50:06,122 - input_system.tts_engine - INFO - 朗读完成: 我想喝水
+2025-07-31 23:50:06,122 - ui.main_window - INFO - TTS speak结果: True
+2025-07-31 23:50:08,953 - ui.main_window - INFO - 功能按键点击: 散步
+2025-07-31 23:50:08,953 - input_system.tts_engine - INFO - 开始朗读: 我想散步
+2025-07-31 23:50:08,954 - input_system.tts_engine - INFO - 语速设置为: 150
+2025-07-31 23:50:08,954 - input_system.tts_engine - INFO - 音量设置为: 0.8
+2025-07-31 23:50:08,956 - input_system.tts_engine - INFO - 设置语音: Microsoft Huihui Desktop - Chinese (Simplified) (索引: 0)
+2025-07-31 23:50:09,102 - input_system.tts_engine - INFO - 朗读完成: 我想散步
+2025-07-31 23:50:09,102 - ui.main_window - INFO - TTS speak结果: True
+2025-07-31 23:50:11,347 - ui.main_window - INFO - 厕所功能点击: 厕所
+2025-07-31 23:50:11,347 - input_system.tts_engine - INFO - 开始朗读: 我想上厕所
+2025-07-31 23:50:11,347 - input_system.tts_engine - INFO - 语速设置为: 150
+2025-07-31 23:50:11,347 - input_system.tts_engine - INFO - 音量设置为: 0.8
+2025-07-31 23:50:11,347 - input_system.tts_engine - INFO - 设置语音: Microsoft Huihui Desktop - Chinese (Simplified) (索引: 0)
+2025-07-31 23:50:11,493 - input_system.tts_engine - INFO - 朗读完成: 我想上厕所
+2025-07-31 23:50:11,493 - ui.main_window - INFO - TTS speak结果: True
+2025-07-31 23:50:12,096 - ui.main_window - INFO - 通过Escape键退出最大化模式
+2025-07-31 23:50:14,412 - core.eye_tracker - INFO - 摄像头资源已释放
+2025-07-31 23:50:14,412 - core.blink_detector - INFO - 眨眼统计信息已重置
+2025-07-31 23:50:14,443 - main - INFO - EyeTalk 系统正常退出
+2025-07-31 23:50:14,511 - core.eye_tracker - INFO - 摄像头资源已释放
+2025-07-31 23:53:40,063 - main - INFO - EyeTalk 系统启动
+2025-07-31 23:53:42,348 - main - INFO - 启动主窗口界面
+2025-07-31 23:53:42,423 - core.eye_tracker - INFO - 眼动追踪器初始化完成
+2025-07-31 23:53:47,440 - core.eye_tracker - INFO - 摄像头初始化成功，索引: 0
+2025-07-31 23:53:47,440 - core.blink_detector - INFO - 眨眼检测器初始化完成
+2025-07-31 23:53:47,441 - core.calibration - INFO - 校准系统初始化完成
+2025-07-31 23:53:47,611 - utils.file_utils - INFO - 成功加载JSON文件: data\enhanced_pinyin_dict.json
+2025-07-31 23:53:47,619 - input_system.pinyin_input - INFO - 拼音输入处理器初始化完成，词典包含 89246 个拼音
+2025-07-31 23:53:47,802 - utils.file_utils - INFO - 成功加载JSON文件: data\enhanced_pinyin_dict.json
+2025-07-31 23:53:47,802 - utils.file_utils - INFO - 成功加载JSON文件: data/single_letter_predictions.json
+2025-07-31 23:54:12,962 - input_system.word_predictor - INFO - THUOCL词汇预测器初始化完成，词频统计包含 122403 个词
+2025-07-31 23:54:12,962 - input_system.tts_engine - INFO - 初始化TTS引擎，平台: Windows, 驱动: sapi5
+2025-07-31 23:54:13,147 - input_system.tts_engine - INFO - 语速设置为: 150
+2025-07-31 23:54:13,147 - input_system.tts_engine - INFO - 音量设置为: 0.8
+2025-07-31 23:54:13,150 - input_system.tts_engine - INFO - 设置语音: Microsoft Huihui Desktop - Chinese (Simplified) (索引: 0)
+2025-07-31 23:54:13,151 - input_system.tts_engine - INFO - 语音合成工作线程已启动
+2025-07-31 23:54:13,151 - input_system.tts_engine - INFO - TTS引擎初始化成功
+2025-07-31 23:54:13,207 - input_system.tts_engine - INFO - Windows TTS引擎测试成功
+2025-07-31 23:54:13,207 - input_system.tts_engine - INFO - TTS引擎初始化完成
+2025-07-31 23:54:13,349 - ui.calibration_ui - INFO - 校准界面初始化完成
+2025-07-31 23:54:13,350 - ui.main_window - INFO - 核心组件初始化完成
+2025-07-31 23:54:13,747 - ui.main_window - INFO - 1920*1080分辨率适配主窗口初始化完成
+2025-07-31 23:54:14,382 - ui.main_window - INFO - 启动最大化模式
+2025-07-31 23:54:34,043 - ui.main_window - INFO - 功能按键点击: 喝水
+2025-07-31 23:54:34,044 - input_system.tts_engine - INFO - 语音队列已清空
+2025-07-31 23:54:34,044 - input_system.tts_engine - INFO - 开始朗读: 我想喝水
+2025-07-31 23:54:34,849 - input_system.tts_engine - INFO - 朗读完成: 我想喝水
+2025-07-31 23:54:34,849 - ui.main_window - INFO - TTS speak结果: True
+2025-07-31 23:54:37,650 - ui.main_window - INFO - 功能按键点击: 吃饭
+2025-07-31 23:54:37,650 - input_system.tts_engine - INFO - 语音队列已清空
+2025-07-31 23:54:37,651 - input_system.tts_engine - INFO - 开始朗读: 我想吃饭
+2025-07-31 23:54:37,902 - input_system.tts_engine - INFO - 朗读完成: 我想吃饭
+2025-07-31 23:54:37,902 - ui.main_window - INFO - TTS speak结果: True
+2025-07-31 23:54:39,597 - input_system.tts_engine - INFO - 语音队列已清空
+2025-07-31 23:54:39,598 - input_system.tts_engine - INFO - 开始朗读: 我想喝水我想吃饭
+2025-07-31 23:54:39,849 - input_system.tts_engine - INFO - 朗读完成: 我想喝水我想吃饭
+2025-07-31 23:54:39,850 - ui.main_window - INFO - 朗读按钮TTS结果: True
+2025-07-31 23:54:39,856 - ui.main_window - INFO - 朗读按钮点击，文本: 我想喝水我想吃饭
+2025-07-31 23:54:41,253 - ui.main_window - INFO - 通过Escape键退出最大化模式
+2025-07-31 23:54:44,495 - core.eye_tracker - INFO - 摄像头资源已释放
+2025-07-31 23:54:44,495 - core.blink_detector - INFO - 眨眼统计信息已重置
+2025-07-31 23:54:44,522 - main - INFO - EyeTalk 系统正常退出
+2025-07-31 23:54:44,592 - core.eye_tracker - INFO - 摄像头资源已释放
+2025-07-31 23:57:45,430 - input_system.tts_engine - INFO - 初始化TTS引擎，平台: Windows, 驱动: sapi5
+2025-07-31 23:57:45,695 - input_system.tts_engine - INFO - 语速设置为: 150
+2025-07-31 23:57:45,695 - input_system.tts_engine - INFO - 音量设置为: 0.8
+2025-07-31 23:57:45,699 - input_system.tts_engine - INFO - 设置语音: Microsoft Huihui Desktop - Chinese (Simplified) (索引: 0)
+2025-07-31 23:57:45,699 - input_system.tts_engine - INFO - 语音合成工作线程已启动
+2025-07-31 23:57:45,699 - input_system.tts_engine - INFO - TTS引擎初始化成功
+2025-07-31 23:57:45,699 - input_system.tts_engine - INFO - TTS引擎初始化完成
+2025-07-31 23:57:45,703 - input_system.tts_engine - INFO - 语音队列已清空
+2025-07-31 23:57:45,703 - input_system.tts_engine - INFO - 开始朗读: 语音合成测试成功
+2025-07-31 23:57:49,282 - input_system.tts_engine - INFO - 朗读完成: 语音合成测试成功
+2025-07-31 23:57:49,283 - input_system.tts_engine - INFO - 语音队列已清空
+2025-07-31 23:57:49,283 - input_system.tts_engine - INFO - 开始朗读: 这是一个测试，语音合成功能正常
+2025-07-31 23:57:49,416 - input_system.tts_engine - INFO - 朗读完成: 这是一个测试，语音合成功能正常
+2025-07-31 23:57:49,416 - input_system.tts_engine - INFO - 语音队列已清空
+2025-07-31 23:57:49,417 - input_system.tts_engine - INFO - 开始朗读: 这是第1次测试
+2025-07-31 23:57:49,544 - input_system.tts_engine - INFO - 朗读完成: 这是第1次测试
+2025-07-31 23:57:49,545 - input_system.tts_engine - INFO - 语音队列已清空
+2025-07-31 23:57:49,545 - input_system.tts_engine - INFO - 开始朗读: 这是第2次测试
+2025-07-31 23:57:49,661 - input_system.tts_engine - INFO - 朗读完成: 这是第2次测试
+2025-07-31 23:57:49,662 - input_system.tts_engine - INFO - 语音队列已清空
+2025-07-31 23:57:49,663 - input_system.tts_engine - INFO - 开始朗读: 这是第3次测试
+2025-07-31 23:57:49,794 - input_system.tts_engine - INFO - 朗读完成: 这是第3次测试
+2025-07-31 23:59:45,189 - input_system.tts_engine - INFO - 初始化TTS引擎，平台: Windows, 驱动: sapi5
+2025-07-31 23:59:45,428 - input_system.tts_engine - INFO - 语速设置为: 150
+2025-07-31 23:59:45,428 - input_system.tts_engine - INFO - 音量设置为: 0.8
+2025-07-31 23:59:45,432 - input_system.tts_engine - INFO - 设置语音: Microsoft Huihui Desktop - Chinese (Simplified) (索引: 0)
+2025-07-31 23:59:45,432 - input_system.tts_engine - INFO - 语音合成工作线程已启动
+2025-07-31 23:59:45,432 - input_system.tts_engine - INFO - TTS引擎初始化成功
+2025-07-31 23:59:45,432 - input_system.tts_engine - INFO - TTS引擎初始化完成
+2025-07-31 23:59:45,432 - input_system.tts_engine - INFO - 语音队列已清空
+2025-07-31 23:59:45,432 - input_system.tts_engine - INFO - 添加立即朗读任务: 语音合成测试成功
+2025-07-31 23:59:45,432 - input_system.tts_engine - INFO - 开始朗读: 语音合成测试成功
+2025-07-31 23:59:45,435 - input_system.tts_engine - INFO - 语音队列已清空
+2025-07-31 23:59:45,435 - input_system.tts_engine - INFO - 停止语音朗读
+2025-07-31 23:59:45,438 - input_system.tts_engine - INFO - 添加立即朗读任务: 这是一个测试，语音合成功能正常
+2025-07-31 23:59:45,439 - input_system.tts_engine - INFO - 语音队列已清空
+2025-07-31 23:59:45,439 - input_system.tts_engine - INFO - 添加立即朗读任务: 这是第1次测试
+2025-07-31 23:59:45,440 - input_system.tts_engine - INFO - 语音队列已清空
+2025-07-31 23:59:45,440 - input_system.tts_engine - INFO - 添加立即朗读任务: 这是第2次测试
+2025-07-31 23:59:45,441 - input_system.tts_engine - INFO - 语音队列已清空
+2025-07-31 23:59:45,441 - input_system.tts_engine - INFO - 添加立即朗读任务: 这是第3次测试
+2025-08-01 00:00:22,338 - input_system.tts_engine - INFO - 初始化TTS引擎，平台: Windows, 驱动: sapi5
+2025-08-01 00:00:22,575 - input_system.tts_engine - INFO - 语速设置为: 150
+2025-08-01 00:00:22,575 - input_system.tts_engine - INFO - 音量设置为: 0.8
+2025-08-01 00:00:22,579 - input_system.tts_engine - INFO - 设置语音: Microsoft Huihui Desktop - Chinese (Simplified) (索引: 0)
+2025-08-01 00:00:22,579 - input_system.tts_engine - INFO - 语音合成工作线程已启动
+2025-08-01 00:00:22,579 - input_system.tts_engine - INFO - TTS引擎初始化成功
+2025-08-01 00:00:22,579 - input_system.tts_engine - INFO - TTS引擎初始化完成
+2025-08-01 00:00:22,685 - input_system.tts_engine - INFO - 语音队列已清空
+2025-08-01 00:00:22,685 - input_system.tts_engine - INFO - 添加立即朗读任务: 这是第一次朗读
+2025-08-01 00:00:22,685 - input_system.tts_engine - INFO - 开始朗读: 这是第一次朗读
+2025-08-01 00:00:25,259 - input_system.tts_engine - INFO - 停止语音朗读
+2025-08-01 00:00:25,366 - input_system.tts_engine - INFO - 语音队列已清空
+2025-08-01 00:00:25,366 - input_system.tts_engine - INFO - 添加立即朗读任务: 这是第二次朗读
+2025-08-01 00:00:27,474 - input_system.tts_engine - INFO - 语音队列已清空
+2025-08-01 00:00:27,474 - input_system.tts_engine - INFO - 添加立即朗读任务: 这是第三次朗读
+2025-08-01 00:00:29,581 - input_system.tts_engine - INFO - 语音队列已清空
+2025-08-01 00:00:29,581 - input_system.tts_engine - INFO - 添加立即朗读任务: 这是第四次朗读
+2025-08-01 00:00:31,701 - input_system.tts_engine - INFO - 语音队列已清空
+2025-08-01 00:00:31,701 - input_system.tts_engine - INFO - 添加立即朗读任务: 这是第五次朗读
+2025-08-01 00:01:21,663 - input_system.tts_engine - INFO - 初始化TTS引擎，平台: Windows, 驱动: sapi5
+2025-08-01 00:01:21,898 - input_system.tts_engine - INFO - 语速设置为: 150
+2025-08-01 00:01:21,899 - input_system.tts_engine - INFO - 音量设置为: 0.8
+2025-08-01 00:01:21,900 - input_system.tts_engine - INFO - 设置语音: Microsoft Huihui Desktop - Chinese (Simplified) (索引: 0)
+2025-08-01 00:01:21,901 - input_system.tts_engine - INFO - 语音合成工作线程已启动
+2025-08-01 00:01:21,902 - input_system.tts_engine - INFO - TTS引擎初始化成功
+2025-08-01 00:01:21,902 - input_system.tts_engine - INFO - TTS引擎初始化完成
+2025-08-01 00:01:22,006 - input_system.tts_engine - INFO - 语音队列已清空
+2025-08-01 00:01:22,006 - input_system.tts_engine - INFO - Windows直接朗读: 这是第一次朗读
+2025-08-01 00:01:22,006 - input_system.tts_engine - INFO - 开始朗读: 这是第一次朗读
+2025-08-01 00:01:25,159 - input_system.tts_engine - INFO - 朗读完成: 这是第一次朗读
+2025-08-01 00:01:27,267 - input_system.tts_engine - INFO - 语音队列已清空
+2025-08-01 00:01:27,267 - input_system.tts_engine - INFO - Windows直接朗读: 这是第二次朗读
+2025-08-01 00:01:27,267 - input_system.tts_engine - INFO - 开始朗读: 这是第二次朗读
+2025-08-01 00:01:27,401 - input_system.tts_engine - INFO - 朗读完成: 这是第二次朗读
+2025-08-01 00:01:29,512 - input_system.tts_engine - INFO - 语音队列已清空
+2025-08-01 00:01:29,513 - input_system.tts_engine - INFO - Windows直接朗读: 这是第三次朗读
+2025-08-01 00:01:29,514 - input_system.tts_engine - INFO - 开始朗读: 这是第三次朗读
+2025-08-01 00:01:29,656 - input_system.tts_engine - INFO - 朗读完成: 这是第三次朗读
+2025-08-01 00:01:42,328 - input_system.tts_engine - INFO - 初始化TTS引擎，平台: Windows, 驱动: sapi5
+2025-08-01 00:01:42,563 - input_system.tts_engine - INFO - 语速设置为: 150
+2025-08-01 00:01:42,563 - input_system.tts_engine - INFO - 音量设置为: 0.8
+2025-08-01 00:01:42,563 - input_system.tts_engine - INFO - 设置语音: Microsoft Huihui Desktop - Chinese (Simplified) (索引: 0)
+2025-08-01 00:01:42,567 - input_system.tts_engine - INFO - 语音合成工作线程已启动
+2025-08-01 00:01:42,567 - input_system.tts_engine - INFO - TTS引擎初始化成功
+2025-08-01 00:01:42,567 - input_system.tts_engine - INFO - TTS引擎初始化完成
+2025-08-01 00:01:42,675 - input_system.tts_engine - INFO - 语音队列已清空
+2025-08-01 00:01:42,675 - input_system.tts_engine - INFO - Windows直接朗读: 这是第一次朗读
+2025-08-01 00:01:42,675 - input_system.tts_engine - INFO - 开始朗读: 这是第一次朗读
+2025-08-01 00:01:45,800 - input_system.tts_engine - INFO - 朗读完成: 这是第一次朗读
+2025-08-01 00:01:47,920 - input_system.tts_engine - INFO - 语音队列已清空
+2025-08-01 00:01:47,920 - input_system.tts_engine - INFO - Windows直接朗读: 这是第二次朗读
+2025-08-01 00:01:47,922 - input_system.tts_engine - INFO - 开始朗读: 这是第二次朗读
+2025-08-01 00:01:48,055 - input_system.tts_engine - INFO - 朗读完成: 这是第二次朗读
+2025-08-01 00:01:50,170 - input_system.tts_engine - INFO - 语音队列已清空
+2025-08-01 00:01:50,170 - input_system.tts_engine - INFO - Windows直接朗读: 这是第三次朗读
+2025-08-01 00:01:50,170 - input_system.tts_engine - INFO - 开始朗读: 这是第三次朗读
+2025-08-01 00:01:50,321 - input_system.tts_engine - INFO - 朗读完成: 这是第三次朗读
+2025-08-01 00:02:17,686 - input_system.tts_engine - INFO - 初始化TTS引擎，平台: Windows, 驱动: sapi5
+2025-08-01 00:02:17,920 - input_system.tts_engine - INFO - 语速设置为: 150
+2025-08-01 00:02:17,920 - input_system.tts_engine - INFO - 音量设置为: 0.8
+2025-08-01 00:02:17,924 - input_system.tts_engine - INFO - 设置语音: Microsoft Huihui Desktop - Chinese (Simplified) (索引: 0)
+2025-08-01 00:02:17,924 - input_system.tts_engine - INFO - 语音合成工作线程已启动
+2025-08-01 00:02:17,924 - input_system.tts_engine - INFO - TTS引擎初始化成功
+2025-08-01 00:02:17,924 - input_system.tts_engine - INFO - TTS引擎初始化完成
+2025-08-01 00:02:18,024 - input_system.tts_engine - INFO - 语音队列已清空
+2025-08-01 00:02:18,024 - input_system.tts_engine - INFO - Windows直接朗读: 这是第一次朗读
+2025-08-01 00:02:18,025 - input_system.tts_engine - INFO - 开始朗读: 这是第一次朗读
+2025-08-01 00:02:21,213 - input_system.tts_engine - INFO - 朗读完成: 这是第一次朗读
+2025-08-01 00:02:24,330 - input_system.tts_engine - INFO - 语音队列已清空
+2025-08-01 00:02:24,331 - input_system.tts_engine - INFO - Windows直接朗读: 这是第二次朗读
+2025-08-01 00:02:24,331 - input_system.tts_engine - INFO - 开始朗读: 这是第二次朗读
+2025-08-01 00:02:24,484 - input_system.tts_engine - INFO - 朗读完成: 这是第二次朗读
+2025-08-01 00:02:27,595 - input_system.tts_engine - INFO - 语音队列已清空
+2025-08-01 00:02:27,595 - input_system.tts_engine - INFO - Windows直接朗读: 这是第三次朗读
+2025-08-01 00:02:27,596 - input_system.tts_engine - INFO - 开始朗读: 这是第三次朗读
+2025-08-01 00:02:27,745 - input_system.tts_engine - INFO - 朗读完成: 这是第三次朗读
+2025-08-01 00:02:30,853 - input_system.tts_engine - INFO - 语音队列已清空
+2025-08-01 00:02:30,853 - input_system.tts_engine - INFO - Windows直接朗读: 这是第四次朗读
+2025-08-01 00:02:30,853 - input_system.tts_engine - INFO - 开始朗读: 这是第四次朗读
+2025-08-01 00:02:30,982 - input_system.tts_engine - INFO - 朗读完成: 这是第四次朗读
+2025-08-01 00:02:34,106 - input_system.tts_engine - INFO - 语音队列已清空
+2025-08-01 00:02:34,106 - input_system.tts_engine - INFO - Windows直接朗读: 这是第五次朗读
+2025-08-01 00:02:34,106 - input_system.tts_engine - INFO - 开始朗读: 这是第五次朗读
+2025-08-01 00:02:34,235 - input_system.tts_engine - INFO - 朗读完成: 这是第五次朗读
+2025-08-01 00:03:53,648 - input_system.tts_engine - INFO - 初始化TTS引擎，平台: Windows, 驱动: sapi5
+2025-08-01 00:03:53,906 - input_system.tts_engine - INFO - 语速设置为: 150
+2025-08-01 00:03:53,906 - input_system.tts_engine - INFO - 音量设置为: 0.8
+2025-08-01 00:03:53,906 - input_system.tts_engine - INFO - 设置语音: Microsoft Huihui Desktop - Chinese (Simplified) (索引: 0)
+2025-08-01 00:03:53,910 - input_system.tts_engine - INFO - 语音合成工作线程已启动
+2025-08-01 00:03:53,910 - input_system.tts_engine - INFO - TTS引擎初始化成功
+2025-08-01 00:03:53,910 - input_system.tts_engine - INFO - TTS引擎初始化完成
+2025-08-01 00:03:54,022 - input_system.tts_engine - INFO - 语音队列已清空
+2025-08-01 00:03:54,022 - input_system.tts_engine - INFO - Windows直接朗读: 第一次朗读测试
+2025-08-01 00:03:54,023 - input_system.tts_engine - INFO - 开始朗读: 第一次朗读测试
+2025-08-01 00:03:54,023 - input_system.tts_engine - INFO - 语速设置为: 150
+2025-08-01 00:03:54,023 - input_system.tts_engine - INFO - 音量设置为: 0.8
+2025-08-01 00:03:54,025 - input_system.tts_engine - INFO - 设置语音: Microsoft Huihui Desktop - Chinese (Simplified) (索引: 0)
+2025-08-01 00:03:57,119 - input_system.tts_engine - INFO - 朗读完成: 第一次朗读测试
+2025-08-01 00:03:59,225 - input_system.tts_engine - INFO - 语音队列已清空
+2025-08-01 00:03:59,225 - input_system.tts_engine - INFO - Windows直接朗读: 第二次朗读测试
+2025-08-01 00:03:59,225 - input_system.tts_engine - INFO - 开始朗读: 第二次朗读测试
+2025-08-01 00:03:59,225 - input_system.tts_engine - INFO - 语速设置为: 150
+2025-08-01 00:03:59,225 - input_system.tts_engine - INFO - 音量设置为: 0.8
+2025-08-01 00:03:59,229 - input_system.tts_engine - INFO - 设置语音: Microsoft Huihui Desktop - Chinese (Simplified) (索引: 0)
+2025-08-01 00:03:59,377 - input_system.tts_engine - INFO - 朗读完成: 第二次朗读测试
+2025-08-01 00:05:29,878 - input_system.tts_engine - INFO - 初始化TTS引擎，平台: Windows, 驱动: sapi5
+2025-08-01 00:05:30,130 - input_system.tts_engine - INFO - 语速设置为: 150
+2025-08-01 00:05:30,130 - input_system.tts_engine - INFO - 音量设置为: 0.8
+2025-08-01 00:05:30,130 - input_system.tts_engine - INFO - 设置语音: Microsoft Huihui Desktop - Chinese (Simplified) (索引: 0)
+2025-08-01 00:05:30,130 - input_system.tts_engine - INFO - 语音合成工作线程已启动
+2025-08-01 00:05:30,134 - input_system.tts_engine - INFO - TTS引擎初始化成功
+2025-08-01 00:05:30,134 - input_system.tts_engine - INFO - TTS引擎初始化完成
+2025-08-01 00:05:30,245 - input_system.tts_engine - INFO - 语音队列已清空
+2025-08-01 00:05:30,245 - input_system.tts_engine - INFO - Windows直接朗读: 第一次朗读
+2025-08-01 00:05:30,245 - input_system.tts_engine - INFO - 开始朗读: 第一次朗读
+2025-08-01 00:05:30,245 - input_system.tts_engine - INFO - 语速设置为: 150
+2025-08-01 00:05:30,245 - input_system.tts_engine - INFO - 音量设置为: 0.8
+2025-08-01 00:05:30,245 - input_system.tts_engine - INFO - 设置语音: Microsoft Huihui Desktop - Chinese (Simplified) (索引: 0)
+2025-08-01 00:05:32,874 - input_system.tts_engine - INFO - 朗读完成: 第一次朗读
+2025-08-01 00:05:34,979 - input_system.tts_engine - INFO - 语音队列已清空
+2025-08-01 00:05:34,979 - input_system.tts_engine - INFO - Windows直接朗读: 第二次朗读
+2025-08-01 00:05:34,979 - input_system.tts_engine - INFO - 开始朗读: 第二次朗读
+2025-08-01 00:05:34,979 - input_system.tts_engine - INFO - 语速设置为: 150
+2025-08-01 00:05:34,981 - input_system.tts_engine - INFO - 音量设置为: 0.8
+2025-08-01 00:05:34,983 - input_system.tts_engine - INFO - 设置语音: Microsoft Huihui Desktop - Chinese (Simplified) (索引: 0)
+2025-08-01 00:05:35,122 - input_system.tts_engine - INFO - 朗读完成: 第二次朗读
+2025-08-01 00:05:37,241 - input_system.tts_engine - INFO - 语音队列已清空
+2025-08-01 00:05:37,241 - input_system.tts_engine - INFO - Windows直接朗读: 第三次朗读
+2025-08-01 00:05:37,241 - input_system.tts_engine - INFO - 开始朗读: 第三次朗读
+2025-08-01 00:05:37,245 - input_system.tts_engine - INFO - 语速设置为: 150
+2025-08-01 00:05:37,245 - input_system.tts_engine - INFO - 音量设置为: 0.8
+2025-08-01 00:05:37,248 - input_system.tts_engine - INFO - 设置语音: Microsoft Huihui Desktop - Chinese (Simplified) (索引: 0)
+2025-08-01 00:05:37,408 - input_system.tts_engine - INFO - 朗读完成: 第三次朗读
+2025-08-01 00:09:38,794 - input_system.tts_engine - INFO - 初始化TTS引擎，平台: Windows, 驱动: sapi5
+2025-08-01 00:09:39,043 - input_system.tts_engine - INFO - 语速设置为: 150
+2025-08-01 00:09:39,043 - input_system.tts_engine - INFO - 音量设置为: 0.8
+2025-08-01 00:09:39,047 - input_system.tts_engine - INFO - 设置语音: Microsoft Huihui Desktop - Chinese (Simplified) (索引: 0)
+2025-08-01 00:09:39,047 - input_system.tts_engine - INFO - 语音合成工作线程已启动
+2025-08-01 00:09:39,047 - input_system.tts_engine - INFO - TTS引擎初始化成功
+2025-08-01 00:09:39,047 - input_system.tts_engine - INFO - TTS引擎初始化完成
+2025-08-01 00:09:39,154 - input_system.tts_engine - INFO - 语音队列已清空
+2025-08-01 00:09:39,154 - input_system.tts_engine - INFO - Windows直接朗读: 第一次朗读
+2025-08-01 00:09:39,154 - input_system.tts_engine - INFO - 开始朗读: 第一次朗读
+2025-08-01 00:09:41,739 - input_system.tts_engine - INFO - 朗读完成: 第一次朗读
+2025-08-01 00:09:42,351 - input_system.tts_engine - INFO - 语音队列已清空
+2025-08-01 00:09:42,351 - input_system.tts_engine - INFO - Windows直接朗读: 第二次朗读
+2025-08-01 00:09:42,351 - input_system.tts_engine - INFO - 开始朗读: 第二次朗读
+2025-08-01 00:09:42,486 - input_system.tts_engine - INFO - 朗读完成: 第二次朗读
+2025-08-01 00:09:43,101 - input_system.tts_engine - INFO - 语音队列已清空
+2025-08-01 00:09:43,102 - input_system.tts_engine - INFO - Windows直接朗读: 第三次朗读
+2025-08-01 00:09:43,104 - input_system.tts_engine - INFO - 开始朗读: 第三次朗读
+2025-08-01 00:09:43,251 - input_system.tts_engine - INFO - 朗读完成: 第三次朗读
+2025-08-01 00:13:07,212 - input_system.tts_engine - INFO - 初始化TTS引擎，平台: Windows, 驱动: sapi5
+2025-08-01 00:13:07,462 - input_system.tts_engine - INFO - 语速设置为: 150
+2025-08-01 00:13:07,462 - input_system.tts_engine - INFO - 音量设置为: 0.8
+2025-08-01 00:13:07,466 - input_system.tts_engine - INFO - 设置语音: Microsoft Huihui Desktop - Chinese (Simplified) (索引: 0)
+2025-08-01 00:13:07,466 - input_system.tts_engine - INFO - 语音合成工作线程已启动
+2025-08-01 00:13:07,466 - input_system.tts_engine - INFO - TTS引擎初始化成功
+2025-08-01 00:13:07,466 - input_system.tts_engine - INFO - TTS引擎初始化完成
+2025-08-01 00:13:07,572 - input_system.tts_engine - INFO - 语音队列已清空
+2025-08-01 00:13:07,572 - input_system.tts_engine - INFO - Windows直接朗读: 第一次朗读
+2025-08-01 00:13:07,572 - input_system.tts_engine - INFO - 开始朗读: 第一次朗读
+2025-08-01 00:13:10,157 - input_system.tts_engine - INFO - 朗读完成: 第一次朗读
+2025-08-01 00:13:10,773 - input_system.tts_engine - INFO - 语音队列已清空
+2025-08-01 00:13:10,773 - input_system.tts_engine - INFO - Windows直接朗读: 第二次朗读
+2025-08-01 00:13:10,773 - input_system.tts_engine - INFO - 开始朗读: 第二次朗读
+2025-08-01 00:13:10,898 - input_system.tts_engine - INFO - 朗读完成: 第二次朗读
+2025-08-01 00:13:11,510 - input_system.tts_engine - INFO - 语音队列已清空
+2025-08-01 00:13:11,511 - input_system.tts_engine - INFO - Windows直接朗读: 第三次朗读
+2025-08-01 00:13:11,511 - input_system.tts_engine - INFO - 开始朗读: 第三次朗读
+2025-08-01 00:13:11,677 - input_system.tts_engine - INFO - 朗读完成: 第三次朗读
+2025-08-01 00:13:47,049 - input_system.tts_engine - INFO - 初始化TTS引擎，平台: Windows, 驱动: sapi5
+2025-08-01 00:13:47,379 - input_system.tts_engine - INFO - 语速设置为: 150
+2025-08-01 00:13:47,379 - input_system.tts_engine - INFO - 音量设置为: 0.8
+2025-08-01 00:13:47,379 - input_system.tts_engine - INFO - 设置语音: Microsoft Huihui Desktop - Chinese (Simplified) (索引: 0)
+2025-08-01 00:13:47,383 - input_system.tts_engine - INFO - 语音合成工作线程已启动
+2025-08-01 00:13:47,383 - input_system.tts_engine - INFO - TTS引擎初始化成功
+2025-08-01 00:13:47,383 - input_system.tts_engine - INFO - TTS引擎初始化完成
+2025-08-01 00:13:47,495 - input_system.tts_engine - INFO - 语音队列已清空
+2025-08-01 00:13:47,495 - input_system.tts_engine - INFO - Windows直接朗读: 第一次朗读
+2025-08-01 00:13:50,120 - input_system.tts_engine - INFO - Windows直接朗读完成: 第一次朗读
+2025-08-01 00:13:50,736 - input_system.tts_engine - INFO - 语音队列已清空
+2025-08-01 00:13:50,737 - input_system.tts_engine - INFO - Windows直接朗读: 第二次朗读
+2025-08-01 00:13:50,869 - input_system.tts_engine - INFO - Windows直接朗读完成: 第二次朗读
+2025-08-01 00:13:51,482 - input_system.tts_engine - INFO - 语音队列已清空
+2025-08-01 00:13:51,482 - input_system.tts_engine - INFO - Windows直接朗读: 第三次朗读
+2025-08-01 00:13:51,607 - input_system.tts_engine - INFO - Windows直接朗读完成: 第三次朗读
+2025-08-01 00:15:26,263 - input_system.tts_engine - INFO - 初始化TTS引擎，平台: Windows, 驱动: sapi5
+2025-08-01 00:15:26,503 - input_system.tts_engine - INFO - 语速设置为: 150
+2025-08-01 00:15:26,503 - input_system.tts_engine - INFO - 音量设置为: 0.8
+2025-08-01 00:15:26,508 - input_system.tts_engine - INFO - 设置语音: Microsoft Huihui Desktop - Chinese (Simplified) (索引: 0)
+2025-08-01 00:15:26,508 - input_system.tts_engine - INFO - 语音合成工作线程已启动
+2025-08-01 00:15:26,509 - input_system.tts_engine - INFO - TTS引擎初始化成功
+2025-08-01 00:15:26,509 - input_system.tts_engine - INFO - TTS引擎初始化完成
+2025-08-01 00:15:26,509 - input_system.tts_engine - INFO - Windows直接朗读: 第一次朗读
+2025-08-01 00:15:26,511 - input_system.tts_engine - INFO - 开始朗读: 第一次朗读
+2025-08-01 00:15:29,128 - input_system.tts_engine - INFO - 朗读完成: 第一次朗读
+2025-08-01 00:15:29,636 - input_system.tts_engine - INFO - Windows直接朗读: 第二次朗读
+2025-08-01 00:15:29,640 - input_system.tts_engine - INFO - 开始朗读: 第二次朗读
+2025-08-01 00:15:29,786 - input_system.tts_engine - INFO - 朗读完成: 第二次朗读
+2025-08-01 00:15:30,287 - input_system.tts_engine - INFO - Windows直接朗读: 第三次朗读
+2025-08-01 00:15:30,291 - input_system.tts_engine - INFO - 开始朗读: 第三次朗读
+2025-08-01 00:15:30,414 - input_system.tts_engine - INFO - 朗读完成: 第三次朗读
+2025-08-01 00:17:01,629 - input_system.tts_engine - INFO - 初始化TTS引擎，平台: Windows, 驱动: sapi5
+2025-08-01 00:17:01,859 - input_system.tts_engine - INFO - 语速设置为: 150
+2025-08-01 00:17:01,859 - input_system.tts_engine - INFO - 音量设置为: 0.8
+2025-08-01 00:17:01,861 - input_system.tts_engine - INFO - 设置语音: Microsoft Huihui Desktop - Chinese (Simplified) (索引: 0)
+2025-08-01 00:17:01,862 - input_system.tts_engine - INFO - 语音合成工作线程已启动
+2025-08-01 00:17:01,862 - input_system.tts_engine - INFO - TTS引擎初始化成功
+2025-08-01 00:17:01,863 - input_system.tts_engine - INFO - TTS引擎初始化完成
+2025-08-01 00:17:01,863 - input_system.tts_engine - INFO - Windows直接朗读: 第一次朗读
+2025-08-01 00:17:01,863 - input_system.tts_engine - INFO - 开始朗读: 第一次朗读
+2025-08-01 00:17:04,438 - input_system.tts_engine - INFO - 朗读完成: 第一次朗读
+2025-08-01 00:17:04,939 - input_system.tts_engine - INFO - Windows直接朗读: 第二次朗读
+2025-08-01 00:17:04,946 - input_system.tts_engine - INFO - 开始朗读: 第二次朗读
+2025-08-01 00:17:05,104 - input_system.tts_engine - INFO - 朗读完成: 第二次朗读
+2025-08-01 00:17:05,608 - input_system.tts_engine - INFO - Windows直接朗读: 第三次朗读
+2025-08-01 00:17:05,613 - input_system.tts_engine - INFO - 开始朗读: 第三次朗读
+2025-08-01 00:17:05,742 - input_system.tts_engine - INFO - 朗读完成: 第三次朗读
+2025-08-01 00:17:48,891 - input_system.tts_engine - INFO - Windows平台，跳过引擎初始化以避免干扰
+2025-08-01 00:17:48,891 - input_system.tts_engine - INFO - TTS引擎初始化完成
+2025-08-01 00:17:48,891 - input_system.tts_engine - INFO - Windows直接朗读: 第一次朗读
+2025-08-01 00:17:49,196 - input_system.tts_engine - INFO - 开始朗读: 第一次朗读
+2025-08-01 00:17:51,806 - input_system.tts_engine - INFO - 朗读完成: 第一次朗读
+2025-08-01 00:17:52,321 - input_system.tts_engine - INFO - Windows直接朗读: 第二次朗读
+2025-08-01 00:17:52,365 - input_system.tts_engine - INFO - 开始朗读: 第二次朗读
+2025-08-01 00:17:54,465 - input_system.tts_engine - INFO - 朗读完成: 第二次朗读
+2025-08-01 00:17:54,984 - input_system.tts_engine - INFO - Windows直接朗读: 第三次朗读
+2025-08-01 00:17:55,026 - input_system.tts_engine - INFO - 开始朗读: 第三次朗读
+2025-08-01 00:17:57,212 - input_system.tts_engine - INFO - 朗读完成: 第三次朗读
+2025-08-01 00:18:27,106 - main - INFO - EyeTalk 系统启动
+2025-08-01 00:18:29,451 - main - INFO - 启动主窗口界面
+2025-08-01 00:18:29,526 - core.eye_tracker - INFO - 眼动追踪器初始化完成
+2025-08-01 00:18:34,525 - core.eye_tracker - INFO - 摄像头初始化成功，索引: 0
+2025-08-01 00:18:34,526 - core.blink_detector - INFO - 眨眼检测器初始化完成
+2025-08-01 00:18:34,526 - core.calibration - INFO - 校准系统初始化完成
+2025-08-01 00:18:34,690 - utils.file_utils - INFO - 成功加载JSON文件: data\enhanced_pinyin_dict.json
+2025-08-01 00:18:34,699 - input_system.pinyin_input - INFO - 拼音输入处理器初始化完成，词典包含 89246 个拼音
+2025-08-01 00:18:34,890 - utils.file_utils - INFO - 成功加载JSON文件: data\enhanced_pinyin_dict.json
+2025-08-01 00:18:34,890 - utils.file_utils - INFO - 成功加载JSON文件: data/single_letter_predictions.json
+2025-08-01 00:18:59,850 - input_system.word_predictor - INFO - THUOCL词汇预测器初始化完成，词频统计包含 122403 个词
+2025-08-01 00:18:59,854 - input_system.tts_engine - INFO - Windows平台，跳过引擎初始化以避免干扰
+2025-08-01 00:18:59,854 - input_system.tts_engine - INFO - TTS引擎初始化完成
+2025-08-01 00:18:59,995 - ui.calibration_ui - INFO - 校准界面初始化完成
+2025-08-01 00:18:59,995 - ui.main_window - INFO - 核心组件初始化完成
+2025-08-01 00:19:00,382 - ui.main_window - INFO - 1920*1080分辨率适配主窗口初始化完成
+2025-08-01 00:19:01,029 - ui.main_window - INFO - 启动最大化模式
+2025-08-01 00:19:03,970 - ui.main_window - INFO - 功能按键点击: 吃饭
+2025-08-01 00:19:03,971 - input_system.tts_engine - INFO - Windows直接朗读: 我想吃饭
+2025-08-01 00:19:04,148 - input_system.tts_engine - INFO - 开始朗读: 我想吃饭
+2025-08-01 00:19:06,609 - input_system.tts_engine - INFO - 朗读完成: 我想吃饭
+2025-08-01 00:19:06,610 - ui.main_window - INFO - TTS speak结果: True
+2025-08-01 00:19:07,514 - ui.main_window - INFO - 功能按键点击: 喝水
+2025-08-01 00:19:07,515 - input_system.tts_engine - INFO - Windows直接朗读: 我想喝水
+2025-08-01 00:19:07,557 - input_system.tts_engine - INFO - 开始朗读: 我想喝水
+2025-08-01 00:19:09,563 - input_system.tts_engine - INFO - 朗读完成: 我想喝水
+2025-08-01 00:19:09,567 - ui.main_window - INFO - TTS speak结果: True
+2025-08-01 00:19:10,681 - ui.main_window - INFO - 功能按键点击: 散步
+2025-08-01 00:19:10,682 - input_system.tts_engine - INFO - Windows直接朗读: 我想散步
+2025-08-01 00:19:10,721 - input_system.tts_engine - INFO - 开始朗读: 我想散步
+2025-08-01 00:19:12,609 - input_system.tts_engine - INFO - 朗读完成: 我想散步
+2025-08-01 00:19:12,616 - ui.main_window - INFO - TTS speak结果: True
+2025-08-01 00:19:13,930 - input_system.tts_engine - INFO - Windows直接朗读: 以
+2025-08-01 00:19:13,971 - input_system.tts_engine - INFO - 开始朗读: 以
+2025-08-01 00:19:15,306 - input_system.tts_engine - INFO - 朗读完成: 以
+2025-08-01 00:19:15,318 - ui.main_window - INFO - 候选词TTS结果: True
+2025-08-01 00:19:15,319 - ui.main_window - INFO - 选择候选词: 以
+2025-08-01 00:19:17,307 - input_system.tts_engine - INFO - Windows直接朗读: 有
+2025-08-01 00:19:17,344 - input_system.tts_engine - INFO - 开始朗读: 有
+2025-08-01 00:19:18,703 - input_system.tts_engine - INFO - 朗读完成: 有
+2025-08-01 00:19:18,707 - ui.main_window - INFO - 候选词TTS结果: True
+2025-08-01 00:19:18,707 - ui.main_window - INFO - 选择候选词: 有
+2025-08-01 00:19:19,731 - input_system.tts_engine - INFO - Windows直接朗读: 也
+2025-08-01 00:19:19,781 - input_system.tts_engine - INFO - 开始朗读: 也
+2025-08-01 00:19:21,075 - input_system.tts_engine - INFO - 朗读完成: 也
+2025-08-01 00:19:21,091 - ui.main_window - INFO - 候选词TTS结果: True
+2025-08-01 00:19:21,092 - ui.main_window - INFO - 选择候选词: 也
+2025-08-01 00:19:21,828 - input_system.tts_engine - INFO - Windows直接朗读: 又
+2025-08-01 00:19:21,877 - input_system.tts_engine - INFO - 开始朗读: 又
+2025-08-01 00:19:23,157 - input_system.tts_engine - INFO - 朗读完成: 又
+2025-08-01 00:19:23,159 - ui.main_window - INFO - 候选词TTS结果: True
+2025-08-01 00:19:23,163 - ui.main_window - INFO - 选择候选词: 又
+2025-08-01 00:19:23,318 - ui.main_window - INFO - 功能按键点击: 散步
+2025-08-01 00:19:23,318 - input_system.tts_engine - INFO - Windows直接朗读: 我想散步
+2025-08-01 00:19:23,360 - input_system.tts_engine - INFO - 开始朗读: 我想散步
+2025-08-01 00:19:25,254 - input_system.tts_engine - INFO - 朗读完成: 我想散步
+2025-08-01 00:19:25,262 - ui.main_window - INFO - TTS speak结果: True
+2025-08-01 00:19:25,272 - ui.main_window - INFO - 功能按键点击: 吃饭
+2025-08-01 00:19:25,272 - input_system.tts_engine - INFO - Windows直接朗读: 我想吃饭
+2025-08-01 00:19:25,317 - input_system.tts_engine - INFO - 开始朗读: 我想吃饭
+2025-08-01 00:19:27,230 - input_system.tts_engine - INFO - 朗读完成: 我想吃饭
+2025-08-01 00:19:27,236 - ui.main_window - INFO - TTS speak结果: True
+2025-08-01 00:19:27,240 - ui.main_window - INFO - 功能按键点击: 吃饭
+2025-08-01 00:19:27,242 - input_system.tts_engine - INFO - Windows直接朗读: 我想吃饭
+2025-08-01 00:19:27,283 - input_system.tts_engine - INFO - 开始朗读: 我想吃饭
+2025-08-01 00:19:29,270 - input_system.tts_engine - INFO - 朗读完成: 我想吃饭
+2025-08-01 00:19:29,281 - ui.main_window - INFO - TTS speak结果: True
+2025-08-01 00:19:29,286 - ui.main_window - INFO - 功能按键点击: 喝水
+2025-08-01 00:19:29,288 - input_system.tts_engine - INFO - Windows直接朗读: 我想喝水
+2025-08-01 00:19:29,342 - input_system.tts_engine - INFO - 开始朗读: 我想喝水
+2025-08-01 00:19:31,370 - input_system.tts_engine - INFO - 朗读完成: 我想喝水
+2025-08-01 00:19:31,378 - ui.main_window - INFO - TTS speak结果: True
+2025-08-01 00:19:32,602 - ui.main_window - INFO - 厕所功能点击: 厕所
+2025-08-01 00:19:32,603 - input_system.tts_engine - INFO - Windows直接朗读: 我想上厕所
+2025-08-01 00:19:32,744 - input_system.tts_engine - INFO - 开始朗读: 我想上厕所
+2025-08-01 00:19:35,112 - input_system.tts_engine - INFO - 朗读完成: 我想上厕所
+2025-08-01 00:19:35,116 - ui.main_window - INFO - TTS speak结果: True
+2025-08-01 00:19:37,850 - ui.main_window - INFO - 功能按键点击: 吃饭
+2025-08-01 00:19:37,850 - input_system.tts_engine - INFO - Windows直接朗读: 我想吃饭
+2025-08-01 00:19:37,889 - input_system.tts_engine - INFO - 开始朗读: 我想吃饭
+2025-08-01 00:19:39,844 - input_system.tts_engine - INFO - 朗读完成: 我想吃饭
+2025-08-01 00:19:39,848 - ui.main_window - INFO - TTS speak结果: True
+2025-08-01 00:19:41,423 - ui.main_window - INFO - 通过Escape键退出最大化模式
+2025-08-01 00:19:44,377 - core.eye_tracker - INFO - 摄像头资源已释放
+2025-08-01 00:19:44,377 - core.blink_detector - INFO - 眨眼统计信息已重置
+2025-08-01 00:19:44,403 - main - INFO - EyeTalk 系统正常退出
+2025-08-01 00:19:44,473 - core.eye_tracker - INFO - 摄像头资源已释放
+2025-08-01 00:21:15,120 - main - INFO - EyeTalk 系统启动
+2025-08-01 00:21:17,485 - main - INFO - 启动主窗口界面
+2025-08-01 00:21:17,560 - core.eye_tracker - INFO - 眼动追踪器初始化完成
+2025-08-01 00:21:22,467 - core.eye_tracker - INFO - 摄像头初始化成功，索引: 0
+2025-08-01 00:21:22,468 - core.blink_detector - INFO - 眨眼检测器初始化完成
+2025-08-01 00:21:22,468 - core.calibration - INFO - 校准系统初始化完成
+2025-08-01 00:21:22,630 - utils.file_utils - INFO - 成功加载JSON文件: data\enhanced_pinyin_dict.json
+2025-08-01 00:21:22,637 - input_system.pinyin_input - INFO - 拼音输入处理器初始化完成，词典包含 89246 个拼音
+2025-08-01 00:21:22,827 - utils.file_utils - INFO - 成功加载JSON文件: data\enhanced_pinyin_dict.json
+2025-08-01 00:21:22,828 - utils.file_utils - INFO - 成功加载JSON文件: data/single_letter_predictions.json
+2025-08-01 00:21:47,911 - input_system.word_predictor - INFO - THUOCL词汇预测器初始化完成，词频统计包含 122403 个词
+2025-08-01 00:21:47,911 - input_system.tts_engine - INFO - Windows平台，跳过引擎初始化以避免干扰
+2025-08-01 00:21:47,911 - input_system.tts_engine - INFO - TTS引擎初始化完成
+2025-08-01 00:21:48,057 - ui.calibration_ui - INFO - 校准界面初始化完成
+2025-08-01 00:21:48,057 - ui.main_window - INFO - 核心组件初始化完成
+2025-08-01 00:21:48,438 - ui.main_window - INFO - 1920*1080分辨率适配主窗口初始化完成
+2025-08-01 00:21:49,100 - ui.main_window - INFO - 启动最大化模式
+2025-08-01 00:21:51,874 - ui.main_window - INFO - 功能按键点击: 吃饭
+2025-08-01 00:21:51,875 - input_system.tts_engine - INFO - Windows直接朗读: 我想吃饭
+2025-08-01 00:21:52,057 - input_system.tts_engine - INFO - 开始朗读: 我想吃饭
+2025-08-01 00:21:54,498 - input_system.tts_engine - INFO - 朗读完成: 我想吃饭
+2025-08-01 00:21:54,504 - ui.main_window - INFO - TTS speak结果: True
+2025-08-01 00:21:55,067 - ui.main_window - INFO - 功能按键点击: 喝水
+2025-08-01 00:21:55,067 - input_system.tts_engine - INFO - Windows直接朗读: 我想喝水
+2025-08-01 00:21:55,107 - input_system.tts_engine - INFO - 开始朗读: 我想喝水
+2025-08-01 00:21:57,147 - input_system.tts_engine - INFO - 朗读完成: 我想喝水
+2025-08-01 00:21:57,159 - ui.main_window - INFO - TTS speak结果: True
+2025-08-01 00:21:57,643 - ui.main_window - INFO - 选择候选词: 也
+2025-08-01 00:21:57,659 - input_system.tts_engine - INFO - Windows直接朗读: 也
+2025-08-01 00:21:57,702 - input_system.tts_engine - INFO - 开始朗读: 也
+2025-08-01 00:21:59,005 - input_system.tts_engine - INFO - 朗读完成: 也
+2025-08-01 00:21:59,014 - ui.main_window - INFO - 候选词TTS结果: True
+2025-08-01 00:22:01,723 - ui.main_window - INFO - 选择候选词: 以
+2025-08-01 00:22:01,747 - input_system.tts_engine - INFO - Windows直接朗读: 以
+2025-08-01 00:22:01,783 - input_system.tts_engine - INFO - 开始朗读: 以
+2025-08-01 00:22:03,147 - input_system.tts_engine - INFO - 朗读完成: 以
+2025-08-01 00:22:03,151 - ui.main_window - INFO - 候选词TTS结果: True
+2025-08-01 00:22:03,458 - ui.main_window - INFO - 功能按键点击: 喝水
+2025-08-01 00:22:03,459 - input_system.tts_engine - INFO - Windows直接朗读: 我想喝水
+2025-08-01 00:22:03,497 - input_system.tts_engine - INFO - 开始朗读: 我想喝水
+2025-08-01 00:22:05,560 - input_system.tts_engine - INFO - 朗读完成: 我想喝水
+2025-08-01 00:22:05,565 - ui.main_window - INFO - TTS speak结果: True
+2025-08-01 00:22:05,566 - ui.main_window - INFO - 功能按键点击: 散步
+2025-08-01 00:22:05,566 - input_system.tts_engine - INFO - Windows直接朗读: 我想散步
+2025-08-01 00:22:05,609 - input_system.tts_engine - INFO - 开始朗读: 我想散步
+2025-08-01 00:22:07,547 - input_system.tts_engine - INFO - 朗读完成: 我想散步
+2025-08-01 00:22:07,555 - ui.main_window - INFO - TTS speak结果: True
+2025-08-01 00:22:07,674 - ui.main_window - INFO - 功能按键点击: 吃饭
+2025-08-01 00:22:07,674 - input_system.tts_engine - INFO - Windows直接朗读: 我想吃饭
+2025-08-01 00:22:07,711 - input_system.tts_engine - INFO - 开始朗读: 我想吃饭
+2025-08-01 00:22:09,618 - input_system.tts_engine - INFO - 朗读完成: 我想吃饭
+2025-08-01 00:22:09,622 - ui.main_window - INFO - TTS speak结果: True
+2025-08-01 00:22:09,707 - ui.main_window - INFO - 厕所功能点击: 厕所
+2025-08-01 00:22:09,708 - input_system.tts_engine - INFO - Windows直接朗读: 我想上厕所
+2025-08-01 00:22:09,756 - input_system.tts_engine - INFO - 开始朗读: 我想上厕所
+2025-08-01 00:22:12,127 - input_system.tts_engine - INFO - 朗读完成: 我想上厕所
+2025-08-01 00:22:12,141 - ui.main_window - INFO - TTS speak结果: True
+2025-08-01 00:22:12,144 - ui.main_window - INFO - 功能按键点击: 散步
+2025-08-01 00:22:12,146 - input_system.tts_engine - INFO - Windows直接朗读: 我想散步
+2025-08-01 00:22:12,208 - input_system.tts_engine - INFO - 开始朗读: 我想散步
+2025-08-01 00:22:14,102 - input_system.tts_engine - INFO - 朗读完成: 我想散步
+2025-08-01 00:22:14,110 - ui.main_window - INFO - TTS speak结果: True
+2025-08-01 00:22:14,110 - ui.main_window - INFO - 功能按键点击: 散步
+2025-08-01 00:22:14,110 - input_system.tts_engine - INFO - Windows直接朗读: 我想散步
+2025-08-01 00:22:14,151 - input_system.tts_engine - INFO - 开始朗读: 我想散步
+2025-08-01 00:22:16,087 - input_system.tts_engine - INFO - 朗读完成: 我想散步
+2025-08-01 00:22:16,095 - ui.main_window - INFO - TTS speak结果: True
+2025-08-01 00:22:16,249 - input_system.tts_engine - INFO - Windows直接朗读: 也以我想喝水我想散步我想吃饭我想上厕所我想散步我想散步
+2025-08-01 00:22:16,289 - input_system.tts_engine - INFO - 开始朗读: 也以我想喝水我想散步我想吃饭我想上厕所我想散步我想散步
+2025-08-01 00:22:23,741 - input_system.tts_engine - INFO - 朗读完成: 也以我想喝水我想散步我想吃饭我想上厕所我想散步我想散步
+2025-08-01 00:22:23,749 - ui.main_window - INFO - 朗读按钮TTS结果: True
+2025-08-01 00:22:23,749 - ui.main_window - INFO - 朗读按钮点击，文本: 也以我想喝水我想散步我想吃饭我想上厕所我想散步我想散步
+2025-08-01 00:22:26,224 - core.eye_tracker - INFO - 摄像头资源已释放
+2025-08-01 00:22:26,224 - core.blink_detector - INFO - 眨眼统计信息已重置
+2025-08-01 00:22:26,260 - main - INFO - EyeTalk 系统正常退出
+2025-08-01 00:22:26,409 - core.eye_tracker - INFO - 摄像头资源已释放
