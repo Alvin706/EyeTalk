@@ -433,22 +433,24 @@ class ExactLayoutWindow:
                 # 功能按键 - 直接输出到文本区域
                 self.output_text.insert(tk.END, key)
                 logger.info(f"功能按键点击: {key}")
-                # 恢复TTS功能，使用简单的speak方法
-                if self.tts_engine and self.tts_engine.is_available():
-                    success = self.tts_engine.speak(key)
+                # 使用改进的TTS功能
+                from input_system.tts_engine import speak_text as tts_speak
+                try:
+                    success = tts_speak(key)
                     logger.info(f"TTS speak结果: {success}")
-                else:
-                    logger.error("TTS引擎不可用")
+                except Exception as tts_error:
+                    logger.error(f"功能按键TTS朗读失败: {tts_error}")
             elif key == '厕所':
                 # 厕所功能 - 直接输出到文本区域
                 self.output_text.insert(tk.END, key)
                 logger.info(f"厕所功能点击: {key}")
-                # 恢复TTS功能，使用简单的speak方法
-                if self.tts_engine and self.tts_engine.is_available():
-                    success = self.tts_engine.speak(key)
+                # 使用改进的TTS功能
+                from input_system.tts_engine import speak_text as tts_speak
+                try:
+                    success = tts_speak(key)
                     logger.info(f"TTS speak结果: {success}")
-                else:
-                    logger.error("TTS引擎不可用")
+                except Exception as tts_error:
+                    logger.error(f"厕所功能TTS朗读失败: {tts_error}")
             elif key == '退格':
                 self.pinyin_processor.remove_character()
                 self.current_input = self.pinyin_processor.get_current_input()
@@ -534,12 +536,14 @@ class ExactLayoutWindow:
                 # 清空候选词
                 self.clear_candidates()
                 
-                # 恢复TTS功能
-                if self.tts_engine and self.tts_engine.is_available():
-                    success = self.tts_engine.speak(word)
+                # 朗读当前选择的词（使用改进的TTS功能）
+                from input_system.tts_engine import speak_text as tts_speak
+                try:
+                    success = tts_speak(word)
                     logger.info(f"候选词TTS结果: {success}")
-                else:
-                    logger.error("TTS引擎不可用")
+                except Exception as tts_error:
+                    logger.error(f"候选词TTS朗读失败: {tts_error}")
+                    success = False
                 
                 logger.info(f"选择候选词: {word}")
         except Exception as e:
@@ -563,16 +567,43 @@ class ExactLayoutWindow:
         try:
             text = self.output_text.get(1.0, tk.END).strip()
             if text:
-                # 恢复TTS功能，使用立即朗读
-                if self.tts_engine and self.tts_engine.is_available():
-                    success = self.tts_engine.speak_immediately(text)
-                    logger.info(f"朗读按钮TTS结果: {success}")
+                # 使用改进的TTS功能，支持长文本朗读
+                from input_system.tts_engine import speak_text as tts_speak, speak_multiple
+                
+                # 如果文本较长，尝试分段朗读
+                if len(text) > 50:  # 如果文本超过50个字符，分段处理
+                    # 按句号、问号、感叹号分割
+                    sentences = []
+                    current_sentence = ""
+                    for char in text:
+                        current_sentence += char
+                        if char in ['。', '！', '？', '.', '!', '?']:
+                            sentences.append(current_sentence.strip())
+                            current_sentence = ""
+                    
+                    # 添加最后一段（如果没有标点符号结尾）
+                    if current_sentence.strip():
+                        sentences.append(current_sentence.strip())
+                    
+                    # 使用连续朗读功能
+                    if sentences:
+                        success = speak_multiple(sentences)
+                        logger.info(f"连续朗读TTS结果: {success}")
+                        logger.info(f"朗读按钮点击，分段文本: {sentences}")
+                    else:
+                        # 如果分割失败，使用原来的方法
+                        success = tts_speak(text)
+                        logger.info(f"朗读按钮TTS结果: {success}")
+                        logger.info(f"朗读按钮点击，文本: {text}")
                 else:
-                    logger.error("TTS引擎不可用")
-                logger.info(f"朗读按钮点击，文本: {text}")
+                    # 短文本直接朗读
+                    success = tts_speak(text)
+                    logger.info(f"朗读按钮TTS结果: {success}")
+                    logger.info(f"朗读按钮点击，文本: {text}")
         except Exception as e:
             logger.error(f"朗读失败: {e}")
     
+
     def clear_output(self):
         """清空输出文本"""
         self.selected_text = ""

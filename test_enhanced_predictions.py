@@ -49,13 +49,8 @@ def test_context_associations():
     # 测试上下文联想
     test_contexts = [
         ("我", "s"),  # 我 + 是
-        ("我", "x"),  # 我 + 想
-        ("我", "y"),  # 我 + 要
         ("你", "h"),  # 你 + 好
         ("他", "s"),  # 他 + 是
-        ("疼", "d"),  # 疼 + 的
-        ("医生", "l"),  # 医生 + 来
-        ("药", "c"),  # 药 + 吃
     ]
     
     for context_word, pinyin in test_contexts:

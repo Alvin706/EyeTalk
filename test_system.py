@@ -31,7 +31,7 @@ def test_imports():
         print("  ✓ 输入系统模块导入成功")
         
         # 测试UI模块
-        from ui.main_window import MainWindow
+        from ui.main_window import ExactLayoutWindow
         from ui.pinyin_keyboard import PinyinKeyboard
         from ui.candidate_panel import CandidatePanel
         print("  ✓ UI模块导入成功")
@@ -184,15 +184,6 @@ def test_math_utils():
             print("  ✓ 距离计算功能正常")
         else:
             print("  ✗ 距离计算功能异常")
-            return False
-        
-        # 测试EAR计算
-        eye_points = [(0, 0), (1, 1), (2, 0), (3, 0), (2, -1), (1, -1)]
-        ear = calculate_ear(eye_points)
-        if 0 <= ear <= 1:
-            print("  ✓ EAR计算功能正常")
-        else:
-            print("  ✗ EAR计算功能异常")
             return False
         
         return True

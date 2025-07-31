@@ -9,7 +9,7 @@ from typing import Tuple, Callable, Optional, Dict, Any
 import math
 
 from config.settings import UI_CONFIG, CALIBRATION_CONFIG
-from input_system.tts_engine import get_tts_engine, switch_gender, get_current_gender
+from input_system.tts_engine import switch_gender, get_current_gender
 from utils.logger import get_logger
 
 logger = get_logger(__name__)

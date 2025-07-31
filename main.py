@@ -7,7 +7,7 @@ EyeTalk - 眼语中文眼动输入辅助系统
 基于普通摄像头的中文眼动输入辅助系统，帮助失语及瘫痪患者
 通过眼神控制实现拼音输入、中文候选词选择，并通过语音合成进行交流。
 
-作者: EyeTalk开发团队
+作者: Alvin 夏云龙 2025-07-29
 版本: 1.0.0
 """
 
@@ -188,20 +188,11 @@ def main():
         error_msg = f"程序运行时发生错误: {e}"
         print(f"✗ {error_msg}")
         
-        # 记录详细错误信息
+        # 记录错误信息
         try:
             logger = get_logger("main")
             logger.error(f"程序异常退出: {e}")
             logger.error(f"错误详情:\n{traceback.format_exc()}")
-        except:
-            pass
-        
-        # 显示错误对话框
-        try:
-            root = tk.Tk()
-            root.withdraw()
-            messagebox.showerror("程序错误", f"{error_msg}\n\n请查看日志文件获取详细信息")
-            root.destroy()
         except:
             pass
         

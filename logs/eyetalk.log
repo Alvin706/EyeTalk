@@ -14796,3 +14796,2075 @@
 2025-07-31 00:45:24,229 - input_system.tts_engine - INFO - 朗读完成: 第二
 2025-07-31 00:45:24,230 - input_system.tts_engine - INFO - 开始朗读: 第三
 2025-07-31 00:45:24,313 - input_system.tts_engine - INFO - 朗读完成: 第三
+2025-07-31 09:08:49,827 - utils.file_utils - INFO - 成功加载JSON文件: data/pinyin_dict.json
+2025-07-31 09:08:49,828 - utils.file_utils - INFO - 成功加载JSON文件: data/single_letter_predictions.json
+2025-07-31 09:08:49,828 - utils.file_utils - INFO - 成功加载JSON文件: data/pinyin_dict.json
+2025-07-31 09:08:49,828 - input_system.pinyin_input - INFO - 拼音输入处理器初始化完成，词典包含 363 个拼音
+2025-07-31 09:08:49,829 - utils.file_utils - INFO - 成功加载JSON文件: data/pinyin_dict.json
+2025-07-31 09:08:49,829 - utils.file_utils - INFO - 成功加载JSON文件: data/single_letter_predictions.json
+2025-07-31 09:08:49,931 - input_system.word_predictor - INFO - THUOCL词汇预测器初始化完成，词频统计包含 4072 个词
+2025-07-31 09:09:17,057 - utils.file_utils - INFO - 成功加载JSON文件: data/pinyin_dict.json
+2025-07-31 09:09:17,057 - utils.file_utils - INFO - 成功加载JSON文件: data/single_letter_predictions.json
+2025-07-31 09:09:17,058 - utils.file_utils - INFO - 成功加载JSON文件: data/pinyin_dict.json
+2025-07-31 09:09:17,058 - input_system.pinyin_input - INFO - 拼音输入处理器初始化完成，词典包含 363 个拼音
+2025-07-31 09:09:17,059 - utils.file_utils - INFO - 成功加载JSON文件: data/pinyin_dict.json
+2025-07-31 09:09:17,059 - utils.file_utils - INFO - 成功加载JSON文件: data/single_letter_predictions.json
+2025-07-31 09:09:17,155 - input_system.word_predictor - INFO - THUOCL词汇预测器初始化完成，词频统计包含 4072 个词
+2025-07-31 09:09:17,606 - input_system.tts_engine - INFO - TTS引擎初始化成功
+2025-07-31 09:09:17,680 - input_system.tts_engine - INFO - 设置语音: Albert
+2025-07-31 09:09:37,834 - utils.file_utils - INFO - 成功加载JSON文件: data/pinyin_dict.json
+2025-07-31 09:09:37,834 - utils.file_utils - INFO - 成功加载JSON文件: data/single_letter_predictions.json
+2025-07-31 09:09:37,835 - utils.file_utils - INFO - 成功加载JSON文件: data/pinyin_dict.json
+2025-07-31 09:09:37,835 - input_system.pinyin_input - INFO - 拼音输入处理器初始化完成，词典包含 363 个拼音
+2025-07-31 09:09:37,836 - utils.file_utils - INFO - 成功加载JSON文件: data/pinyin_dict.json
+2025-07-31 09:09:37,836 - utils.file_utils - INFO - 成功加载JSON文件: data/single_letter_predictions.json
+2025-07-31 09:09:37,933 - input_system.word_predictor - INFO - THUOCL词汇预测器初始化完成，词频统计包含 4072 个词
+2025-07-31 09:09:38,146 - input_system.tts_engine - INFO - TTS引擎初始化成功
+2025-07-31 09:09:38,213 - input_system.tts_engine - INFO - 设置语音: Albert
+2025-07-31 09:10:00,318 - utils.file_utils - INFO - 成功加载JSON文件: data/pinyin_dict.json
+2025-07-31 09:10:00,318 - utils.file_utils - INFO - 成功加载JSON文件: data/single_letter_predictions.json
+2025-07-31 09:10:00,319 - utils.file_utils - INFO - 成功加载JSON文件: data/pinyin_dict.json
+2025-07-31 09:10:00,319 - input_system.pinyin_input - INFO - 拼音输入处理器初始化完成，词典包含 363 个拼音
+2025-07-31 09:10:00,320 - utils.file_utils - INFO - 成功加载JSON文件: data/pinyin_dict.json
+2025-07-31 09:10:00,320 - utils.file_utils - INFO - 成功加载JSON文件: data/single_letter_predictions.json
+2025-07-31 09:10:00,417 - input_system.word_predictor - INFO - THUOCL词汇预测器初始化完成，词频统计包含 4072 个词
+2025-07-31 09:10:00,630 - input_system.tts_engine - INFO - TTS引擎初始化成功
+2025-07-31 09:10:00,698 - input_system.tts_engine - INFO - 设置语音: Albert
+2025-07-31 09:10:08,793 - input_system.tts_engine - INFO - TTS引擎初始化成功
+2025-07-31 09:10:08,862 - input_system.tts_engine - INFO - 设置语音: Albert
+2025-07-31 09:10:08,862 - input_system.tts_engine - INFO - 开始朗读: 你好世界
+2025-07-31 09:10:08,922 - input_system.tts_engine - INFO - 设置语音: Albert
+2025-07-31 09:10:17,111 - input_system.tts_engine - INFO - 朗读完成: 你好世界
+2025-07-31 09:11:34,350 - input_system.tts_engine - INFO - TTS引擎初始化成功
+2025-07-31 09:11:34,420 - input_system.tts_engine - INFO - 设置语音: Albert
+2025-07-31 09:11:34,420 - input_system.tts_engine - INFO - 开始朗读: 你好世界
+2025-07-31 09:11:34,479 - input_system.tts_engine - INFO - 设置语音: Albert
+2025-07-31 09:11:42,443 - input_system.tts_engine - INFO - 朗读完成: 你好世界
+2025-07-31 09:12:23,909 - input_system.tts_engine - INFO - TTS引擎初始化成功
+2025-07-31 09:12:23,979 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 09:12:23,979 - input_system.tts_engine - INFO - 开始朗读: 你好世界
+2025-07-31 09:12:24,038 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 09:12:25,654 - input_system.tts_engine - INFO - 朗读完成: 你好世界
+2025-07-31 09:12:31,555 - input_system.tts_engine - INFO - TTS引擎初始化成功
+2025-07-31 09:12:31,625 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 09:12:31,625 - input_system.tts_engine - INFO - 开始朗读: 测试语音一
+2025-07-31 09:12:31,682 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 09:12:33,514 - input_system.tts_engine - INFO - 朗读完成: 测试语音一
+2025-07-31 09:12:33,514 - input_system.tts_engine - INFO - 开始朗读: 测试语音二
+2025-07-31 09:12:33,615 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 09:12:33,618 - input_system.tts_engine - INFO - 朗读完成: 测试语音二
+2025-07-31 09:13:22,585 - input_system.tts_engine - INFO - TTS引擎初始化成功
+2025-07-31 09:13:22,652 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 09:13:22,652 - input_system.tts_engine - INFO - 开始朗读: 第一句话
+2025-07-31 09:13:22,711 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 09:13:24,236 - input_system.tts_engine - INFO - 朗读完成: 第一句话
+2025-07-31 09:13:25,242 - input_system.tts_engine - INFO - 开始朗读: 第二句话
+2025-07-31 09:13:25,322 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 09:13:25,423 - input_system.tts_engine - INFO - 朗读完成: 第二句话
+2025-07-31 09:13:58,601 - input_system.tts_engine - INFO - TTS引擎初始化成功
+2025-07-31 09:13:58,669 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 09:13:58,669 - input_system.tts_engine - INFO - 开始朗读: 第一句话
+2025-07-31 09:14:00,097 - input_system.tts_engine - INFO - 朗读完成: 第一句话
+2025-07-31 09:14:00,097 - input_system.tts_engine - INFO - 开始朗读: 第二句话
+2025-07-31 09:14:00,098 - input_system.tts_engine - INFO - 朗读完成: 第二句话
+2025-07-31 09:14:00,098 - input_system.tts_engine - INFO - 开始朗读: 第三句话
+2025-07-31 09:14:00,109 - input_system.tts_engine - INFO - 朗读完成: 第三句话
+2025-07-31 09:14:59,759 - input_system.tts_engine - INFO - TTS引擎初始化成功
+2025-07-31 09:14:59,828 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 09:14:59,828 - input_system.tts_engine - INFO - 开始朗读: 第一句话
+2025-07-31 09:14:59,886 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 09:15:01,831 - input_system.tts_engine - INFO - 朗读完成: 第一句话
+2025-07-31 09:15:02,837 - input_system.tts_engine - INFO - 开始朗读: 第二句话
+2025-07-31 09:15:02,919 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 09:15:03,426 - input_system.tts_engine - INFO - 朗读完成: 第二句话
+2025-07-31 09:15:04,431 - input_system.tts_engine - INFO - 开始朗读: 第三句话
+2025-07-31 09:15:04,508 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 09:15:05,014 - input_system.tts_engine - INFO - 朗读完成: 第三句话
+2025-07-31 09:15:25,560 - input_system.tts_engine - INFO - TTS引擎初始化成功
+2025-07-31 09:15:25,629 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 09:15:25,629 - input_system.tts_engine - INFO - 开始朗读: 第一句话
+2025-07-31 09:15:25,687 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 09:15:27,622 - input_system.tts_engine - INFO - 朗读完成: 第一句话
+2025-07-31 09:15:28,628 - input_system.tts_engine - INFO - 开始朗读: 第二句话
+2025-07-31 09:15:28,699 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 09:15:29,206 - input_system.tts_engine - INFO - 朗读完成: 第二句话
+2025-07-31 09:15:30,212 - input_system.tts_engine - INFO - 开始朗读: 第三句话
+2025-07-31 09:15:30,296 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 09:15:30,803 - input_system.tts_engine - INFO - 朗读完成: 第三句话
+2025-07-31 09:20:51,827 - input_system.tts_engine - INFO - TTS引擎初始化成功
+2025-07-31 09:20:51,896 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 09:20:51,896 - input_system.tts_engine - INFO - 开始朗读: 你好
+2025-07-31 09:20:51,954 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 09:20:53,511 - input_system.tts_engine - INFO - 朗读完成: 你好
+2025-07-31 09:20:54,017 - input_system.tts_engine - INFO - 开始朗读: 世界
+2025-07-31 09:20:54,102 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 09:20:54,610 - input_system.tts_engine - INFO - 朗读完成: 世界
+2025-07-31 09:20:55,114 - input_system.tts_engine - INFO - 开始朗读: 测试完成
+2025-07-31 09:20:55,199 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 09:20:55,706 - input_system.tts_engine - INFO - 朗读完成: 测试完成
+2025-07-31 09:40:01,673 - input_system.tts_engine - INFO - TTS引擎初始化成功
+2025-07-31 09:40:01,746 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 09:40:01,746 - input_system.tts_engine - INFO - 开始朗读: 第一句话
+2025-07-31 09:40:03,453 - input_system.tts_engine - INFO - 朗读完成: 第一句话
+2025-07-31 09:40:03,454 - input_system.tts_engine - INFO - 开始朗读: 第二句话
+2025-07-31 09:40:05,073 - input_system.tts_engine - INFO - 朗读完成: 第二句话
+2025-07-31 09:40:05,073 - input_system.tts_engine - INFO - 开始朗读: 第三句话
+2025-07-31 09:40:06,732 - input_system.tts_engine - INFO - 朗读完成: 第三句话
+2025-07-31 09:40:30,012 - input_system.tts_engine - INFO - TTS引擎初始化成功
+2025-07-31 09:40:30,083 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 09:40:30,083 - input_system.tts_engine - INFO - 开始朗读: 第一句话
+2025-07-31 09:40:31,652 - input_system.tts_engine - INFO - 朗读完成: 第一句话
+2025-07-31 09:40:31,653 - input_system.tts_engine - INFO - 开始朗读: 第二句话
+2025-07-31 09:40:33,276 - input_system.tts_engine - INFO - 朗读完成: 第二句话
+2025-07-31 09:40:33,277 - input_system.tts_engine - INFO - 开始朗读: 第三句话
+2025-07-31 09:40:34,962 - input_system.tts_engine - INFO - 朗读完成: 第三句话
+2025-07-31 09:41:36,330 - input_system.tts_engine - INFO - TTS引擎初始化成功
+2025-07-31 09:41:36,400 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 09:41:36,400 - input_system.tts_engine - INFO - 开始朗读: 这是第一句话，应该完整朗读
+2025-07-31 09:41:40,029 - input_system.tts_engine - INFO - 朗读完成: 这是第一句话，应该完整朗读
+2025-07-31 09:41:40,030 - input_system.tts_engine - INFO - 开始朗读: 这是第二句话，也应该完整朗读
+2025-07-31 09:41:43,915 - input_system.tts_engine - INFO - 朗读完成: 这是第二句话，也应该完整朗读
+2025-07-31 09:41:43,916 - input_system.tts_engine - INFO - 开始朗读: 这是第三句话，同样应该完整朗读
+2025-07-31 09:41:48,122 - input_system.tts_engine - INFO - 朗读完成: 这是第三句话，同样应该完整朗读
+2025-07-31 09:42:49,350 - input_system.tts_engine - INFO - TTS引擎初始化成功
+2025-07-31 09:42:49,419 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 09:42:49,419 - input_system.tts_engine - INFO - 开始朗读: 你好世界
+2025-07-31 09:42:51,108 - input_system.tts_engine - INFO - 朗读完成: 你好世界
+2025-07-31 09:42:51,108 - input_system.tts_engine - INFO - 开始朗读: 测试中文语音
+2025-07-31 09:42:53,233 - input_system.tts_engine - INFO - 朗读完成: 测试中文语音
+2025-07-31 09:42:53,233 - input_system.tts_engine - INFO - 开始朗读: 跨平台兼容性测试
+2025-07-31 09:42:56,042 - input_system.tts_engine - INFO - 朗读完成: 跨平台兼容性测试
+2025-07-31 09:43:48,612 - input_system.tts_engine - INFO - TTS引擎初始化成功
+2025-07-31 09:43:48,681 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 09:43:48,681 - input_system.tts_engine - INFO - 开始朗读: 这是第一句话，应该完整朗读
+2025-07-31 09:43:53,303 - input_system.tts_engine - INFO - 朗读完成: 这是第一句话，应该完整朗读
+2025-07-31 09:43:53,304 - input_system.tts_engine - INFO - 开始朗读: 这是第二句话，也应该完整朗读
+2025-07-31 09:43:58,229 - input_system.tts_engine - INFO - 朗读完成: 这是第二句话，也应该完整朗读
+2025-07-31 09:44:16,800 - input_system.tts_engine - INFO - TTS引擎初始化成功
+2025-07-31 09:44:16,869 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 09:44:16,869 - input_system.tts_engine - INFO - 开始朗读: 这是第一句话，应该完整朗读
+2025-07-31 09:44:20,960 - input_system.tts_engine - INFO - 朗读完成: 这是第一句话，应该完整朗读
+2025-07-31 09:44:20,961 - input_system.tts_engine - INFO - 开始朗读: 这是第二句话，也应该完整朗读
+2025-07-31 09:44:25,345 - input_system.tts_engine - INFO - 朗读完成: 这是第二句话，也应该完整朗读
+2025-07-31 09:45:01,653 - input_system.tts_engine - INFO - TTS引擎初始化成功
+2025-07-31 09:45:01,721 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 09:45:01,721 - input_system.tts_engine - INFO - 开始朗读: 这是第一句话，应该完整朗读
+2025-07-31 09:45:07,341 - input_system.tts_engine - INFO - 朗读完成: 这是第一句话，应该完整朗读
+2025-07-31 09:45:07,342 - input_system.tts_engine - INFO - 开始朗读: 这是第二句话，也应该完整朗读
+2025-07-31 09:45:13,189 - input_system.tts_engine - INFO - 朗读完成: 这是第二句话，也应该完整朗读
+2025-07-31 09:47:53,103 - input_system.tts_engine - INFO - TTS引擎初始化成功
+2025-07-31 09:47:53,170 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 09:47:53,171 - input_system.tts_engine - INFO - 开始朗读: 这是第一句话，应该完整朗读
+2025-07-31 09:47:53,233 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 09:47:57,881 - input_system.tts_engine - INFO - 朗读完成: 这是第一句话，应该完整朗读
+2025-07-31 09:47:57,882 - input_system.tts_engine - INFO - 开始朗读: 这是第二句话，也应该完整朗读
+2025-07-31 09:47:57,959 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 09:47:58,966 - input_system.tts_engine - INFO - 朗读完成: 这是第二句话，也应该完整朗读
+2025-07-31 09:49:55,626 - input_system.tts_engine - INFO - TTS引擎初始化成功
+2025-07-31 09:49:55,695 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 09:49:55,695 - input_system.tts_engine - INFO - 开始朗读: 这是第一句话，应该完整朗读
+2025-07-31 09:49:55,758 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 09:50:01,406 - input_system.tts_engine - INFO - 朗读完成: 这是第一句话，应该完整朗读
+2025-07-31 09:50:01,406 - input_system.tts_engine - INFO - 开始朗读: 这是第二句话，也应该完整朗读
+2025-07-31 09:50:01,488 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 09:50:03,493 - input_system.tts_engine - INFO - 朗读完成: 这是第二句话，也应该完整朗读
+2025-07-31 09:52:17,081 - input_system.tts_engine - INFO - TTS引擎初始化成功
+2025-07-31 09:52:17,150 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 09:52:17,151 - input_system.tts_engine - INFO - 开始朗读: 这是第一句话，应该完整朗读
+2025-07-31 09:52:17,213 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 09:52:20,851 - input_system.tts_engine - INFO - 朗读完成: 这是第一句话，应该完整朗读
+2025-07-31 09:52:20,851 - input_system.tts_engine - INFO - 开始朗读: 这是第二句话，也应该完整朗读
+2025-07-31 09:52:20,910 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 09:52:20,911 - input_system.tts_engine - INFO - 朗读完成: 这是第二句话，也应该完整朗读
+2025-07-31 09:53:45,510 - input_system.tts_engine - INFO - TTS引擎初始化成功
+2025-07-31 09:53:45,577 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 09:53:45,577 - input_system.tts_engine - INFO - 开始朗读: 这是第一句话，应该完整朗读
+2025-07-31 09:53:45,639 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 09:53:53,160 - input_system.tts_engine - INFO - 朗读完成: 这是第一句话，应该完整朗读
+2025-07-31 09:53:53,161 - input_system.tts_engine - INFO - 开始朗读: 这是第二句话，也应该完整朗读
+2025-07-31 09:53:53,236 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 09:53:57,442 - input_system.tts_engine - INFO - 朗读完成: 这是第二句话，也应该完整朗读
+2025-07-31 09:54:40,834 - input_system.tts_engine - INFO - TTS引擎初始化成功
+2025-07-31 09:54:40,904 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 09:54:40,904 - input_system.tts_engine - INFO - 开始朗读: 这是第一句话，应该完整朗读
+2025-07-31 09:54:40,969 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 09:54:46,555 - input_system.tts_engine - INFO - 朗读完成: 这是第一句话，应该完整朗读
+2025-07-31 09:54:46,556 - input_system.tts_engine - INFO - 开始朗读: 这是第二句话，也应该完整朗读
+2025-07-31 09:54:46,626 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 09:54:48,733 - input_system.tts_engine - INFO - 朗读完成: 这是第二句话，也应该完整朗读
+2025-07-31 09:55:29,408 - input_system.tts_engine - INFO - TTS引擎初始化成功
+2025-07-31 09:55:29,476 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 09:55:29,476 - input_system.tts_engine - INFO - 开始朗读: 这是第一句话，应该完整朗读
+2025-07-31 09:55:29,538 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 09:55:36,423 - input_system.tts_engine - INFO - 朗读完成: 这是第一句话，应该完整朗读
+2025-07-31 09:55:36,425 - input_system.tts_engine - INFO - 开始朗读: 这是第二句话，也应该完整朗读
+2025-07-31 09:55:36,508 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 09:55:40,015 - input_system.tts_engine - INFO - 朗读完成: 这是第二句话，也应该完整朗读
+2025-07-31 09:57:15,670 - input_system.tts_engine - INFO - TTS引擎初始化成功
+2025-07-31 09:57:15,740 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 09:57:15,740 - input_system.tts_engine - INFO - 开始朗读: 这是第一句话，应该完整朗读
+2025-07-31 09:57:15,804 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 09:57:19,483 - input_system.tts_engine - INFO - 朗读完成: 这是第一句话，应该完整朗读
+2025-07-31 09:57:19,484 - input_system.tts_engine - INFO - 开始朗读: 这是第二句话，也应该完整朗读
+2025-07-31 09:57:19,544 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 09:57:19,545 - input_system.tts_engine - INFO - 朗读完成: 这是第二句话，也应该完整朗读
+2025-07-31 10:02:00,771 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:02:00,772 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:02:00,772 - input_system.tts_engine - INFO - 开始朗读: 这是第一句话，应该完整朗读
+2025-07-31 10:02:04,442 - input_system.tts_engine - INFO - 朗读完成: 这是第一句话，应该完整朗读
+2025-07-31 10:02:04,442 - input_system.tts_engine - INFO - 开始朗读: 这是第二句话，也应该完整朗读
+2025-07-31 10:02:04,443 - input_system.tts_engine - INFO - 朗读完成: 这是第二句话，也应该完整朗读
+2025-07-31 10:03:14,201 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:03:14,201 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:03:14,201 - input_system.tts_engine - INFO - 开始朗读: 这是第一句话
+2025-07-31 10:03:16,039 - input_system.tts_engine - INFO - 朗读完成: 这是第一句话
+2025-07-31 10:03:16,039 - input_system.tts_engine - INFO - 开始朗读: 这是第二句话
+2025-07-31 10:03:16,041 - input_system.tts_engine - INFO - 朗读完成: 这是第二句话
+2025-07-31 10:03:43,155 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:03:43,155 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:03:43,155 - input_system.tts_engine - INFO - 开始朗读: 第一句话
+2025-07-31 10:03:44,641 - input_system.tts_engine - INFO - 朗读完成: 第一句话
+2025-07-31 10:03:44,641 - input_system.tts_engine - INFO - 开始朗读: 第二句话
+2025-07-31 10:03:44,642 - input_system.tts_engine - INFO - 朗读完成: 第二句话
+2025-07-31 10:03:44,642 - input_system.tts_engine - INFO - 开始朗读: 第三句话
+2025-07-31 10:03:44,676 - input_system.tts_engine - INFO - 朗读完成: 第三句话
+2025-07-31 10:05:00,375 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:05:00,376 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:05:00,376 - input_system.tts_engine - INFO - 开始朗读: 你好世界
+2025-07-31 10:05:01,896 - input_system.tts_engine - INFO - 朗读完成: 你好世界
+2025-07-31 10:05:02,902 - input_system.tts_engine - INFO - 开始连续朗读: ['这是第一句话', '这是第二句话', '这是第三句话']
+2025-07-31 10:05:02,914 - input_system.tts_engine - INFO - 连续朗读完成: ['这是第一句话', '这是第二句话', '这是第三句话']
+2025-07-31 10:05:02,915 - input_system.tts_engine - INFO - 开始朗读: 传统方式第一句
+2025-07-31 10:05:02,917 - input_system.tts_engine - INFO - 朗读完成: 传统方式第一句
+2025-07-31 10:05:02,917 - input_system.tts_engine - INFO - 开始朗读: 传统方式第二句
+2025-07-31 10:05:02,919 - input_system.tts_engine - INFO - 朗读完成: 传统方式第二句
+2025-07-31 10:05:02,919 - input_system.tts_engine - INFO - 开始朗读: 传统方式第三句
+2025-07-31 10:05:02,922 - input_system.tts_engine - INFO - 朗读完成: 传统方式第三句
+2025-07-31 10:05:34,969 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:05:34,970 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:05:34,970 - input_system.tts_engine - INFO - 开始朗读: 你好世界
+2025-07-31 10:05:36,442 - input_system.tts_engine - INFO - 朗读完成: 你好世界
+2025-07-31 10:06:05,721 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:06:05,721 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:06:05,721 - input_system.tts_engine - INFO - 开始连续朗读: ['第一句话', '第二句话', '第三句话']
+2025-07-31 10:06:09,452 - input_system.tts_engine - INFO - 连续朗读完成: ['第一句话', '第二句话', '第三句话']
+2025-07-31 10:08:12,461 - main - INFO - EyeTalk 系统启动
+2025-07-31 10:08:12,507 - main - WARNING - 未检测到可用的摄像头设备
+2025-07-31 10:08:12,507 - main - INFO - 启动主窗口界面
+2025-07-31 10:08:13,048 - core.eye_tracker - INFO - 眼动追踪器初始化完成
+2025-07-31 10:08:13,048 - core.blink_detector - INFO - 眨眼检测器初始化完成
+2025-07-31 10:08:13,048 - core.calibration - INFO - 校准系统初始化完成
+2025-07-31 10:08:13,049 - utils.file_utils - INFO - 成功加载JSON文件: data/pinyin_dict.json
+2025-07-31 10:08:13,049 - input_system.pinyin_input - INFO - 拼音输入处理器初始化完成，词典包含 363 个拼音
+2025-07-31 10:08:13,049 - utils.file_utils - INFO - 成功加载JSON文件: data/pinyin_dict.json
+2025-07-31 10:08:13,050 - utils.file_utils - INFO - 成功加载JSON文件: data/single_letter_predictions.json
+2025-07-31 10:08:13,148 - input_system.word_predictor - INFO - THUOCL词汇预测器初始化完成，词频统计包含 4072 个词
+2025-07-31 10:08:13,477 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:08:13,477 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:08:13,502 - ui.calibration_ui - INFO - 校准界面初始化完成
+2025-07-31 10:08:13,502 - ui.main_window - INFO - 核心组件初始化完成
+2025-07-31 10:08:13,527 - ui.main_window - INFO - 1920*1080分辨率适配主窗口初始化完成
+2025-07-31 10:08:16,214 - ui.main_window - INFO - 启动全屏模式
+2025-07-31 10:08:20,262 - input_system.tts_engine - INFO - 开始朗读: 好
+2025-07-31 10:08:21,220 - input_system.tts_engine - INFO - 朗读完成: 好
+2025-07-31 10:08:21,220 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 10:08:21,220 - ui.main_window - INFO - 选择候选词: 好
+2025-07-31 10:08:22,358 - input_system.tts_engine - INFO - 开始朗读: 朋友
+2025-07-31 10:08:22,404 - input_system.tts_engine - INFO - 朗读完成: 朋友
+2025-07-31 10:08:22,404 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 10:08:22,404 - ui.main_window - INFO - 选择候选词: 朋友
+2025-07-31 10:08:25,415 - input_system.tts_engine - INFO - 开始朗读: 不可以
+2025-07-31 10:08:25,682 - input_system.tts_engine - INFO - 朗读完成: 不可以
+2025-07-31 10:08:25,683 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 10:08:25,683 - ui.main_window - INFO - 选择候选词: 不可以
+2025-07-31 10:08:27,465 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:08:27,465 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:08:27,465 - input_system.tts_engine - INFO - 开始朗读: 好朋友不可以
+2025-07-31 10:08:27,466 - input_system.tts_engine - INFO - 朗读完成: 好朋友不可以
+2025-07-31 10:08:27,466 - ui.main_window - INFO - 朗读按钮TTS结果: True
+2025-07-31 10:08:27,466 - ui.main_window - INFO - 朗读按钮点击，文本: 好朋友不可以
+2025-07-31 10:08:29,807 - input_system.tts_engine - INFO - 开始朗读: 好朋友不可以
+2025-07-31 10:08:29,809 - input_system.tts_engine - INFO - 朗读完成: 好朋友不可以
+2025-07-31 10:08:29,809 - ui.main_window - INFO - 朗读按钮TTS结果: True
+2025-07-31 10:08:29,809 - ui.main_window - INFO - 朗读按钮点击，文本: 好朋友不可以
+2025-07-31 10:08:31,431 - input_system.tts_engine - INFO - 开始朗读: 不想
+2025-07-31 10:08:31,461 - input_system.tts_engine - INFO - 朗读完成: 不想
+2025-07-31 10:08:31,461 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 10:08:31,461 - ui.main_window - INFO - 选择候选词: 不想
+2025-07-31 10:08:33,328 - input_system.tts_engine - INFO - 开始朗读: 朋友
+2025-07-31 10:08:33,365 - input_system.tts_engine - INFO - 朗读完成: 朋友
+2025-07-31 10:08:33,365 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 10:08:33,365 - ui.main_window - INFO - 选择候选词: 朋友
+2025-07-31 10:08:34,255 - ui.main_window - INFO - 通过Escape键退出全屏模式
+2025-07-31 10:09:49,884 - ui.main_window - INFO - 功能按键点击: 喝水
+2025-07-31 10:09:49,887 - input_system.tts_engine - INFO - 开始朗读: 喝水
+2025-07-31 10:09:49,900 - input_system.tts_engine - INFO - 朗读完成: 喝水
+2025-07-31 10:09:49,900 - ui.main_window - INFO - TTS speak结果: True
+2025-07-31 10:11:33,474 - main - INFO - EyeTalk 系统启动
+2025-07-31 10:11:33,509 - main - WARNING - 未检测到可用的摄像头设备
+2025-07-31 10:11:33,510 - main - INFO - 启动主窗口界面
+2025-07-31 10:11:33,693 - core.eye_tracker - INFO - 眼动追踪器初始化完成
+2025-07-31 10:11:33,693 - core.blink_detector - INFO - 眨眼检测器初始化完成
+2025-07-31 10:11:33,693 - core.calibration - INFO - 校准系统初始化完成
+2025-07-31 10:11:33,694 - utils.file_utils - INFO - 成功加载JSON文件: data/pinyin_dict.json
+2025-07-31 10:11:33,694 - input_system.pinyin_input - INFO - 拼音输入处理器初始化完成，词典包含 363 个拼音
+2025-07-31 10:11:33,695 - utils.file_utils - INFO - 成功加载JSON文件: data/pinyin_dict.json
+2025-07-31 10:11:33,695 - utils.file_utils - INFO - 成功加载JSON文件: data/single_letter_predictions.json
+2025-07-31 10:11:33,794 - input_system.word_predictor - INFO - THUOCL词汇预测器初始化完成，词频统计包含 4072 个词
+2025-07-31 10:11:34,072 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:11:34,072 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:11:34,087 - ui.calibration_ui - INFO - 校准界面初始化完成
+2025-07-31 10:11:34,088 - ui.main_window - INFO - 核心组件初始化完成
+2025-07-31 10:11:34,102 - ui.main_window - INFO - 1920*1080分辨率适配主窗口初始化完成
+2025-07-31 10:11:35,618 - ui.main_window - INFO - 启动全屏模式
+2025-07-31 10:11:38,647 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:11:38,647 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:11:38,647 - input_system.tts_engine - INFO - 开始朗读: 不好
+2025-07-31 10:11:39,705 - input_system.tts_engine - INFO - 朗读完成: 不好
+2025-07-31 10:11:39,705 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 10:11:39,705 - ui.main_window - INFO - 选择候选词: 不好
+2025-07-31 10:11:41,567 - input_system.tts_engine - INFO - 开始朗读: 不好是
+2025-07-31 10:11:41,608 - input_system.tts_engine - INFO - 朗读完成: 不好是
+2025-07-31 10:11:41,609 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 10:11:41,609 - ui.main_window - INFO - 选择候选词: 是
+2025-07-31 10:11:46,343 - input_system.tts_engine - INFO - 开始朗读: 不好是不客气
+2025-07-31 10:11:46,618 - input_system.tts_engine - INFO - 朗读完成: 不好是不客气
+2025-07-31 10:11:46,619 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 10:11:46,619 - ui.main_window - INFO - 选择候选词: 不客气
+2025-07-31 10:11:47,902 - input_system.tts_engine - INFO - 开始朗读: 不好是不客气
+2025-07-31 10:11:47,906 - input_system.tts_engine - INFO - 朗读完成: 不好是不客气
+2025-07-31 10:11:47,906 - ui.main_window - INFO - 朗读按钮TTS结果: True
+2025-07-31 10:11:47,907 - ui.main_window - INFO - 朗读按钮点击，文本: 不好是不客气
+2025-07-31 10:11:50,431 - ui.main_window - INFO - 通过Escape键退出全屏模式
+2025-07-31 10:13:39,654 - main - INFO - EyeTalk 系统启动
+2025-07-31 10:13:39,690 - main - WARNING - 未检测到可用的摄像头设备
+2025-07-31 10:13:39,690 - main - INFO - 启动主窗口界面
+2025-07-31 10:13:39,885 - core.eye_tracker - INFO - 眼动追踪器初始化完成
+2025-07-31 10:13:39,885 - core.blink_detector - INFO - 眨眼检测器初始化完成
+2025-07-31 10:13:39,885 - core.calibration - INFO - 校准系统初始化完成
+2025-07-31 10:13:39,886 - utils.file_utils - INFO - 成功加载JSON文件: data/pinyin_dict.json
+2025-07-31 10:13:39,886 - input_system.pinyin_input - INFO - 拼音输入处理器初始化完成，词典包含 363 个拼音
+2025-07-31 10:13:39,887 - utils.file_utils - INFO - 成功加载JSON文件: data/pinyin_dict.json
+2025-07-31 10:13:39,888 - utils.file_utils - INFO - 成功加载JSON文件: data/single_letter_predictions.json
+2025-07-31 10:13:39,985 - input_system.word_predictor - INFO - THUOCL词汇预测器初始化完成，词频统计包含 4072 个词
+2025-07-31 10:13:40,273 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:13:40,274 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:13:40,288 - ui.calibration_ui - INFO - 校准界面初始化完成
+2025-07-31 10:13:40,288 - ui.main_window - INFO - 核心组件初始化完成
+2025-07-31 10:13:40,301 - ui.main_window - INFO - 1920*1080分辨率适配主窗口初始化完成
+2025-07-31 10:13:41,583 - ui.main_window - INFO - 启动全屏模式
+2025-07-31 10:13:43,990 - ui.main_window - INFO - 准备朗读完整文本: 不好
+2025-07-31 10:13:44,060 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:13:44,060 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:13:44,060 - input_system.tts_engine - INFO - 开始朗读: 不好
+2025-07-31 10:13:45,128 - input_system.tts_engine - INFO - 朗读完成: 不好
+2025-07-31 10:13:45,128 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 10:13:45,128 - ui.main_window - INFO - 选择候选词: 不好
+2025-07-31 10:13:46,133 - ui.main_window - INFO - 准备朗读完整文本: 不好朋友
+2025-07-31 10:13:46,134 - input_system.tts_engine - INFO - 开始朗读: 不好朋友
+2025-07-31 10:13:46,172 - input_system.tts_engine - INFO - 朗读完成: 不好朋友
+2025-07-31 10:13:46,172 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 10:13:46,172 - ui.main_window - INFO - 选择候选词: 朋友
+2025-07-31 10:13:48,750 - ui.main_window - INFO - 准备朗读完整文本: 不好朋友热
+2025-07-31 10:13:48,750 - input_system.tts_engine - INFO - 开始朗读: 不好朋友热
+2025-07-31 10:13:48,796 - input_system.tts_engine - INFO - 朗读完成: 不好朋友热
+2025-07-31 10:13:48,796 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 10:13:48,796 - ui.main_window - INFO - 选择候选词: 热
+2025-07-31 10:13:50,886 - input_system.tts_engine - INFO - 开始朗读: 不好朋友热
+2025-07-31 10:13:50,895 - input_system.tts_engine - INFO - 朗读完成: 不好朋友热
+2025-07-31 10:13:50,895 - ui.main_window - INFO - 朗读按钮TTS结果: True
+2025-07-31 10:13:50,895 - ui.main_window - INFO - 朗读按钮点击，文本: 不好朋友热
+2025-07-31 10:13:53,229 - ui.main_window - INFO - 通过Escape键退出全屏模式
+2025-07-31 10:13:54,942 - ui.main_window - ERROR - 关闭窗口时出错: 'EyeTracker' object has no attribute 'stop'
+2025-07-31 10:13:57,733 - ui.main_window - ERROR - 关闭窗口时出错: 'EyeTracker' object has no attribute 'stop'
+2025-07-31 10:15:00,967 - main - INFO - EyeTalk 系统启动
+2025-07-31 10:15:01,003 - main - WARNING - 未检测到可用的摄像头设备
+2025-07-31 10:15:01,003 - main - INFO - 启动主窗口界面
+2025-07-31 10:15:01,199 - core.eye_tracker - INFO - 眼动追踪器初始化完成
+2025-07-31 10:15:01,199 - core.blink_detector - INFO - 眨眼检测器初始化完成
+2025-07-31 10:15:01,199 - core.calibration - INFO - 校准系统初始化完成
+2025-07-31 10:15:01,200 - utils.file_utils - INFO - 成功加载JSON文件: data/pinyin_dict.json
+2025-07-31 10:15:01,200 - input_system.pinyin_input - INFO - 拼音输入处理器初始化完成，词典包含 363 个拼音
+2025-07-31 10:15:01,201 - utils.file_utils - INFO - 成功加载JSON文件: data/pinyin_dict.json
+2025-07-31 10:15:01,202 - utils.file_utils - INFO - 成功加载JSON文件: data/single_letter_predictions.json
+2025-07-31 10:15:01,295 - input_system.word_predictor - INFO - THUOCL词汇预测器初始化完成，词频统计包含 4072 个词
+2025-07-31 10:15:01,578 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:15:01,578 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:15:01,593 - ui.calibration_ui - INFO - 校准界面初始化完成
+2025-07-31 10:15:01,593 - ui.main_window - INFO - 核心组件初始化完成
+2025-07-31 10:15:01,606 - ui.main_window - INFO - 1920*1080分辨率适配主窗口初始化完成
+2025-07-31 10:15:03,047 - ui.main_window - INFO - 启动全屏模式
+2025-07-31 10:15:05,709 - ui.main_window - INFO - 准备朗读完整文本: 不好
+2025-07-31 10:15:05,779 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:15:05,779 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:15:05,779 - input_system.tts_engine - INFO - 开始朗读: 不好
+2025-07-31 10:15:06,812 - input_system.tts_engine - INFO - 朗读完成: 不好
+2025-07-31 10:15:06,813 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 10:15:06,813 - ui.main_window - INFO - 选择候选词: 不好
+2025-07-31 10:15:07,758 - ui.main_window - INFO - 准备朗读完整文本: 不好朋友
+2025-07-31 10:15:07,758 - input_system.tts_engine - INFO - 开始朗读: 不好朋友
+2025-07-31 10:15:07,800 - input_system.tts_engine - INFO - 朗读完成: 不好朋友
+2025-07-31 10:15:07,800 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 10:15:07,800 - ui.main_window - INFO - 选择候选词: 朋友
+2025-07-31 10:15:10,462 - ui.main_window - INFO - 准备朗读完整文本: 不好朋友不客气
+2025-07-31 10:15:10,462 - input_system.tts_engine - INFO - 开始朗读: 不好朋友不客气
+2025-07-31 10:15:10,743 - input_system.tts_engine - INFO - 朗读完成: 不好朋友不客气
+2025-07-31 10:15:10,744 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 10:15:10,744 - ui.main_window - INFO - 选择候选词: 不客气
+2025-07-31 10:15:12,373 - ui.main_window - INFO - 准备朗读完整文本: 不好朋友不客气再见
+2025-07-31 10:15:12,374 - input_system.tts_engine - INFO - 开始朗读: 不好朋友不客气再见
+2025-07-31 10:15:12,412 - input_system.tts_engine - INFO - 朗读完成: 不好朋友不客气再见
+2025-07-31 10:15:12,412 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 10:15:12,412 - ui.main_window - INFO - 选择候选词: 再见
+2025-07-31 10:15:13,189 - input_system.tts_engine - INFO - 开始朗读: 不好朋友不客气再见
+2025-07-31 10:15:13,192 - input_system.tts_engine - INFO - 朗读完成: 不好朋友不客气再见
+2025-07-31 10:15:13,192 - ui.main_window - INFO - 朗读按钮TTS结果: True
+2025-07-31 10:15:13,192 - ui.main_window - INFO - 朗读按钮点击，文本: 不好朋友不客气再见
+2025-07-31 10:15:15,774 - ui.main_window - INFO - 准备朗读完整文本: 不好朋友不客气再见打针
+2025-07-31 10:15:15,774 - input_system.tts_engine - INFO - 开始朗读: 不好朋友不客气再见打针
+2025-07-31 10:15:15,802 - input_system.tts_engine - INFO - 朗读完成: 不好朋友不客气再见打针
+2025-07-31 10:15:15,803 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 10:15:15,803 - ui.main_window - INFO - 选择候选词: 打针
+2025-07-31 10:15:17,173 - input_system.tts_engine - INFO - 开始朗读: 不好朋友不客气再见打针
+2025-07-31 10:15:17,176 - input_system.tts_engine - INFO - 朗读完成: 不好朋友不客气再见打针
+2025-07-31 10:15:17,176 - ui.main_window - INFO - 朗读按钮TTS结果: True
+2025-07-31 10:15:17,176 - ui.main_window - INFO - 朗读按钮点击，文本: 不好朋友不客气再见打针
+2025-07-31 10:15:19,869 - ui.main_window - INFO - 准备朗读完整文本: 不好朋友不客气再见打针高兴
+2025-07-31 10:15:19,870 - input_system.tts_engine - INFO - 开始朗读: 不好朋友不客气再见打针高兴
+2025-07-31 10:15:19,924 - input_system.tts_engine - INFO - 朗读完成: 不好朋友不客气再见打针高兴
+2025-07-31 10:15:19,924 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 10:15:19,924 - ui.main_window - INFO - 选择候选词: 高兴
+2025-07-31 10:15:20,597 - input_system.tts_engine - INFO - 开始朗读: 不好朋友不客气再见打针高兴
+2025-07-31 10:15:20,601 - input_system.tts_engine - INFO - 朗读完成: 不好朋友不客气再见打针高兴
+2025-07-31 10:15:20,601 - ui.main_window - INFO - 朗读按钮TTS结果: True
+2025-07-31 10:15:20,601 - ui.main_window - INFO - 朗读按钮点击，文本: 不好朋友不客气再见打针高兴
+2025-07-31 10:15:24,186 - ui.main_window - INFO - 通过Escape键退出全屏模式
+2025-07-31 10:16:55,612 - input_system.tts_engine - INFO - 开始朗读: 不好朋友不客气再见打针高兴
+2025-07-31 10:16:55,615 - input_system.tts_engine - INFO - 朗读完成: 不好朋友不客气再见打针高兴
+2025-07-31 10:16:55,615 - ui.main_window - INFO - 朗读按钮TTS结果: True
+2025-07-31 10:16:55,615 - ui.main_window - INFO - 朗读按钮点击，文本: 不好朋友不客气再见打针高兴
+2025-07-31 10:16:57,734 - ui.main_window - INFO - 准备朗读完整文本: 不好朋友不客气再见打针高兴朋友
+2025-07-31 10:16:57,734 - input_system.tts_engine - INFO - 开始朗读: 不好朋友不客气再见打针高兴朋友
+2025-07-31 10:16:57,748 - input_system.tts_engine - INFO - 朗读完成: 不好朋友不客气再见打针高兴朋友
+2025-07-31 10:16:57,748 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 10:16:57,749 - ui.main_window - INFO - 选择候选词: 朋友
+2025-07-31 10:17:02,798 - input_system.tts_engine - INFO - 开始朗读: 不好朋友不客气再见打针高兴朋友
+2025-07-31 10:17:02,803 - input_system.tts_engine - INFO - 朗读完成: 不好朋友不客气再见打针高兴朋友
+2025-07-31 10:17:02,803 - ui.main_window - INFO - 朗读按钮TTS结果: True
+2025-07-31 10:17:02,803 - ui.main_window - INFO - 朗读按钮点击，文本: 不好朋友不客气再见打针高兴朋友
+2025-07-31 10:17:04,001 - ui.main_window - INFO - 准备朗读完整文本: 不好朋友不客气再见打针高兴朋友喝
+2025-07-31 10:17:04,001 - input_system.tts_engine - INFO - 开始朗读: 不好朋友不客气再见打针高兴朋友喝
+2025-07-31 10:17:04,019 - input_system.tts_engine - INFO - 朗读完成: 不好朋友不客气再见打针高兴朋友喝
+2025-07-31 10:17:04,019 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 10:17:04,019 - ui.main_window - INFO - 选择候选词: 喝
+2025-07-31 10:17:15,098 - main - INFO - EyeTalk 系统启动
+2025-07-31 10:17:15,138 - main - WARNING - 未检测到可用的摄像头设备
+2025-07-31 10:17:15,138 - main - INFO - 启动主窗口界面
+2025-07-31 10:17:15,318 - core.eye_tracker - INFO - 眼动追踪器初始化完成
+2025-07-31 10:17:15,319 - core.blink_detector - INFO - 眨眼检测器初始化完成
+2025-07-31 10:17:15,319 - core.calibration - INFO - 校准系统初始化完成
+2025-07-31 10:17:15,319 - utils.file_utils - INFO - 成功加载JSON文件: data/pinyin_dict.json
+2025-07-31 10:17:15,319 - input_system.pinyin_input - INFO - 拼音输入处理器初始化完成，词典包含 363 个拼音
+2025-07-31 10:17:15,320 - utils.file_utils - INFO - 成功加载JSON文件: data/pinyin_dict.json
+2025-07-31 10:17:15,320 - utils.file_utils - INFO - 成功加载JSON文件: data/single_letter_predictions.json
+2025-07-31 10:17:15,419 - input_system.word_predictor - INFO - THUOCL词汇预测器初始化完成，词频统计包含 4072 个词
+2025-07-31 10:17:15,689 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:17:15,689 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:17:15,703 - ui.calibration_ui - INFO - 校准界面初始化完成
+2025-07-31 10:17:15,703 - ui.main_window - INFO - 核心组件初始化完成
+2025-07-31 10:17:15,717 - ui.main_window - INFO - 1920*1080分辨率适配主窗口初始化完成
+2025-07-31 10:17:17,039 - ui.main_window - INFO - 启动全屏模式
+2025-07-31 10:17:19,825 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:17:19,826 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:17:19,826 - input_system.tts_engine - INFO - 开始朗读: 朋友
+2025-07-31 10:17:20,924 - input_system.tts_engine - INFO - 朗读完成: 朋友
+2025-07-31 10:17:20,924 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 10:17:20,924 - ui.main_window - INFO - 选择候选词: 朋友
+2025-07-31 10:17:21,805 - input_system.tts_engine - INFO - 开始朗读: 朋友不好
+2025-07-31 10:17:21,841 - input_system.tts_engine - INFO - 朗读完成: 朋友不好
+2025-07-31 10:17:21,841 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 10:17:21,841 - ui.main_window - INFO - 选择候选词: 不好
+2025-07-31 10:17:24,870 - input_system.tts_engine - INFO - 开始朗读: 朋友不好是
+2025-07-31 10:17:25,138 - input_system.tts_engine - INFO - 朗读完成: 朋友不好是
+2025-07-31 10:17:25,139 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 10:17:25,139 - ui.main_window - INFO - 选择候选词: 是
+2025-07-31 10:17:26,341 - input_system.tts_engine - INFO - 开始朗读: 朋友不好是
+2025-07-31 10:17:26,344 - input_system.tts_engine - INFO - 朗读完成: 朋友不好是
+2025-07-31 10:17:26,345 - ui.main_window - INFO - 朗读按钮TTS结果: True
+2025-07-31 10:17:26,345 - ui.main_window - INFO - 朗读按钮点击，文本: 朋友不好是
+2025-07-31 10:17:28,274 - ui.main_window - INFO - 通过Escape键退出全屏模式
+2025-07-31 10:18:43,023 - main - INFO - EyeTalk 系统启动
+2025-07-31 10:18:43,063 - main - WARNING - 未检测到可用的摄像头设备
+2025-07-31 10:18:43,063 - main - INFO - 启动主窗口界面
+2025-07-31 10:18:43,255 - core.eye_tracker - INFO - 眼动追踪器初始化完成
+2025-07-31 10:18:43,255 - core.blink_detector - INFO - 眨眼检测器初始化完成
+2025-07-31 10:18:43,255 - core.calibration - INFO - 校准系统初始化完成
+2025-07-31 10:18:43,256 - utils.file_utils - INFO - 成功加载JSON文件: data/pinyin_dict.json
+2025-07-31 10:18:43,257 - input_system.pinyin_input - INFO - 拼音输入处理器初始化完成，词典包含 363 个拼音
+2025-07-31 10:18:43,257 - utils.file_utils - INFO - 成功加载JSON文件: data/pinyin_dict.json
+2025-07-31 10:18:43,258 - utils.file_utils - INFO - 成功加载JSON文件: data/single_letter_predictions.json
+2025-07-31 10:18:43,354 - input_system.word_predictor - INFO - THUOCL词汇预测器初始化完成，词频统计包含 4072 个词
+2025-07-31 10:18:43,644 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:18:43,644 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:18:43,658 - ui.calibration_ui - INFO - 校准界面初始化完成
+2025-07-31 10:18:43,658 - ui.main_window - INFO - 核心组件初始化完成
+2025-07-31 10:18:43,672 - ui.main_window - INFO - 1920*1080分辨率适配主窗口初始化完成
+2025-07-31 10:18:45,005 - ui.main_window - INFO - 启动全屏模式
+2025-07-31 10:18:47,222 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:18:47,222 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:18:47,222 - input_system.tts_engine - INFO - 开始朗读: 请
+2025-07-31 10:18:48,232 - input_system.tts_engine - INFO - 朗读完成: 请
+2025-07-31 10:18:48,232 - ui.main_window - INFO - 朗读按钮TTS结果: True
+2025-07-31 10:18:48,232 - ui.main_window - INFO - 朗读按钮点击，文本: 请
+2025-07-31 10:18:48,232 - ui.main_window - INFO - 选择候选词: 请
+2025-07-31 10:18:49,358 - input_system.tts_engine - INFO - 开始朗读: 请不好
+2025-07-31 10:18:49,405 - input_system.tts_engine - INFO - 朗读完成: 请不好
+2025-07-31 10:18:49,405 - ui.main_window - INFO - 朗读按钮TTS结果: True
+2025-07-31 10:18:49,405 - ui.main_window - INFO - 朗读按钮点击，文本: 请不好
+2025-07-31 10:18:49,405 - ui.main_window - INFO - 选择候选词: 不好
+2025-07-31 10:18:51,893 - input_system.tts_engine - INFO - 开始朗读: 请不好朋友
+2025-07-31 10:18:52,208 - input_system.tts_engine - INFO - 朗读完成: 请不好朋友
+2025-07-31 10:18:52,208 - ui.main_window - INFO - 朗读按钮TTS结果: True
+2025-07-31 10:18:52,209 - ui.main_window - INFO - 朗读按钮点击，文本: 请不好朋友
+2025-07-31 10:18:52,209 - ui.main_window - INFO - 选择候选词: 朋友
+2025-07-31 10:18:53,902 - input_system.tts_engine - INFO - 开始朗读: 请不好朋友不好
+2025-07-31 10:18:53,946 - input_system.tts_engine - INFO - 朗读完成: 请不好朋友不好
+2025-07-31 10:18:53,946 - ui.main_window - INFO - 朗读按钮TTS结果: True
+2025-07-31 10:18:53,946 - ui.main_window - INFO - 朗读按钮点击，文本: 请不好朋友不好
+2025-07-31 10:18:53,946 - ui.main_window - INFO - 选择候选词: 不好
+2025-07-31 10:18:54,902 - input_system.tts_engine - INFO - 开始朗读: 请不好朋友不好
+2025-07-31 10:18:54,906 - input_system.tts_engine - INFO - 朗读完成: 请不好朋友不好
+2025-07-31 10:18:54,907 - ui.main_window - INFO - 朗读按钮TTS结果: True
+2025-07-31 10:18:54,907 - ui.main_window - INFO - 朗读按钮点击，文本: 请不好朋友不好
+2025-07-31 10:18:58,368 - ui.main_window - INFO - 通过Escape键退出全屏模式
+2025-07-31 10:19:34,237 - ui.main_window - ERROR - 关闭窗口时出错: 'EyeTracker' object has no attribute 'stop'
+2025-07-31 10:20:06,470 - main - INFO - EyeTalk 系统启动
+2025-07-31 10:20:06,507 - main - WARNING - 未检测到可用的摄像头设备
+2025-07-31 10:20:06,507 - main - INFO - 启动主窗口界面
+2025-07-31 10:20:06,710 - core.eye_tracker - INFO - 眼动追踪器初始化完成
+2025-07-31 10:20:06,710 - core.blink_detector - INFO - 眨眼检测器初始化完成
+2025-07-31 10:20:06,710 - core.calibration - INFO - 校准系统初始化完成
+2025-07-31 10:20:06,711 - utils.file_utils - INFO - 成功加载JSON文件: data/pinyin_dict.json
+2025-07-31 10:20:06,711 - input_system.pinyin_input - INFO - 拼音输入处理器初始化完成，词典包含 363 个拼音
+2025-07-31 10:20:06,712 - utils.file_utils - INFO - 成功加载JSON文件: data/pinyin_dict.json
+2025-07-31 10:20:06,713 - utils.file_utils - INFO - 成功加载JSON文件: data/single_letter_predictions.json
+2025-07-31 10:20:06,812 - input_system.word_predictor - INFO - THUOCL词汇预测器初始化完成，词频统计包含 4072 个词
+2025-07-31 10:20:07,107 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:20:07,108 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:20:07,122 - ui.calibration_ui - INFO - 校准界面初始化完成
+2025-07-31 10:20:07,122 - ui.main_window - INFO - 核心组件初始化完成
+2025-07-31 10:20:07,137 - ui.main_window - INFO - 1920*1080分辨率适配主窗口初始化完成
+2025-07-31 10:20:08,994 - ui.main_window - INFO - 启动全屏模式
+2025-07-31 10:20:11,538 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:20:11,538 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:20:11,539 - input_system.tts_engine - INFO - 开始朗读: 朋友
+2025-07-31 10:20:12,596 - input_system.tts_engine - INFO - 朗读完成: 朋友
+2025-07-31 10:20:12,597 - ui.main_window - INFO - 朗读按钮TTS结果: True
+2025-07-31 10:20:12,597 - ui.main_window - INFO - 朗读按钮点击，文本: 朋友
+2025-07-31 10:20:12,597 - ui.main_window - INFO - 选择候选词: 朋友
+2025-07-31 10:20:13,365 - input_system.tts_engine - INFO - 开始朗读: 朋友不好
+2025-07-31 10:20:13,366 - input_system.tts_engine - INFO - 朗读完成: 朋友不好
+2025-07-31 10:20:13,366 - ui.main_window - INFO - 朗读按钮TTS结果: True
+2025-07-31 10:20:13,367 - ui.main_window - INFO - 朗读按钮点击，文本: 朋友不好
+2025-07-31 10:20:13,367 - ui.main_window - INFO - 选择候选词: 不好
+2025-07-31 10:20:15,325 - input_system.tts_engine - INFO - 开始朗读: 朋友不好不客气
+2025-07-31 10:20:15,326 - input_system.tts_engine - INFO - 朗读完成: 朋友不好不客气
+2025-07-31 10:20:15,326 - ui.main_window - INFO - 朗读按钮TTS结果: True
+2025-07-31 10:20:15,326 - ui.main_window - INFO - 朗读按钮点击，文本: 朋友不好不客气
+2025-07-31 10:20:15,326 - ui.main_window - INFO - 选择候选词: 不客气
+2025-07-31 10:20:17,535 - input_system.tts_engine - INFO - 开始朗读: 朋友不好不客气会
+2025-07-31 10:20:17,537 - input_system.tts_engine - INFO - 朗读完成: 朋友不好不客气会
+2025-07-31 10:20:17,537 - ui.main_window - INFO - 朗读按钮TTS结果: True
+2025-07-31 10:20:17,537 - ui.main_window - INFO - 朗读按钮点击，文本: 朋友不好不客气会
+2025-07-31 10:20:17,537 - ui.main_window - INFO - 选择候选词: 会
+2025-07-31 10:20:19,807 - input_system.tts_engine - INFO - 开始朗读: 朋友不好不客气会小心
+2025-07-31 10:20:19,809 - input_system.tts_engine - INFO - 朗读完成: 朋友不好不客气会小心
+2025-07-31 10:20:19,809 - ui.main_window - INFO - 朗读按钮TTS结果: True
+2025-07-31 10:20:19,809 - ui.main_window - INFO - 朗读按钮点击，文本: 朋友不好不客气会小心
+2025-07-31 10:20:19,809 - ui.main_window - INFO - 选择候选词: 小心
+2025-07-31 10:20:23,268 - input_system.tts_engine - INFO - 开始朗读: 朋友不好不客气会小心手指
+2025-07-31 10:20:23,269 - input_system.tts_engine - INFO - 朗读完成: 朋友不好不客气会小心手指
+2025-07-31 10:20:23,269 - ui.main_window - INFO - 朗读按钮TTS结果: True
+2025-07-31 10:20:23,269 - ui.main_window - INFO - 朗读按钮点击，文本: 朋友不好不客气会小心手指
+2025-07-31 10:20:23,269 - ui.main_window - INFO - 选择候选词: 手指
+2025-07-31 10:20:27,884 - ui.main_window - INFO - 功能按键点击: 吃饭
+2025-07-31 10:20:27,885 - input_system.tts_engine - INFO - 开始朗读: 吃饭
+2025-07-31 10:20:27,922 - input_system.tts_engine - INFO - 朗读完成: 吃饭
+2025-07-31 10:20:27,922 - ui.main_window - INFO - TTS speak结果: True
+2025-07-31 10:20:30,404 - ui.main_window - INFO - 功能按键点击: 喝水
+2025-07-31 10:20:30,405 - input_system.tts_engine - INFO - 开始朗读: 喝水
+2025-07-31 10:20:30,660 - input_system.tts_engine - INFO - 朗读完成: 喝水
+2025-07-31 10:20:30,660 - ui.main_window - INFO - TTS speak结果: True
+2025-07-31 10:20:31,246 - ui.main_window - INFO - 功能按键点击: 散步
+2025-07-31 10:20:31,246 - input_system.tts_engine - INFO - 开始朗读: 散步
+2025-07-31 10:20:31,285 - input_system.tts_engine - INFO - 朗读完成: 散步
+2025-07-31 10:20:31,285 - ui.main_window - INFO - TTS speak结果: True
+2025-07-31 10:20:31,749 - ui.main_window - INFO - 厕所功能点击: 厕所
+2025-07-31 10:20:31,750 - input_system.tts_engine - INFO - 开始朗读: 厕所
+2025-07-31 10:20:31,796 - input_system.tts_engine - INFO - 朗读完成: 厕所
+2025-07-31 10:20:31,796 - ui.main_window - INFO - TTS speak结果: True
+2025-07-31 10:20:35,019 - input_system.tts_engine - INFO - 开始朗读: 对不起
+2025-07-31 10:20:35,021 - input_system.tts_engine - INFO - 朗读完成: 对不起
+2025-07-31 10:20:35,021 - ui.main_window - INFO - 朗读按钮TTS结果: True
+2025-07-31 10:20:35,021 - ui.main_window - INFO - 朗读按钮点击，文本: 对不起
+2025-07-31 10:20:35,021 - ui.main_window - INFO - 选择候选词: 对不起
+2025-07-31 10:20:36,849 - input_system.tts_engine - INFO - 开始朗读: 对不起小心
+2025-07-31 10:20:36,850 - input_system.tts_engine - INFO - 朗读完成: 对不起小心
+2025-07-31 10:20:36,850 - ui.main_window - INFO - 朗读按钮TTS结果: True
+2025-07-31 10:20:36,850 - ui.main_window - INFO - 朗读按钮点击，文本: 对不起小心
+2025-07-31 10:20:36,850 - ui.main_window - INFO - 选择候选词: 小心
+2025-07-31 10:20:39,540 - input_system.tts_engine - INFO - 开始朗读: 对不起小心起床
+2025-07-31 10:20:39,541 - input_system.tts_engine - INFO - 朗读完成: 对不起小心起床
+2025-07-31 10:20:39,542 - ui.main_window - INFO - 朗读按钮TTS结果: True
+2025-07-31 10:20:39,542 - ui.main_window - INFO - 朗读按钮点击，文本: 对不起小心起床
+2025-07-31 10:20:39,542 - ui.main_window - INFO - 选择候选词: 起床
+2025-07-31 10:20:44,019 - input_system.tts_engine - INFO - 开始朗读: 疼
+2025-07-31 10:20:44,021 - input_system.tts_engine - INFO - 朗读完成: 疼
+2025-07-31 10:20:44,021 - ui.main_window - INFO - 朗读按钮TTS结果: True
+2025-07-31 10:20:44,021 - ui.main_window - INFO - 朗读按钮点击，文本: 疼
+2025-07-31 10:20:44,021 - ui.main_window - INFO - 选择候选词: 疼
+2025-07-31 10:20:46,912 - input_system.tts_engine - INFO - 开始朗读: 疼生日快乐
+2025-07-31 10:20:46,913 - input_system.tts_engine - INFO - 朗读完成: 疼生日快乐
+2025-07-31 10:20:46,914 - ui.main_window - INFO - 朗读按钮TTS结果: True
+2025-07-31 10:20:46,914 - ui.main_window - INFO - 朗读按钮点击，文本: 疼生日快乐
+2025-07-31 10:20:46,914 - ui.main_window - INFO - 选择候选词: 生日快乐
+2025-07-31 10:20:49,435 - ui.main_window - INFO - 通过Escape键退出全屏模式
+2025-07-31 10:20:51,668 - ui.main_window - ERROR - 关闭窗口时出错: 'EyeTracker' object has no attribute 'stop'
+2025-07-31 10:22:07,279 - main - INFO - EyeTalk 系统启动
+2025-07-31 10:22:07,320 - main - WARNING - 未检测到可用的摄像头设备
+2025-07-31 10:22:07,320 - main - INFO - 启动主窗口界面
+2025-07-31 10:22:07,498 - core.eye_tracker - INFO - 眼动追踪器初始化完成
+2025-07-31 10:22:07,498 - core.blink_detector - INFO - 眨眼检测器初始化完成
+2025-07-31 10:22:07,498 - core.calibration - INFO - 校准系统初始化完成
+2025-07-31 10:22:07,499 - utils.file_utils - INFO - 成功加载JSON文件: data/pinyin_dict.json
+2025-07-31 10:22:07,499 - input_system.pinyin_input - INFO - 拼音输入处理器初始化完成，词典包含 363 个拼音
+2025-07-31 10:22:07,500 - utils.file_utils - INFO - 成功加载JSON文件: data/pinyin_dict.json
+2025-07-31 10:22:07,500 - utils.file_utils - INFO - 成功加载JSON文件: data/single_letter_predictions.json
+2025-07-31 10:22:07,594 - input_system.word_predictor - INFO - THUOCL词汇预测器初始化完成，词频统计包含 4072 个词
+2025-07-31 10:22:07,877 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:22:07,877 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:22:07,901 - ui.calibration_ui - INFO - 校准界面初始化完成
+2025-07-31 10:22:07,901 - ui.main_window - INFO - 核心组件初始化完成
+2025-07-31 10:22:07,918 - ui.main_window - INFO - 1920*1080分辨率适配主窗口初始化完成
+2025-07-31 10:22:09,419 - ui.main_window - INFO - 启动全屏模式
+2025-07-31 10:22:11,503 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:22:11,503 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:22:11,503 - input_system.tts_engine - INFO - 开始朗读: 朋友
+2025-07-31 10:22:12,585 - input_system.tts_engine - INFO - 朗读完成: 朋友
+2025-07-31 10:22:12,585 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 10:22:12,586 - ui.main_window - INFO - 选择候选词: 朋友
+2025-07-31 10:22:13,678 - input_system.tts_engine - INFO - 开始朗读: 不好
+2025-07-31 10:22:13,724 - input_system.tts_engine - INFO - 朗读完成: 不好
+2025-07-31 10:22:13,724 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 10:22:13,724 - ui.main_window - INFO - 选择候选词: 不好
+2025-07-31 10:22:15,965 - input_system.tts_engine - INFO - 开始朗读: 不客气
+2025-07-31 10:22:16,011 - input_system.tts_engine - INFO - 朗读完成: 不客气
+2025-07-31 10:22:16,011 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 10:22:16,011 - ui.main_window - INFO - 选择候选词: 不客气
+2025-07-31 10:22:17,490 - ui.main_window - INFO - 通过Escape键退出全屏模式
+2025-07-31 10:22:46,862 - main - INFO - EyeTalk 系统启动
+2025-07-31 10:22:46,898 - main - WARNING - 未检测到可用的摄像头设备
+2025-07-31 10:22:46,898 - main - INFO - 启动主窗口界面
+2025-07-31 10:22:47,070 - core.eye_tracker - INFO - 眼动追踪器初始化完成
+2025-07-31 10:22:47,071 - core.blink_detector - INFO - 眨眼检测器初始化完成
+2025-07-31 10:22:47,071 - core.calibration - INFO - 校准系统初始化完成
+2025-07-31 10:22:47,072 - utils.file_utils - INFO - 成功加载JSON文件: data/pinyin_dict.json
+2025-07-31 10:22:47,072 - input_system.pinyin_input - INFO - 拼音输入处理器初始化完成，词典包含 363 个拼音
+2025-07-31 10:22:47,072 - utils.file_utils - INFO - 成功加载JSON文件: data/pinyin_dict.json
+2025-07-31 10:22:47,073 - utils.file_utils - INFO - 成功加载JSON文件: data/single_letter_predictions.json
+2025-07-31 10:22:47,171 - input_system.word_predictor - INFO - THUOCL词汇预测器初始化完成，词频统计包含 4072 个词
+2025-07-31 10:22:47,444 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:22:47,444 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:22:47,458 - ui.calibration_ui - INFO - 校准界面初始化完成
+2025-07-31 10:22:47,458 - ui.main_window - INFO - 核心组件初始化完成
+2025-07-31 10:22:47,470 - ui.main_window - INFO - 1920*1080分辨率适配主窗口初始化完成
+2025-07-31 10:22:49,673 - ui.main_window - INFO - 启动全屏模式
+2025-07-31 10:22:51,982 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:22:51,982 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:22:51,983 - input_system.tts_engine - INFO - 开始朗读: 朋友
+2025-07-31 10:22:53,044 - input_system.tts_engine - INFO - 朗读完成: 朋友
+2025-07-31 10:22:53,044 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 10:22:53,044 - ui.main_window - INFO - 选择候选词: 朋友
+2025-07-31 10:22:54,310 - input_system.tts_engine - INFO - 开始朗读: 热
+2025-07-31 10:22:54,356 - input_system.tts_engine - INFO - 朗读完成: 热
+2025-07-31 10:22:54,356 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 10:22:54,356 - ui.main_window - INFO - 选择候选词: 热
+2025-07-31 10:22:56,885 - input_system.tts_engine - INFO - 开始朗读: 不客气
+2025-07-31 10:22:57,164 - input_system.tts_engine - INFO - 朗读完成: 不客气
+2025-07-31 10:22:57,164 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 10:22:57,164 - ui.main_window - INFO - 选择候选词: 不客气
+2025-07-31 10:22:58,374 - input_system.tts_engine - INFO - 开始朗读: 朋友
+2025-07-31 10:22:58,416 - input_system.tts_engine - INFO - 朗读完成: 朋友
+2025-07-31 10:22:58,416 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 10:22:58,416 - ui.main_window - INFO - 选择候选词: 朋友
+2025-07-31 10:23:00,344 - ui.main_window - INFO - 通过Escape键退出全屏模式
+2025-07-31 10:23:06,600 - main - INFO - EyeTalk 系统启动
+2025-07-31 10:23:06,636 - main - WARNING - 未检测到可用的摄像头设备
+2025-07-31 10:23:06,637 - main - INFO - 启动主窗口界面
+2025-07-31 10:23:06,824 - core.eye_tracker - INFO - 眼动追踪器初始化完成
+2025-07-31 10:23:06,824 - core.blink_detector - INFO - 眨眼检测器初始化完成
+2025-07-31 10:23:06,824 - core.calibration - INFO - 校准系统初始化完成
+2025-07-31 10:23:06,825 - utils.file_utils - INFO - 成功加载JSON文件: data/pinyin_dict.json
+2025-07-31 10:23:06,825 - input_system.pinyin_input - INFO - 拼音输入处理器初始化完成，词典包含 363 个拼音
+2025-07-31 10:23:06,826 - utils.file_utils - INFO - 成功加载JSON文件: data/pinyin_dict.json
+2025-07-31 10:23:06,826 - utils.file_utils - INFO - 成功加载JSON文件: data/single_letter_predictions.json
+2025-07-31 10:23:06,925 - input_system.word_predictor - INFO - THUOCL词汇预测器初始化完成，词频统计包含 4072 个词
+2025-07-31 10:23:07,207 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:23:07,207 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:23:07,222 - ui.calibration_ui - INFO - 校准界面初始化完成
+2025-07-31 10:23:07,222 - ui.main_window - INFO - 核心组件初始化完成
+2025-07-31 10:23:07,234 - ui.main_window - INFO - 1920*1080分辨率适配主窗口初始化完成
+2025-07-31 10:23:08,774 - ui.main_window - INFO - 启动全屏模式
+2025-07-31 10:23:10,844 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:23:10,844 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:23:10,844 - input_system.tts_engine - INFO - 开始朗读: 不好
+2025-07-31 10:23:11,885 - input_system.tts_engine - INFO - 朗读完成: 不好
+2025-07-31 10:23:11,886 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 10:23:11,886 - ui.main_window - INFO - 选择候选词: 不好
+2025-07-31 10:23:12,629 - input_system.tts_engine - INFO - 开始朗读: 朋友
+2025-07-31 10:23:12,675 - input_system.tts_engine - INFO - 朗读完成: 朋友
+2025-07-31 10:23:12,675 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 10:23:12,675 - ui.main_window - INFO - 选择候选词: 朋友
+2025-07-31 10:23:14,549 - input_system.tts_engine - INFO - 开始朗读: 不客气
+2025-07-31 10:23:14,590 - input_system.tts_engine - INFO - 朗读完成: 不客气
+2025-07-31 10:23:14,590 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 10:23:14,590 - ui.main_window - INFO - 选择候选词: 不客气
+2025-07-31 10:23:16,732 - input_system.tts_engine - INFO - 开始朗读: 不客气
+2025-07-31 10:23:16,986 - input_system.tts_engine - INFO - 朗读完成: 不客气
+2025-07-31 10:23:16,987 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 10:23:16,987 - ui.main_window - INFO - 选择候选词: 不客气
+2025-07-31 10:23:18,214 - input_system.tts_engine - INFO - 开始朗读: 朋友
+2025-07-31 10:23:18,250 - input_system.tts_engine - INFO - 朗读完成: 朋友
+2025-07-31 10:23:18,250 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 10:23:18,250 - ui.main_window - INFO - 选择候选词: 朋友
+2025-07-31 10:23:18,509 - ui.main_window - INFO - 通过Escape键退出全屏模式
+2025-07-31 10:23:20,854 - input_system.tts_engine - INFO - 开始朗读: 不可以
+2025-07-31 10:23:20,898 - input_system.tts_engine - INFO - 朗读完成: 不可以
+2025-07-31 10:23:20,898 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 10:23:20,898 - ui.main_window - INFO - 选择候选词: 不可以
+2025-07-31 10:23:40,366 - input_system.tts_engine - INFO - 开始朗读: 朋友
+2025-07-31 10:23:40,639 - input_system.tts_engine - INFO - 朗读完成: 朋友
+2025-07-31 10:23:40,640 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 10:23:40,640 - ui.main_window - INFO - 选择候选词: 朋友
+2025-07-31 10:23:41,252 - input_system.tts_engine - INFO - 开始朗读: 不好朋友不客气不客气朋友不可以朋友
+2025-07-31 10:23:41,256 - input_system.tts_engine - INFO - 朗读完成: 不好朋友不客气不客气朋友不可以朋友
+2025-07-31 10:23:41,256 - ui.main_window - INFO - 朗读按钮TTS结果: True
+2025-07-31 10:23:41,256 - ui.main_window - INFO - 朗读按钮点击，文本: 不好朋友不客气不客气朋友不可以朋友
+2025-07-31 10:23:47,333 - input_system.tts_engine - INFO - 开始朗读: 不可以
+2025-07-31 10:23:47,372 - input_system.tts_engine - INFO - 朗读完成: 不可以
+2025-07-31 10:23:47,373 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 10:23:47,373 - ui.main_window - INFO - 选择候选词: 不可以
+2025-07-31 10:23:50,364 - input_system.tts_engine - INFO - 开始朗读: 耳朵
+2025-07-31 10:23:50,377 - input_system.tts_engine - INFO - 朗读完成: 耳朵
+2025-07-31 10:23:50,377 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 10:23:50,377 - ui.main_window - INFO - 选择候选词: 耳朵
+2025-07-31 10:23:51,068 - input_system.tts_engine - INFO - 开始朗读: 不好朋友不客气不客气朋友不可以朋友不可以耳朵
+2025-07-31 10:23:51,070 - input_system.tts_engine - INFO - 朗读完成: 不好朋友不客气不客气朋友不可以朋友不可以耳朵
+2025-07-31 10:23:51,070 - ui.main_window - INFO - 朗读按钮TTS结果: True
+2025-07-31 10:23:51,071 - ui.main_window - INFO - 朗读按钮点击，文本: 不好朋友不客气不客气朋友不可以朋友不可以耳朵
+2025-07-31 10:23:58,558 - ui.main_window - INFO - 厕所功能点击: 厕所
+2025-07-31 10:23:58,559 - input_system.tts_engine - INFO - 开始朗读: 厕所
+2025-07-31 10:23:58,593 - input_system.tts_engine - INFO - 朗读完成: 厕所
+2025-07-31 10:23:58,594 - ui.main_window - INFO - TTS speak结果: True
+2025-07-31 10:24:02,270 - input_system.tts_engine - INFO - 开始朗读: 再见
+2025-07-31 10:24:02,289 - input_system.tts_engine - INFO - 朗读完成: 再见
+2025-07-31 10:24:02,289 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 10:24:02,289 - ui.main_window - INFO - 选择候选词: 再见
+2025-07-31 10:24:03,981 - input_system.tts_engine - INFO - 开始朗读: 再见
+2025-07-31 10:24:03,984 - input_system.tts_engine - INFO - 朗读完成: 再见
+2025-07-31 10:24:03,985 - ui.main_window - INFO - 朗读按钮TTS结果: True
+2025-07-31 10:24:03,985 - ui.main_window - INFO - 朗读按钮点击，文本: 再见
+2025-07-31 10:24:07,057 - input_system.tts_engine - INFO - 开始朗读: 想
+2025-07-31 10:24:07,070 - input_system.tts_engine - INFO - 朗读完成: 想
+2025-07-31 10:24:07,070 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 10:24:07,070 - ui.main_window - INFO - 选择候选词: 想
+2025-07-31 10:24:08,020 - input_system.tts_engine - INFO - 开始朗读: 再见想
+2025-07-31 10:24:08,022 - input_system.tts_engine - INFO - 朗读完成: 再见想
+2025-07-31 10:24:08,023 - ui.main_window - INFO - 朗读按钮TTS结果: True
+2025-07-31 10:24:08,023 - ui.main_window - INFO - 朗读按钮点击，文本: 再见想
+2025-07-31 10:24:11,782 - main - INFO - EyeTalk 系统启动
+2025-07-31 10:24:11,819 - main - WARNING - 未检测到可用的摄像头设备
+2025-07-31 10:24:11,819 - main - INFO - 启动主窗口界面
+2025-07-31 10:24:12,010 - core.eye_tracker - INFO - 眼动追踪器初始化完成
+2025-07-31 10:24:12,010 - core.blink_detector - INFO - 眨眼检测器初始化完成
+2025-07-31 10:24:12,010 - core.calibration - INFO - 校准系统初始化完成
+2025-07-31 10:24:12,012 - utils.file_utils - INFO - 成功加载JSON文件: data/pinyin_dict.json
+2025-07-31 10:24:12,012 - input_system.pinyin_input - INFO - 拼音输入处理器初始化完成，词典包含 363 个拼音
+2025-07-31 10:24:12,013 - utils.file_utils - INFO - 成功加载JSON文件: data/pinyin_dict.json
+2025-07-31 10:24:12,013 - utils.file_utils - INFO - 成功加载JSON文件: data/single_letter_predictions.json
+2025-07-31 10:24:12,112 - input_system.word_predictor - INFO - THUOCL词汇预测器初始化完成，词频统计包含 4072 个词
+2025-07-31 10:24:12,391 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:24:12,392 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:24:12,407 - ui.calibration_ui - INFO - 校准界面初始化完成
+2025-07-31 10:24:12,407 - ui.main_window - INFO - 核心组件初始化完成
+2025-07-31 10:24:12,421 - ui.main_window - INFO - 1920*1080分辨率适配主窗口初始化完成
+2025-07-31 10:24:13,934 - ui.main_window - INFO - 启动全屏模式
+2025-07-31 10:24:16,059 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:24:16,059 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:24:16,059 - input_system.tts_engine - INFO - 开始朗读: 不好
+2025-07-31 10:24:17,087 - input_system.tts_engine - INFO - 朗读完成: 不好
+2025-07-31 10:24:17,088 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 10:24:17,088 - ui.main_window - INFO - 选择候选词: 不好
+2025-07-31 10:24:18,109 - input_system.tts_engine - INFO - 开始朗读: 是
+2025-07-31 10:24:18,144 - input_system.tts_engine - INFO - 朗读完成: 是
+2025-07-31 10:24:18,144 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 10:24:18,144 - ui.main_window - INFO - 选择候选词: 是
+2025-07-31 10:24:20,818 - ui.main_window - INFO - 通过Escape键退出全屏模式
+2025-07-31 10:25:13,630 - main - INFO - EyeTalk 系统启动
+2025-07-31 10:25:13,666 - main - WARNING - 未检测到可用的摄像头设备
+2025-07-31 10:25:13,666 - main - INFO - 启动主窗口界面
+2025-07-31 10:25:13,857 - core.eye_tracker - INFO - 眼动追踪器初始化完成
+2025-07-31 10:25:13,857 - core.blink_detector - INFO - 眨眼检测器初始化完成
+2025-07-31 10:25:13,857 - core.calibration - INFO - 校准系统初始化完成
+2025-07-31 10:25:13,858 - utils.file_utils - INFO - 成功加载JSON文件: data/pinyin_dict.json
+2025-07-31 10:25:13,858 - input_system.pinyin_input - INFO - 拼音输入处理器初始化完成，词典包含 363 个拼音
+2025-07-31 10:25:13,859 - utils.file_utils - INFO - 成功加载JSON文件: data/pinyin_dict.json
+2025-07-31 10:25:13,859 - utils.file_utils - INFO - 成功加载JSON文件: data/single_letter_predictions.json
+2025-07-31 10:25:13,960 - input_system.word_predictor - INFO - THUOCL词汇预测器初始化完成，词频统计包含 4072 个词
+2025-07-31 10:25:14,240 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:25:14,241 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:25:14,256 - ui.calibration_ui - INFO - 校准界面初始化完成
+2025-07-31 10:25:14,256 - ui.main_window - INFO - 核心组件初始化完成
+2025-07-31 10:25:14,268 - ui.main_window - INFO - 1920*1080分辨率适配主窗口初始化完成
+2025-07-31 10:25:15,711 - ui.main_window - INFO - 启动全屏模式
+2025-07-31 10:25:17,364 - ui.main_window - INFO - 功能按键点击: 散步
+2025-07-31 10:25:17,434 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:25:17,434 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:25:17,434 - input_system.tts_engine - INFO - 开始朗读: 散步
+2025-07-31 10:25:18,554 - input_system.tts_engine - INFO - 朗读完成: 散步
+2025-07-31 10:25:18,554 - ui.main_window - INFO - TTS speak结果: True
+2025-07-31 10:25:18,844 - ui.main_window - INFO - 功能按键点击: 喝水
+2025-07-31 10:25:18,844 - input_system.tts_engine - INFO - 开始朗读: 喝水
+2025-07-31 10:25:18,879 - input_system.tts_engine - INFO - 朗读完成: 喝水
+2025-07-31 10:25:18,879 - ui.main_window - INFO - TTS speak结果: True
+2025-07-31 10:25:20,373 - ui.main_window - INFO - 功能按键点击: 喝水
+2025-07-31 10:25:20,374 - input_system.tts_engine - INFO - 开始朗读: 喝水
+2025-07-31 10:25:20,411 - input_system.tts_engine - INFO - 朗读完成: 喝水
+2025-07-31 10:25:20,412 - ui.main_window - INFO - TTS speak结果: True
+2025-07-31 10:25:22,838 - input_system.tts_engine - INFO - 开始朗读: 可以
+2025-07-31 10:25:23,114 - input_system.tts_engine - INFO - 朗读完成: 可以
+2025-07-31 10:25:23,114 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 10:25:23,114 - ui.main_window - INFO - 选择候选词: 可以
+2025-07-31 10:25:24,341 - input_system.tts_engine - INFO - 开始朗读: 不可以
+2025-07-31 10:25:24,376 - input_system.tts_engine - INFO - 朗读完成: 不可以
+2025-07-31 10:25:24,376 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 10:25:24,376 - ui.main_window - INFO - 选择候选词: 不可以
+2025-07-31 10:25:25,456 - ui.main_window - INFO - 通过Escape键退出全屏模式
+2025-07-31 10:26:52,957 - main - INFO - EyeTalk 系统启动
+2025-07-31 10:26:52,994 - main - WARNING - 未检测到可用的摄像头设备
+2025-07-31 10:26:52,994 - main - INFO - 启动主窗口界面
+2025-07-31 10:26:53,176 - core.eye_tracker - INFO - 眼动追踪器初始化完成
+2025-07-31 10:26:53,176 - core.blink_detector - INFO - 眨眼检测器初始化完成
+2025-07-31 10:26:53,176 - core.calibration - INFO - 校准系统初始化完成
+2025-07-31 10:26:53,177 - utils.file_utils - INFO - 成功加载JSON文件: data/pinyin_dict.json
+2025-07-31 10:26:53,177 - input_system.pinyin_input - INFO - 拼音输入处理器初始化完成，词典包含 363 个拼音
+2025-07-31 10:26:53,178 - utils.file_utils - INFO - 成功加载JSON文件: data/pinyin_dict.json
+2025-07-31 10:26:53,178 - utils.file_utils - INFO - 成功加载JSON文件: data/single_letter_predictions.json
+2025-07-31 10:26:53,278 - input_system.word_predictor - INFO - THUOCL词汇预测器初始化完成，词频统计包含 4072 个词
+2025-07-31 10:26:53,560 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:26:53,560 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:26:53,573 - ui.calibration_ui - INFO - 校准界面初始化完成
+2025-07-31 10:26:53,573 - ui.main_window - INFO - 核心组件初始化完成
+2025-07-31 10:26:53,586 - ui.main_window - INFO - 1920*1080分辨率适配主窗口初始化完成
+2025-07-31 10:26:55,616 - ui.main_window - INFO - 启动全屏模式
+2025-07-31 10:26:57,725 - input_system.tts_engine - INFO - 创建新的TTS引擎实例
+2025-07-31 10:26:57,796 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:26:57,796 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:26:57,796 - input_system.tts_engine - INFO - 开始朗读: 朋友
+2025-07-31 10:26:58,841 - input_system.tts_engine - INFO - 朗读完成: 朋友
+2025-07-31 10:26:58,841 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 10:26:58,841 - ui.main_window - INFO - 选择候选词: 朋友
+2025-07-31 10:26:59,694 - input_system.tts_engine - INFO - 复用现有TTS引擎实例
+2025-07-31 10:26:59,694 - input_system.tts_engine - INFO - 开始朗读: 不好
+2025-07-31 10:26:59,735 - input_system.tts_engine - INFO - 朗读完成: 不好
+2025-07-31 10:26:59,735 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 10:26:59,735 - ui.main_window - INFO - 选择候选词: 不好
+2025-07-31 10:27:02,926 - input_system.tts_engine - INFO - 复用现有TTS引擎实例
+2025-07-31 10:27:02,926 - input_system.tts_engine - INFO - 开始朗读: 不客气
+2025-07-31 10:27:03,193 - input_system.tts_engine - INFO - 朗读完成: 不客气
+2025-07-31 10:27:03,193 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 10:27:03,193 - ui.main_window - INFO - 选择候选词: 不客气
+2025-07-31 10:27:03,852 - ui.main_window - INFO - 功能按键点击: 散步
+2025-07-31 10:27:03,853 - input_system.tts_engine - INFO - 复用现有TTS引擎实例
+2025-07-31 10:27:03,853 - input_system.tts_engine - INFO - 开始朗读: 散步
+2025-07-31 10:27:03,889 - input_system.tts_engine - INFO - 朗读完成: 散步
+2025-07-31 10:27:03,890 - ui.main_window - INFO - TTS speak结果: True
+2025-07-31 10:27:05,524 - input_system.tts_engine - INFO - 复用现有TTS引擎实例
+2025-07-31 10:27:05,525 - input_system.tts_engine - INFO - 开始朗读: 朋友不好不客气散步
+2025-07-31 10:27:05,528 - input_system.tts_engine - INFO - 朗读完成: 朋友不好不客气散步
+2025-07-31 10:27:05,528 - ui.main_window - INFO - 朗读按钮TTS结果: True
+2025-07-31 10:27:05,528 - ui.main_window - INFO - 朗读按钮点击，文本: 朋友不好不客气散步
+2025-07-31 10:27:08,046 - ui.main_window - INFO - 通过Escape键退出全屏模式
+2025-07-31 10:27:10,093 - ui.main_window - ERROR - 关闭窗口时出错: 'EyeTracker' object has no attribute 'stop'
+2025-07-31 10:30:32,310 - input_system.tts_engine - INFO - 创建新的TTS引擎实例
+2025-07-31 10:30:32,672 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:30:32,672 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:30:32,672 - input_system.tts_engine - INFO - 开始朗读: 你好世界
+2025-07-31 10:30:34,219 - input_system.tts_engine - INFO - 朗读完成: 你好世界
+2025-07-31 10:30:36,225 - input_system.tts_engine - INFO - 开始连续朗读: ['你好', '世界', '测试', '连续朗读']
+2025-07-31 10:30:37,516 - input_system.tts_engine - INFO - 连续朗读完成: ['你好', '世界', '测试', '连续朗读']
+2025-07-31 10:30:39,522 - input_system.tts_engine - INFO - 开始连续朗读: ['这是一个很长的文本。', '它包含多个句子。', '我们测试一下分段朗读功能。', '看看是否能正常工作。']
+2025-07-31 10:30:42,021 - input_system.tts_engine - INFO - 连续朗读完成: ['这是一个很长的文本。', '它包含多个句子。', '我们测试一下分段朗读功能。', '看看是否能正常工作。']
+2025-07-31 10:30:44,026 - input_system.tts_engine - INFO - 开始连续朗读: ['朋友', '不好', '不客气', '散步']
+2025-07-31 10:30:44,047 - input_system.tts_engine - INFO - 连续朗读完成: ['朋友', '不好', '不客气', '散步']
+2025-07-31 10:31:29,111 - main - INFO - EyeTalk 系统启动
+2025-07-31 10:31:29,157 - main - WARNING - 未检测到可用的摄像头设备
+2025-07-31 10:31:29,157 - main - INFO - 启动主窗口界面
+2025-07-31 10:31:29,412 - core.eye_tracker - INFO - 眼动追踪器初始化完成
+2025-07-31 10:31:29,412 - core.blink_detector - INFO - 眨眼检测器初始化完成
+2025-07-31 10:31:29,412 - core.calibration - INFO - 校准系统初始化完成
+2025-07-31 10:31:29,413 - utils.file_utils - INFO - 成功加载JSON文件: data/pinyin_dict.json
+2025-07-31 10:31:29,413 - input_system.pinyin_input - INFO - 拼音输入处理器初始化完成，词典包含 363 个拼音
+2025-07-31 10:31:29,414 - utils.file_utils - INFO - 成功加载JSON文件: data/pinyin_dict.json
+2025-07-31 10:31:29,415 - utils.file_utils - INFO - 成功加载JSON文件: data/single_letter_predictions.json
+2025-07-31 10:31:29,512 - input_system.word_predictor - INFO - THUOCL词汇预测器初始化完成，词频统计包含 4072 个词
+2025-07-31 10:31:29,819 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:31:29,819 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:31:29,835 - ui.calibration_ui - INFO - 校准界面初始化完成
+2025-07-31 10:31:29,835 - ui.main_window - INFO - 核心组件初始化完成
+2025-07-31 10:31:29,851 - ui.main_window - INFO - 1920*1080分辨率适配主窗口初始化完成
+2025-07-31 10:31:31,552 - ui.main_window - INFO - 启动全屏模式
+2025-07-31 10:31:33,493 - input_system.tts_engine - INFO - 创建新的TTS引擎实例
+2025-07-31 10:31:33,562 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:31:33,562 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:31:33,562 - input_system.tts_engine - INFO - 开始朗读: 朋友
+2025-07-31 10:31:34,651 - input_system.tts_engine - INFO - 朗读完成: 朋友
+2025-07-31 10:31:34,652 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 10:31:34,652 - ui.main_window - INFO - 选择候选词: 朋友
+2025-07-31 10:31:34,988 - input_system.tts_engine - INFO - 复用现有TTS引擎实例
+2025-07-31 10:31:34,989 - input_system.tts_engine - INFO - 开始朗读: 朋友
+2025-07-31 10:31:34,992 - input_system.tts_engine - INFO - 朗读完成: 朋友
+2025-07-31 10:31:34,992 - ui.main_window - INFO - 朗读按钮TTS结果: True
+2025-07-31 10:31:34,992 - ui.main_window - INFO - 朗读按钮点击，文本: 朋友
+2025-07-31 10:31:36,421 - input_system.tts_engine - INFO - 复用现有TTS引擎实例
+2025-07-31 10:31:36,421 - input_system.tts_engine - INFO - 开始朗读: 不客气
+2025-07-31 10:31:36,463 - input_system.tts_engine - INFO - 朗读完成: 不客气
+2025-07-31 10:31:36,463 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 10:31:36,463 - ui.main_window - INFO - 选择候选词: 不客气
+2025-07-31 10:31:37,332 - input_system.tts_engine - INFO - 复用现有TTS引擎实例
+2025-07-31 10:31:37,333 - input_system.tts_engine - INFO - 开始朗读: 朋友不客气
+2025-07-31 10:31:37,336 - input_system.tts_engine - INFO - 朗读完成: 朋友不客气
+2025-07-31 10:31:37,336 - ui.main_window - INFO - 朗读按钮TTS结果: True
+2025-07-31 10:31:37,336 - ui.main_window - INFO - 朗读按钮点击，文本: 朋友不客气
+2025-07-31 10:31:38,916 - input_system.tts_engine - INFO - 复用现有TTS引擎实例
+2025-07-31 10:31:38,916 - input_system.tts_engine - INFO - 开始朗读: 小心
+2025-07-31 10:31:38,936 - input_system.tts_engine - INFO - 朗读完成: 小心
+2025-07-31 10:31:38,936 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 10:31:38,936 - ui.main_window - INFO - 选择候选词: 小心
+2025-07-31 10:31:39,525 - input_system.tts_engine - INFO - 复用现有TTS引擎实例
+2025-07-31 10:31:39,525 - input_system.tts_engine - INFO - 开始朗读: 朋友不客气小心
+2025-07-31 10:31:39,528 - input_system.tts_engine - INFO - 朗读完成: 朋友不客气小心
+2025-07-31 10:31:39,528 - ui.main_window - INFO - 朗读按钮TTS结果: True
+2025-07-31 10:31:39,528 - ui.main_window - INFO - 朗读按钮点击，文本: 朋友不客气小心
+2025-07-31 10:31:41,845 - ui.main_window - INFO - 通过Escape键退出全屏模式
+2025-07-31 10:33:59,806 - input_system.tts_engine - INFO - 创建新的TTS引擎实例
+2025-07-31 10:34:00,144 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:34:00,144 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:34:00,144 - input_system.tts_engine - INFO - 开始朗读: 你好
+2025-07-31 10:34:00,204 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:34:00,205 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:34:01,248 - input_system.tts_engine - INFO - 朗读完成: 你好
+2025-07-31 10:34:02,254 - input_system.tts_engine - INFO - 复用现有TTS引擎实例
+2025-07-31 10:34:02,254 - input_system.tts_engine - INFO - 开始朗读: 世界
+2025-07-31 10:34:02,338 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:34:02,338 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:34:02,339 - input_system.tts_engine - INFO - 朗读完成: 世界
+2025-07-31 10:34:03,345 - input_system.tts_engine - INFO - 复用现有TTS引擎实例
+2025-07-31 10:34:03,345 - input_system.tts_engine - INFO - 开始朗读: 测试
+2025-07-31 10:34:03,428 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:34:03,428 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:34:03,430 - input_system.tts_engine - INFO - 朗读完成: 测试
+2025-07-31 10:34:04,435 - input_system.tts_engine - INFO - 复用现有TTS引擎实例
+2025-07-31 10:34:04,436 - input_system.tts_engine - INFO - 开始朗读: 连续朗读
+2025-07-31 10:34:04,514 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:34:04,514 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:34:04,515 - input_system.tts_engine - INFO - 朗读完成: 连续朗读
+2025-07-31 10:34:05,516 - input_system.tts_engine - INFO - 开始连续朗读: ['第一组', '测试']
+2025-07-31 10:34:05,590 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:34:05,591 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:34:05,595 - input_system.tts_engine - INFO - 连续朗读完成: ['第一组', '测试']
+2025-07-31 10:34:06,600 - input_system.tts_engine - INFO - 开始连续朗读: ['第二组', '连续朗读']
+2025-07-31 10:34:06,679 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:34:06,679 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:34:06,681 - input_system.tts_engine - INFO - 连续朗读完成: ['第二组', '连续朗读']
+2025-07-31 10:34:07,686 - input_system.tts_engine - INFO - 开始连续朗读: ['第三组', '功能正常']
+2025-07-31 10:34:07,770 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:34:07,770 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:34:07,773 - input_system.tts_engine - INFO - 连续朗读完成: ['第三组', '功能正常']
+2025-07-31 10:34:08,778 - input_system.tts_engine - INFO - 复用现有TTS引擎实例
+2025-07-31 10:34:08,778 - input_system.tts_engine - INFO - 开始朗读: 你好
+2025-07-31 10:34:08,856 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:34:08,856 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:34:08,858 - input_system.tts_engine - INFO - 朗读完成: 你好
+2025-07-31 10:34:09,863 - input_system.tts_engine - INFO - 开始连续朗读: ['世界', '测试']
+2025-07-31 10:34:09,939 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:34:09,939 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:34:09,941 - input_system.tts_engine - INFO - 连续朗读完成: ['世界', '测试']
+2025-07-31 10:34:10,944 - input_system.tts_engine - INFO - 复用现有TTS引擎实例
+2025-07-31 10:34:10,945 - input_system.tts_engine - INFO - 开始朗读: 连续
+2025-07-31 10:34:11,021 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:34:11,022 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:34:11,023 - input_system.tts_engine - INFO - 朗读完成: 连续
+2025-07-31 10:35:34,695 - input_system.tts_engine - INFO - 开始朗读: 第一
+2025-07-31 10:35:35,019 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:35:35,019 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:35:35,079 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:35:35,079 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:35:36,084 - input_system.tts_engine - INFO - 朗读完成: 第一
+2025-07-31 10:35:41,106 - input_system.tts_engine - INFO - 开始朗读: 第二
+2025-07-31 10:35:41,186 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:35:41,186 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:35:41,243 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:35:41,243 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:35:41,245 - input_system.tts_engine - INFO - 朗读完成: 第二
+2025-07-31 10:35:42,538 - input_system.tts_engine - INFO - 开始朗读: 第三
+2025-07-31 10:35:42,617 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:35:42,617 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:35:42,675 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:35:42,675 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:35:42,676 - input_system.tts_engine - INFO - 朗读完成: 第三
+2025-07-31 10:35:43,746 - input_system.tts_engine - INFO - 开始朗读: 第四
+2025-07-31 10:35:43,827 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:35:43,827 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:35:43,882 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:35:43,882 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:35:43,884 - input_system.tts_engine - INFO - 朗读完成: 第四
+2025-07-31 10:35:44,919 - input_system.tts_engine - INFO - 开始朗读: 第五
+2025-07-31 10:35:45,001 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:35:45,001 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:35:45,060 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:35:45,061 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:35:45,062 - input_system.tts_engine - INFO - 朗读完成: 第五
+2025-07-31 10:35:46,055 - input_system.tts_engine - INFO - 开始朗读: 第六
+2025-07-31 10:35:46,126 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:35:46,126 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:35:46,183 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:35:46,183 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:35:46,185 - input_system.tts_engine - INFO - 朗读完成: 第六
+2025-07-31 10:35:47,007 - input_system.tts_engine - INFO - 开始朗读: 第七
+2025-07-31 10:35:47,091 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:35:47,091 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:35:47,148 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:35:47,148 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:35:47,149 - input_system.tts_engine - INFO - 朗读完成: 第七
+2025-07-31 10:35:48,448 - input_system.tts_engine - INFO - 开始朗读: 第八
+2025-07-31 10:35:48,527 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:35:48,527 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:35:48,584 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:35:48,584 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:35:48,585 - input_system.tts_engine - INFO - 朗读完成: 第八
+2025-07-31 10:35:49,358 - input_system.tts_engine - INFO - 开始朗读: 快速1
+2025-07-31 10:35:49,443 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:35:49,443 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:35:49,499 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:35:49,499 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:35:49,501 - input_system.tts_engine - INFO - 朗读完成: 快速1
+2025-07-31 10:35:50,006 - input_system.tts_engine - INFO - 开始朗读: 快速2
+2025-07-31 10:35:50,106 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:35:50,107 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:35:50,162 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:35:50,162 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:35:50,163 - input_system.tts_engine - INFO - 朗读完成: 快速2
+2025-07-31 10:35:50,665 - input_system.tts_engine - INFO - 开始朗读: 快速3
+2025-07-31 10:35:50,745 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:35:50,745 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:35:50,801 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:35:50,801 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:35:50,802 - input_system.tts_engine - INFO - 朗读完成: 快速3
+2025-07-31 10:35:51,307 - input_system.tts_engine - INFO - 开始朗读: 快速4
+2025-07-31 10:35:51,395 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:35:51,395 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:35:51,451 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:35:51,451 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:35:51,452 - input_system.tts_engine - INFO - 朗读完成: 快速4
+2025-07-31 10:35:51,957 - input_system.tts_engine - INFO - 开始朗读: 快速5
+2025-07-31 10:35:52,045 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:35:52,045 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:35:52,102 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:35:52,102 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:35:52,104 - input_system.tts_engine - INFO - 朗读完成: 快速5
+2025-07-31 10:35:52,610 - input_system.tts_engine - INFO - 开始朗读: 混合1
+2025-07-31 10:35:52,695 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:35:52,695 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:35:52,753 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:35:52,753 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:35:52,754 - input_system.tts_engine - INFO - 朗读完成: 混合1
+2025-07-31 10:35:53,056 - input_system.tts_engine - INFO - 开始朗读: 混合2
+2025-07-31 10:35:53,136 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:35:53,137 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:35:53,192 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:35:53,192 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:35:53,193 - input_system.tts_engine - INFO - 朗读完成: 混合2
+2025-07-31 10:35:53,498 - input_system.tts_engine - INFO - 开始朗读: 混合3
+2025-07-31 10:35:53,589 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:35:53,590 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:35:53,647 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:35:53,647 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:35:53,648 - input_system.tts_engine - INFO - 朗读完成: 混合3
+2025-07-31 10:35:53,954 - input_system.tts_engine - INFO - 开始连续朗读: ['测试', '连续', '朗读']
+2025-07-31 10:35:54,042 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:35:54,042 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:35:54,099 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:35:54,099 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:35:54,211 - input_system.tts_engine - INFO - 连续朗读完成: ['测试', '连续', '朗读']
+2025-07-31 10:35:54,717 - input_system.tts_engine - INFO - 开始朗读: 后续1
+2025-07-31 10:35:54,804 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:35:54,804 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:35:54,860 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:35:54,860 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:35:54,862 - input_system.tts_engine - INFO - 朗读完成: 后续1
+2025-07-31 10:35:55,167 - input_system.tts_engine - INFO - 开始朗读: 后续2
+2025-07-31 10:35:55,249 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:35:55,250 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:35:55,306 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:35:55,306 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:35:55,308 - input_system.tts_engine - INFO - 朗读完成: 后续2
+2025-07-31 10:35:55,613 - input_system.tts_engine - INFO - 开始朗读: 后续3
+2025-07-31 10:35:55,691 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:35:55,691 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:35:55,773 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:35:55,773 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:35:55,774 - input_system.tts_engine - INFO - 朗读完成: 后续3
+2025-07-31 10:37:22,956 - input_system.tts_engine - INFO - 开始朗读: 第一
+2025-07-31 10:37:23,290 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:37:23,290 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:37:23,350 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:37:23,350 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:37:24,591 - input_system.tts_engine - INFO - 朗读完成: 第一
+2025-07-31 10:37:29,192 - input_system.tts_engine - INFO - 开始朗读: 第二
+2025-07-31 10:37:29,269 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:37:29,270 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:37:29,414 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:37:29,414 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:37:29,620 - input_system.tts_engine - INFO - 朗读完成: 第二
+2025-07-31 10:37:31,313 - input_system.tts_engine - INFO - 开始朗读: 第三
+2025-07-31 10:37:31,393 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:37:31,393 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:37:31,451 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:37:31,451 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:37:31,653 - input_system.tts_engine - INFO - 朗读完成: 第三
+2025-07-31 10:37:32,464 - input_system.tts_engine - INFO - 开始朗读: 第四
+2025-07-31 10:37:32,536 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:37:32,536 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:37:32,592 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:37:32,592 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:37:32,795 - input_system.tts_engine - INFO - 朗读完成: 第四
+2025-07-31 10:37:33,606 - input_system.tts_engine - INFO - 开始朗读: 第五
+2025-07-31 10:37:33,692 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:37:33,692 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:37:33,748 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:37:33,748 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:37:33,955 - input_system.tts_engine - INFO - 朗读完成: 第五
+2025-07-31 10:37:34,705 - input_system.tts_engine - INFO - 开始朗读: 快速1
+2025-07-31 10:37:34,770 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:37:34,770 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:37:34,826 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:37:34,826 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:37:35,033 - input_system.tts_engine - INFO - 朗读完成: 快速1
+2025-07-31 10:37:36,247 - input_system.tts_engine - INFO - 开始朗读: 快速2
+2025-07-31 10:37:36,325 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:37:36,325 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:37:36,382 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:37:36,383 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:37:36,589 - input_system.tts_engine - INFO - 朗读完成: 快速2
+2025-07-31 10:37:37,406 - input_system.tts_engine - INFO - 开始朗读: 快速3
+2025-07-31 10:37:37,479 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:37:37,480 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:37:37,535 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:37:37,535 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:37:37,739 - input_system.tts_engine - INFO - 朗读完成: 快速3
+2025-07-31 10:37:38,737 - input_system.tts_engine - INFO - 开始朗读: 快速4
+2025-07-31 10:37:38,816 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:37:38,816 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:37:38,871 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:37:38,871 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:37:39,075 - input_system.tts_engine - INFO - 朗读完成: 快速4
+2025-07-31 10:37:39,784 - input_system.tts_engine - INFO - 开始朗读: 快速5
+2025-07-31 10:37:39,851 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:37:39,851 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:37:39,907 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:37:39,907 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:37:40,113 - input_system.tts_engine - INFO - 朗读完成: 快速5
+2025-07-31 10:37:40,909 - input_system.tts_engine - INFO - 开始朗读: 混合1
+2025-07-31 10:37:40,976 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:37:40,976 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:37:41,032 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:37:41,033 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:37:41,239 - input_system.tts_engine - INFO - 朗读完成: 混合1
+2025-07-31 10:37:42,168 - input_system.tts_engine - INFO - 开始朗读: 混合2
+2025-07-31 10:37:42,248 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:37:42,248 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:37:42,304 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:37:42,304 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:37:42,511 - input_system.tts_engine - INFO - 朗读完成: 混合2
+2025-07-31 10:37:43,510 - input_system.tts_engine - INFO - 开始朗读: 混合3
+2025-07-31 10:37:43,593 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:37:43,594 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:37:43,650 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:37:43,650 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:37:43,857 - input_system.tts_engine - INFO - 朗读完成: 混合3
+2025-07-31 10:37:44,758 - input_system.tts_engine - INFO - 开始连续朗读: ['测试', '连续', '朗读']
+2025-07-31 10:37:44,833 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:37:44,833 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:37:44,889 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:37:44,889 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:37:45,205 - input_system.tts_engine - INFO - 连续朗读完成: ['测试', '连续', '朗读']
+2025-07-31 10:38:58,012 - input_system.tts_engine - INFO - 开始连续朗读: ['测试', '连续', '朗读']
+2025-07-31 10:38:58,329 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:38:58,329 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:38:58,388 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:38:58,389 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:38:59,768 - input_system.tts_engine - INFO - 连续朗读完成单个文本: 测试
+2025-07-31 10:38:59,848 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:38:59,848 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:38:59,908 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:38:59,909 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:39:00,115 - input_system.tts_engine - INFO - 连续朗读完成单个文本: 连续
+2025-07-31 10:39:00,190 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:39:00,190 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:39:00,254 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:39:00,254 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:39:00,460 - input_system.tts_engine - INFO - 连续朗读完成单个文本: 朗读
+2025-07-31 10:39:00,460 - input_system.tts_engine - INFO - 连续朗读完成所有文本: ['测试', '连续', '朗读']
+2025-07-31 10:40:05,982 - input_system.tts_engine - INFO - 开始连续朗读: ['测试', '连续', '朗读']
+2025-07-31 10:40:05,983 - input_system.tts_engine - INFO - 开始朗读第1个文本: 测试
+2025-07-31 10:40:06,299 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:40:06,299 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:40:06,358 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:40:06,358 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:40:07,782 - input_system.tts_engine - INFO - 连续朗读完成第1个文本: 测试
+2025-07-31 10:40:07,782 - input_system.tts_engine - INFO - 开始朗读第2个文本: 连续
+2025-07-31 10:40:07,867 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:40:07,867 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:40:07,928 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:40:07,929 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:40:08,235 - input_system.tts_engine - INFO - 连续朗读完成第2个文本: 连续
+2025-07-31 10:40:08,236 - input_system.tts_engine - INFO - 开始朗读第3个文本: 朗读
+2025-07-31 10:40:08,330 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:40:08,330 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:40:08,390 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:40:08,390 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:40:08,696 - input_system.tts_engine - INFO - 连续朗读完成第3个文本: 朗读
+2025-07-31 10:40:08,697 - input_system.tts_engine - INFO - 连续朗读完成所有文本: ['测试', '连续', '朗读']
+2025-07-31 10:42:14,572 - input_system.tts_engine - INFO - 开始连续朗读: ['测试', '连续', '朗读']
+2025-07-31 10:42:14,572 - input_system.tts_engine - INFO - 开始朗读第1个文本: 测试
+2025-07-31 10:42:14,886 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:42:14,886 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:42:14,946 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:42:14,946 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:42:16,581 - input_system.tts_engine - INFO - 连续朗读完成第1个文本: 测试
+2025-07-31 10:42:16,886 - input_system.tts_engine - INFO - 开始朗读第2个文本: 连续
+2025-07-31 10:42:16,970 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:42:16,970 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:42:17,031 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:42:17,032 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:42:17,538 - input_system.tts_engine - INFO - 连续朗读完成第2个文本: 连续
+2025-07-31 10:42:17,840 - input_system.tts_engine - INFO - 开始朗读第3个文本: 朗读
+2025-07-31 10:42:17,927 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:42:17,927 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:42:17,985 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:42:17,986 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:42:18,492 - input_system.tts_engine - INFO - 连续朗读完成第3个文本: 朗读
+2025-07-31 10:42:18,493 - input_system.tts_engine - INFO - 连续朗读完成所有文本: ['测试', '连续', '朗读']
+2025-07-31 10:42:22,982 - input_system.tts_engine - INFO - 开始朗读: 测试
+2025-07-31 10:42:23,058 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:42:23,058 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:42:23,114 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:42:23,114 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:42:23,520 - input_system.tts_engine - INFO - 朗读完成: 测试
+2025-07-31 10:42:24,524 - input_system.tts_engine - INFO - 开始朗读: 连续
+2025-07-31 10:42:24,616 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:42:24,616 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:42:24,673 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:42:24,673 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:42:25,076 - input_system.tts_engine - INFO - 朗读完成: 连续
+2025-07-31 10:42:26,082 - input_system.tts_engine - INFO - 开始朗读: 朗读
+2025-07-31 10:42:26,174 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:42:26,174 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:42:26,230 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:42:26,230 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:42:26,636 - input_system.tts_engine - INFO - 朗读完成: 朗读
+2025-07-31 10:42:27,781 - input_system.tts_engine - INFO - 开始连续朗读: ['第一', '第二', '第三', '第四']
+2025-07-31 10:42:27,782 - input_system.tts_engine - INFO - 开始朗读第1个文本: 第一
+2025-07-31 10:42:27,872 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:42:27,872 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:42:27,929 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:42:27,929 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:42:28,435 - input_system.tts_engine - INFO - 连续朗读完成第1个文本: 第一
+2025-07-31 10:42:28,737 - input_system.tts_engine - INFO - 开始朗读第2个文本: 第二
+2025-07-31 10:42:28,823 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:42:28,823 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:42:28,878 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:42:28,878 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:42:29,384 - input_system.tts_engine - INFO - 连续朗读完成第2个文本: 第二
+2025-07-31 10:42:29,688 - input_system.tts_engine - INFO - 开始朗读第3个文本: 第三
+2025-07-31 10:42:29,770 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:42:29,770 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:42:29,826 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:42:29,827 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:42:30,328 - input_system.tts_engine - INFO - 连续朗读完成第3个文本: 第三
+2025-07-31 10:42:30,634 - input_system.tts_engine - INFO - 开始朗读第4个文本: 第四
+2025-07-31 10:42:30,724 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:42:30,724 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:42:30,780 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:42:30,780 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:42:31,286 - input_system.tts_engine - INFO - 连续朗读完成第4个文本: 第四
+2025-07-31 10:42:31,287 - input_system.tts_engine - INFO - 连续朗读完成所有文本: ['第一', '第二', '第三', '第四']
+2025-07-31 10:44:00,805 - main - INFO - EyeTalk 系统启动
+2025-07-31 10:44:00,854 - main - WARNING - 未检测到可用的摄像头设备
+2025-07-31 10:44:00,854 - main - INFO - 启动主窗口界面
+2025-07-31 10:44:01,080 - core.eye_tracker - INFO - 眼动追踪器初始化完成
+2025-07-31 10:44:01,080 - core.blink_detector - INFO - 眨眼检测器初始化完成
+2025-07-31 10:44:01,080 - core.calibration - INFO - 校准系统初始化完成
+2025-07-31 10:44:01,081 - utils.file_utils - INFO - 成功加载JSON文件: data/pinyin_dict.json
+2025-07-31 10:44:01,083 - input_system.pinyin_input - INFO - 拼音输入处理器初始化完成，词典包含 363 个拼音
+2025-07-31 10:44:01,084 - utils.file_utils - INFO - 成功加载JSON文件: data/pinyin_dict.json
+2025-07-31 10:44:01,085 - utils.file_utils - INFO - 成功加载JSON文件: data/single_letter_predictions.json
+2025-07-31 10:44:01,182 - input_system.word_predictor - INFO - THUOCL词汇预测器初始化完成，词频统计包含 4072 个词
+2025-07-31 10:44:01,479 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:44:01,479 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:44:01,494 - ui.calibration_ui - INFO - 校准界面初始化完成
+2025-07-31 10:44:01,494 - ui.main_window - INFO - 核心组件初始化完成
+2025-07-31 10:44:01,509 - ui.main_window - INFO - 1920*1080分辨率适配主窗口初始化完成
+2025-07-31 10:44:02,849 - ui.main_window - INFO - 启动全屏模式
+2025-07-31 10:44:04,892 - input_system.tts_engine - INFO - 开始朗读: 不好
+2025-07-31 10:44:04,958 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:44:04,958 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:44:05,011 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:44:05,011 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:44:06,499 - input_system.tts_engine - INFO - 朗读完成: 不好
+2025-07-31 10:44:06,500 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 10:44:06,500 - ui.main_window - INFO - 选择候选词: 不好
+2025-07-31 10:44:07,292 - input_system.tts_engine - INFO - 开始朗读: 朋友
+2025-07-31 10:44:07,363 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:44:07,363 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:44:07,414 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:44:07,415 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:44:07,846 - input_system.tts_engine - INFO - 朗读完成: 朋友
+2025-07-31 10:44:07,846 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 10:44:07,846 - ui.main_window - INFO - 选择候选词: 朋友
+2025-07-31 10:44:09,654 - input_system.tts_engine - INFO - 开始朗读: 不好朋友
+2025-07-31 10:44:09,740 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:44:09,740 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:44:09,792 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:44:09,792 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:44:10,194 - input_system.tts_engine - INFO - 朗读完成: 不好朋友
+2025-07-31 10:44:10,195 - ui.main_window - INFO - 朗读按钮TTS结果: True
+2025-07-31 10:44:10,195 - ui.main_window - INFO - 朗读按钮点击，文本: 不好朋友
+2025-07-31 10:44:12,220 - input_system.tts_engine - INFO - 开始朗读: 会
+2025-07-31 10:44:12,289 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:44:12,289 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:44:12,341 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:44:12,341 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:44:12,778 - input_system.tts_engine - INFO - 朗读完成: 会
+2025-07-31 10:44:12,778 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 10:44:12,779 - ui.main_window - INFO - 选择候选词: 会
+2025-07-31 10:44:15,904 - ui.main_window - INFO - 通过Escape键退出全屏模式
+2025-07-31 10:46:23,920 - input_system.tts_engine - INFO - 开始朗读: 不好
+2025-07-31 10:46:24,268 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:46:24,268 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:46:24,329 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:46:24,329 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:46:25,879 - input_system.tts_engine - INFO - 朗读完成: 不好
+2025-07-31 10:46:29,529 - input_system.tts_engine - INFO - 开始朗读: 朋友
+2025-07-31 10:46:29,609 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:46:29,610 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:46:29,667 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:46:29,667 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:46:31,131 - input_system.tts_engine - INFO - 朗读完成: 朋友
+2025-07-31 10:46:31,761 - input_system.tts_engine - INFO - 开始朗读: 测试
+2025-07-31 10:46:31,839 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:46:31,839 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:46:31,898 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:46:31,898 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:46:33,196 - input_system.tts_engine - INFO - 朗读完成: 测试
+2025-07-31 10:46:33,880 - input_system.tts_engine - INFO - 开始朗读: 连续
+2025-07-31 10:46:33,960 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:46:33,960 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:46:34,017 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:46:34,018 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:46:35,302 - input_system.tts_engine - INFO - 朗读完成: 连续
+2025-07-31 10:46:55,094 - main - INFO - EyeTalk 系统启动
+2025-07-31 10:46:55,138 - main - WARNING - 未检测到可用的摄像头设备
+2025-07-31 10:46:55,138 - main - INFO - 启动主窗口界面
+2025-07-31 10:46:55,338 - core.eye_tracker - INFO - 眼动追踪器初始化完成
+2025-07-31 10:46:55,338 - core.blink_detector - INFO - 眨眼检测器初始化完成
+2025-07-31 10:46:55,338 - core.calibration - INFO - 校准系统初始化完成
+2025-07-31 10:46:55,339 - utils.file_utils - INFO - 成功加载JSON文件: data/pinyin_dict.json
+2025-07-31 10:46:55,339 - input_system.pinyin_input - INFO - 拼音输入处理器初始化完成，词典包含 363 个拼音
+2025-07-31 10:46:55,340 - utils.file_utils - INFO - 成功加载JSON文件: data/pinyin_dict.json
+2025-07-31 10:46:55,341 - utils.file_utils - INFO - 成功加载JSON文件: data/single_letter_predictions.json
+2025-07-31 10:46:55,441 - input_system.word_predictor - INFO - THUOCL词汇预测器初始化完成，词频统计包含 4072 个词
+2025-07-31 10:46:55,712 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:46:55,712 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:46:55,727 - ui.calibration_ui - INFO - 校准界面初始化完成
+2025-07-31 10:46:55,727 - ui.main_window - INFO - 核心组件初始化完成
+2025-07-31 10:46:55,740 - ui.main_window - INFO - 1920*1080分辨率适配主窗口初始化完成
+2025-07-31 10:46:57,369 - ui.main_window - INFO - 启动全屏模式
+2025-07-31 10:46:59,022 - input_system.tts_engine - INFO - 开始朗读: 朋友
+2025-07-31 10:46:59,093 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:46:59,093 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:46:59,148 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:46:59,148 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:47:00,703 - input_system.tts_engine - INFO - 朗读完成: 朋友
+2025-07-31 10:47:00,704 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 10:47:00,704 - ui.main_window - INFO - 选择候选词: 朋友
+2025-07-31 10:47:01,704 - input_system.tts_engine - INFO - 开始朗读: 不好
+2025-07-31 10:47:01,779 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:47:01,779 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:47:01,832 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:47:01,832 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:47:02,363 - input_system.tts_engine - INFO - 朗读完成: 不好
+2025-07-31 10:47:02,363 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 10:47:02,363 - ui.main_window - INFO - 选择候选词: 不好
+2025-07-31 10:47:03,143 - input_system.tts_engine - INFO - 开始朗读: 朋友不好
+2025-07-31 10:47:03,219 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:47:03,220 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:47:03,272 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:47:03,272 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:47:03,774 - input_system.tts_engine - INFO - 朗读完成: 朋友不好
+2025-07-31 10:47:03,775 - ui.main_window - INFO - 朗读按钮TTS结果: True
+2025-07-31 10:47:03,775 - ui.main_window - INFO - 朗读按钮点击，文本: 朋友不好
+2025-07-31 10:47:04,896 - ui.main_window - INFO - 通过Escape键退出全屏模式
+2025-07-31 10:50:52,781 - main - INFO - EyeTalk 系统启动
+2025-07-31 10:50:52,819 - main - WARNING - 未检测到可用的摄像头设备
+2025-07-31 10:50:52,819 - main - INFO - 启动主窗口界面
+2025-07-31 10:50:53,022 - core.eye_tracker - INFO - 眼动追踪器初始化完成
+2025-07-31 10:50:53,022 - core.blink_detector - INFO - 眨眼检测器初始化完成
+2025-07-31 10:50:53,022 - core.calibration - INFO - 校准系统初始化完成
+2025-07-31 10:50:53,023 - utils.file_utils - INFO - 成功加载JSON文件: data/pinyin_dict.json
+2025-07-31 10:50:53,023 - input_system.pinyin_input - INFO - 拼音输入处理器初始化完成，词典包含 363 个拼音
+2025-07-31 10:50:53,024 - utils.file_utils - INFO - 成功加载JSON文件: data/pinyin_dict.json
+2025-07-31 10:50:53,024 - utils.file_utils - INFO - 成功加载JSON文件: data/single_letter_predictions.json
+2025-07-31 10:50:53,121 - input_system.word_predictor - INFO - THUOCL词汇预测器初始化完成，词频统计包含 4072 个词
+2025-07-31 10:50:53,403 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:50:53,403 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:50:53,419 - ui.calibration_ui - INFO - 校准界面初始化完成
+2025-07-31 10:50:53,419 - ui.main_window - INFO - 核心组件初始化完成
+2025-07-31 10:50:53,433 - ui.main_window - INFO - 1920*1080分辨率适配主窗口初始化完成
+2025-07-31 10:50:54,950 - ui.main_window - INFO - 启动全屏模式
+2025-07-31 10:50:57,188 - input_system.tts_engine - INFO - 开始朗读: 朋友
+2025-07-31 10:50:57,245 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:50:57,245 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:50:57,298 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:50:57,298 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:50:58,853 - input_system.tts_engine - INFO - 朗读完成: 朋友
+2025-07-31 10:50:58,853 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 10:50:58,854 - ui.main_window - INFO - 选择候选词: 朋友
+2025-07-31 10:50:59,525 - input_system.tts_engine - INFO - 开始朗读: 不好
+2025-07-31 10:50:59,594 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:50:59,594 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:50:59,647 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:50:59,647 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:51:00,177 - input_system.tts_engine - INFO - 朗读完成: 不好
+2025-07-31 10:51:00,177 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 10:51:00,177 - ui.main_window - INFO - 选择候选词: 不好
+2025-07-31 10:51:02,509 - input_system.tts_engine - INFO - 开始朗读: 不想
+2025-07-31 10:51:02,582 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:51:02,582 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:51:02,634 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:51:02,634 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:51:03,392 - input_system.tts_engine - INFO - 朗读完成: 不想
+2025-07-31 10:51:03,393 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 10:51:03,393 - ui.main_window - INFO - 选择候选词: 不想
+2025-07-31 10:51:04,094 - input_system.tts_engine - INFO - 开始朗读: 朋友不好不想
+2025-07-31 10:51:04,173 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:51:04,173 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:51:04,226 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:51:04,226 - input_system.tts_engine - INFO - TTS引擎初始化成功，驱动: nsss
+2025-07-31 10:51:04,728 - input_system.tts_engine - INFO - 朗读完成: 朋友不好不想
+2025-07-31 10:51:04,728 - ui.main_window - INFO - 朗读按钮TTS结果: True
+2025-07-31 10:51:04,729 - ui.main_window - INFO - 朗读按钮点击，文本: 朋友不好不想
+2025-07-31 10:51:05,922 - ui.main_window - INFO - 通过Escape键退出全屏模式
+2025-07-31 10:55:39,315 - input_system.tts_engine - INFO - 初始化TTS引擎，平台: Darwin, 驱动: nsss
+2025-07-31 10:55:39,315 - input_system.tts_engine - ERROR - TTS引擎初始化异常: init() got an unexpected keyword argument 'driver'
+2025-07-31 10:55:39,315 - input_system.tts_engine - ERROR - TTS引擎未初始化
+2025-07-31 10:56:12,606 - input_system.tts_engine - INFO - 初始化TTS引擎，平台: Darwin, 驱动: nsss
+2025-07-31 10:56:12,976 - input_system.tts_engine - INFO - 设置语音性别: male
+2025-07-31 10:56:12,976 - input_system.tts_engine - INFO - TTS引擎初始化成功
+2025-07-31 10:56:12,976 - input_system.tts_engine - INFO - 开始朗读: 你好
+2025-07-31 10:56:17,427 - input_system.tts_engine - INFO - 朗读完成: 你好
+2025-07-31 10:56:56,333 - input_system.tts_engine - INFO - 初始化TTS引擎，平台: Darwin, 驱动: nsss
+2025-07-31 10:56:56,682 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:56:56,682 - input_system.tts_engine - INFO - TTS引擎初始化成功
+2025-07-31 10:56:56,683 - input_system.tts_engine - INFO - 开始朗读: 你好
+2025-07-31 10:56:57,976 - input_system.tts_engine - INFO - 朗读完成: 你好
+2025-07-31 10:57:00,618 - input_system.tts_engine - INFO - 开始朗读: 世界
+2025-07-31 10:57:00,827 - input_system.tts_engine - INFO - 朗读完成: 世界
+2025-07-31 10:57:01,962 - input_system.tts_engine - INFO - 开始朗读: 测试
+2025-07-31 10:57:02,170 - input_system.tts_engine - INFO - 朗读完成: 测试
+2025-07-31 10:57:02,933 - input_system.tts_engine - INFO - 开始朗读: 连续
+2025-07-31 10:57:03,141 - input_system.tts_engine - INFO - 朗读完成: 连续
+2025-07-31 10:57:03,944 - input_system.tts_engine - INFO - 开始连续朗读: ['第一句测试', '第二句测试', '第三句测试', '连续朗读完成']
+2025-07-31 10:57:03,945 - input_system.tts_engine - INFO - 朗读第1句: 第一句测试
+2025-07-31 10:57:03,945 - input_system.tts_engine - INFO - 开始朗读: 第一句测试
+2025-07-31 10:57:04,149 - input_system.tts_engine - INFO - 朗读完成: 第一句测试
+2025-07-31 10:57:04,452 - input_system.tts_engine - INFO - 朗读第2句: 第二句测试
+2025-07-31 10:57:04,453 - input_system.tts_engine - INFO - 开始朗读: 第二句测试
+2025-07-31 10:57:04,675 - input_system.tts_engine - INFO - 朗读完成: 第二句测试
+2025-07-31 10:57:04,981 - input_system.tts_engine - INFO - 朗读第3句: 第三句测试
+2025-07-31 10:57:04,981 - input_system.tts_engine - INFO - 开始朗读: 第三句测试
+2025-07-31 10:57:05,189 - input_system.tts_engine - INFO - 朗读完成: 第三句测试
+2025-07-31 10:57:05,494 - input_system.tts_engine - INFO - 朗读第4句: 连续朗读完成
+2025-07-31 10:57:05,495 - input_system.tts_engine - INFO - 开始朗读: 连续朗读完成
+2025-07-31 10:57:05,704 - input_system.tts_engine - INFO - 朗读完成: 连续朗读完成
+2025-07-31 10:57:05,705 - input_system.tts_engine - INFO - 连续朗读完成
+2025-07-31 10:57:58,029 - input_system.tts_engine - INFO - 初始化TTS引擎，平台: Darwin, 驱动: nsss
+2025-07-31 10:57:58,363 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:57:58,363 - input_system.tts_engine - INFO - TTS引擎初始化成功
+2025-07-31 10:57:58,363 - input_system.tts_engine - INFO - 开始朗读: 你好
+2025-07-31 10:57:59,757 - input_system.tts_engine - INFO - 朗读完成: 你好
+2025-07-31 10:58:02,094 - input_system.tts_engine - INFO - 开始朗读: 世界
+2025-07-31 10:58:02,401 - input_system.tts_engine - INFO - 朗读完成: 世界
+2025-07-31 10:58:03,112 - input_system.tts_engine - INFO - 开始朗读: 测试
+2025-07-31 10:58:03,420 - input_system.tts_engine - INFO - 朗读完成: 测试
+2025-07-31 10:58:04,072 - input_system.tts_engine - INFO - 开始朗读: 连续
+2025-07-31 10:58:04,380 - input_system.tts_engine - INFO - 朗读完成: 连续
+2025-07-31 10:58:05,001 - input_system.tts_engine - INFO - 开始连续朗读: ['第一句测试', '第二句测试', '第三句测试', '连续朗读完成']
+2025-07-31 10:58:05,001 - input_system.tts_engine - INFO - 朗读第1句: 第一句测试
+2025-07-31 10:58:05,001 - input_system.tts_engine - INFO - 开始朗读: 第一句测试
+2025-07-31 10:58:05,309 - input_system.tts_engine - INFO - 朗读完成: 第一句测试
+2025-07-31 10:58:05,814 - input_system.tts_engine - INFO - 朗读第2句: 第二句测试
+2025-07-31 10:58:05,815 - input_system.tts_engine - INFO - 开始朗读: 第二句测试
+2025-07-31 10:58:06,131 - input_system.tts_engine - INFO - 朗读完成: 第二句测试
+2025-07-31 10:58:06,636 - input_system.tts_engine - INFO - 朗读第3句: 第三句测试
+2025-07-31 10:58:06,637 - input_system.tts_engine - INFO - 开始朗读: 第三句测试
+2025-07-31 10:58:06,945 - input_system.tts_engine - INFO - 朗读完成: 第三句测试
+2025-07-31 10:58:07,451 - input_system.tts_engine - INFO - 朗读第4句: 连续朗读完成
+2025-07-31 10:58:07,452 - input_system.tts_engine - INFO - 开始朗读: 连续朗读完成
+2025-07-31 10:58:07,761 - input_system.tts_engine - INFO - 朗读完成: 连续朗读完成
+2025-07-31 10:58:07,761 - input_system.tts_engine - INFO - 连续朗读完成
+2025-07-31 10:58:51,928 - input_system.tts_engine - INFO - 初始化TTS引擎，平台: Darwin, 驱动: nsss
+2025-07-31 10:58:52,242 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:58:52,243 - input_system.tts_engine - INFO - TTS引擎初始化成功
+2025-07-31 10:58:52,243 - input_system.tts_engine - INFO - 开始朗读: 你好
+2025-07-31 10:58:53,777 - input_system.tts_engine - INFO - 朗读完成: 你好
+2025-07-31 10:58:55,334 - input_system.tts_engine - INFO - 开始朗读: 世界
+2025-07-31 10:58:55,843 - input_system.tts_engine - INFO - 朗读完成: 世界
+2025-07-31 10:58:56,481 - input_system.tts_engine - INFO - 开始朗读: 测试
+2025-07-31 10:58:56,990 - input_system.tts_engine - INFO - 朗读完成: 测试
+2025-07-31 10:58:57,489 - input_system.tts_engine - INFO - 开始朗读: 连续
+2025-07-31 10:58:57,997 - input_system.tts_engine - INFO - 朗读完成: 连续
+2025-07-31 10:58:58,572 - input_system.tts_engine - INFO - 开始连续朗读: ['第一句测试', '第二句测试', '第三句测试', '连续朗读完成']
+2025-07-31 10:58:58,572 - input_system.tts_engine - INFO - 朗读第1句: 第一句测试
+2025-07-31 10:58:58,572 - input_system.tts_engine - INFO - 开始朗读: 第一句测试
+2025-07-31 10:58:59,079 - input_system.tts_engine - INFO - 朗读完成: 第一句测试
+2025-07-31 10:58:59,884 - input_system.tts_engine - INFO - 朗读第2句: 第二句测试
+2025-07-31 10:58:59,884 - input_system.tts_engine - INFO - 开始朗读: 第二句测试
+2025-07-31 10:59:00,392 - input_system.tts_engine - INFO - 朗读完成: 第二句测试
+2025-07-31 10:59:01,198 - input_system.tts_engine - INFO - 朗读第3句: 第三句测试
+2025-07-31 10:59:01,199 - input_system.tts_engine - INFO - 开始朗读: 第三句测试
+2025-07-31 10:59:01,719 - input_system.tts_engine - INFO - 朗读完成: 第三句测试
+2025-07-31 10:59:02,525 - input_system.tts_engine - INFO - 朗读第4句: 连续朗读完成
+2025-07-31 10:59:02,525 - input_system.tts_engine - INFO - 开始朗读: 连续朗读完成
+2025-07-31 10:59:03,031 - input_system.tts_engine - INFO - 朗读完成: 连续朗读完成
+2025-07-31 10:59:03,031 - input_system.tts_engine - INFO - 连续朗读完成
+2025-07-31 10:59:34,528 - input_system.tts_engine - INFO - 初始化TTS引擎，平台: Darwin, 驱动: nsss
+2025-07-31 10:59:34,851 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 10:59:34,851 - input_system.tts_engine - INFO - TTS引擎初始化成功
+2025-07-31 10:59:34,851 - input_system.tts_engine - INFO - 开始朗读: 你好
+2025-07-31 10:59:36,397 - input_system.tts_engine - INFO - 朗读完成: 你好
+2025-07-31 10:59:38,882 - input_system.tts_engine - INFO - 开始朗读: 世界
+2025-07-31 10:59:39,390 - input_system.tts_engine - INFO - 朗读完成: 世界
+2025-07-31 10:59:40,659 - input_system.tts_engine - INFO - 开始朗读: 测试
+2025-07-31 10:59:41,166 - input_system.tts_engine - INFO - 朗读完成: 测试
+2025-07-31 10:59:41,937 - input_system.tts_engine - INFO - 开始朗读: 连续
+2025-07-31 10:59:42,444 - input_system.tts_engine - INFO - 朗读完成: 连续
+2025-07-31 10:59:43,203 - input_system.tts_engine - INFO - 开始连续朗读: ['第一句测试', '第二句测试', '第三句测试', '连续朗读完成']
+2025-07-31 10:59:43,203 - input_system.tts_engine - INFO - 朗读第1句: 第一句测试
+2025-07-31 10:59:43,203 - input_system.tts_engine - INFO - 开始朗读: 第一句测试
+2025-07-31 10:59:43,711 - input_system.tts_engine - INFO - 朗读完成: 第一句测试
+2025-07-31 10:59:44,512 - input_system.tts_engine - INFO - 朗读第2句: 第二句测试
+2025-07-31 10:59:44,513 - input_system.tts_engine - INFO - 开始朗读: 第二句测试
+2025-07-31 10:59:45,022 - input_system.tts_engine - INFO - 朗读完成: 第二句测试
+2025-07-31 10:59:45,822 - input_system.tts_engine - INFO - 朗读第3句: 第三句测试
+2025-07-31 10:59:45,823 - input_system.tts_engine - INFO - 开始朗读: 第三句测试
+2025-07-31 10:59:46,335 - input_system.tts_engine - INFO - 朗读完成: 第三句测试
+2025-07-31 10:59:47,137 - input_system.tts_engine - INFO - 朗读第4句: 连续朗读完成
+2025-07-31 10:59:47,138 - input_system.tts_engine - INFO - 开始朗读: 连续朗读完成
+2025-07-31 10:59:47,647 - input_system.tts_engine - INFO - 朗读完成: 连续朗读完成
+2025-07-31 10:59:47,647 - input_system.tts_engine - INFO - 连续朗读完成
+2025-07-31 11:00:56,660 - main - INFO - EyeTalk 系统启动
+2025-07-31 11:00:56,706 - main - WARNING - 未检测到可用的摄像头设备
+2025-07-31 11:00:56,706 - main - INFO - 启动主窗口界面
+2025-07-31 11:00:56,983 - core.eye_tracker - INFO - 眼动追踪器初始化完成
+2025-07-31 11:00:56,983 - core.blink_detector - INFO - 眨眼检测器初始化完成
+2025-07-31 11:00:56,983 - core.calibration - INFO - 校准系统初始化完成
+2025-07-31 11:00:56,984 - utils.file_utils - INFO - 成功加载JSON文件: data/pinyin_dict.json
+2025-07-31 11:00:56,984 - input_system.pinyin_input - INFO - 拼音输入处理器初始化完成，词典包含 363 个拼音
+2025-07-31 11:00:56,985 - utils.file_utils - INFO - 成功加载JSON文件: data/pinyin_dict.json
+2025-07-31 11:00:56,985 - utils.file_utils - INFO - 成功加载JSON文件: data/single_letter_predictions.json
+2025-07-31 11:00:57,081 - input_system.word_predictor - INFO - THUOCL词汇预测器初始化完成，词频统计包含 4072 个词
+2025-07-31 11:00:57,081 - input_system.tts_engine - INFO - 初始化TTS引擎，平台: Darwin, 驱动: nsss
+2025-07-31 11:00:57,367 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 11:00:57,367 - input_system.tts_engine - INFO - TTS引擎初始化成功
+2025-07-31 11:00:57,385 - ui.calibration_ui - INFO - 校准界面初始化完成
+2025-07-31 11:00:57,386 - ui.main_window - INFO - 核心组件初始化完成
+2025-07-31 11:00:57,406 - ui.main_window - INFO - 1920*1080分辨率适配主窗口初始化完成
+2025-07-31 11:00:58,664 - ui.main_window - INFO - 启动全屏模式
+2025-07-31 11:01:00,818 - input_system.tts_engine - INFO - 开始朗读: 朋友
+2025-07-31 11:01:02,715 - input_system.tts_engine - INFO - 朗读完成: 朋友
+2025-07-31 11:01:02,715 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 11:01:02,716 - ui.main_window - INFO - 选择候选词: 朋友
+2025-07-31 11:01:03,378 - input_system.tts_engine - INFO - 开始朗读: 不好
+2025-07-31 11:01:04,213 - input_system.tts_engine - INFO - 朗读完成: 不好
+2025-07-31 11:01:04,213 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 11:01:04,214 - ui.main_window - INFO - 选择候选词: 不好
+2025-07-31 11:01:04,986 - input_system.tts_engine - INFO - 开始朗读: 朋友不好
+2025-07-31 11:01:05,791 - input_system.tts_engine - INFO - 朗读完成: 朋友不好
+2025-07-31 11:01:05,791 - ui.main_window - INFO - 朗读按钮TTS结果: True
+2025-07-31 11:01:05,792 - ui.main_window - INFO - 朗读按钮点击，文本: 朋友不好
+2025-07-31 11:01:06,802 - ui.main_window - INFO - 通过Escape键退出全屏模式
+2025-07-31 11:02:43,231 - main - INFO - EyeTalk 系统启动
+2025-07-31 11:02:43,273 - main - WARNING - 未检测到可用的摄像头设备
+2025-07-31 11:02:43,273 - main - INFO - 启动主窗口界面
+2025-07-31 11:02:43,465 - core.eye_tracker - INFO - 眼动追踪器初始化完成
+2025-07-31 11:02:43,465 - core.blink_detector - INFO - 眨眼检测器初始化完成
+2025-07-31 11:02:43,465 - core.calibration - INFO - 校准系统初始化完成
+2025-07-31 11:02:43,466 - utils.file_utils - INFO - 成功加载JSON文件: data/pinyin_dict.json
+2025-07-31 11:02:43,466 - input_system.pinyin_input - INFO - 拼音输入处理器初始化完成，词典包含 363 个拼音
+2025-07-31 11:02:43,467 - utils.file_utils - INFO - 成功加载JSON文件: data/pinyin_dict.json
+2025-07-31 11:02:43,467 - utils.file_utils - INFO - 成功加载JSON文件: data/single_letter_predictions.json
+2025-07-31 11:02:43,564 - input_system.word_predictor - INFO - THUOCL词汇预测器初始化完成，词频统计包含 4072 个词
+2025-07-31 11:02:43,565 - input_system.tts_engine - INFO - 初始化TTS引擎，平台: Darwin, 驱动: nsss
+2025-07-31 11:02:43,852 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 11:02:43,852 - input_system.tts_engine - INFO - TTS引擎初始化成功
+2025-07-31 11:02:43,866 - ui.calibration_ui - INFO - 校准界面初始化完成
+2025-07-31 11:02:43,866 - ui.main_window - INFO - 核心组件初始化完成
+2025-07-31 11:02:43,882 - ui.main_window - INFO - 1920*1080分辨率适配主窗口初始化完成
+2025-07-31 11:02:45,896 - ui.main_window - INFO - 启动全屏模式
+2025-07-31 11:02:47,793 - input_system.tts_engine - INFO - 开始朗读: 朋友
+2025-07-31 11:02:49,730 - input_system.tts_engine - INFO - 朗读完成: 朋友
+2025-07-31 11:02:49,731 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 11:02:49,731 - ui.main_window - INFO - 选择候选词: 朋友
+2025-07-31 11:02:50,521 - input_system.tts_engine - INFO - 开始朗读: 不好
+2025-07-31 11:02:51,368 - input_system.tts_engine - INFO - 朗读完成: 不好
+2025-07-31 11:02:51,369 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 11:02:51,369 - ui.main_window - INFO - 选择候选词: 不好
+2025-07-31 11:02:51,969 - input_system.tts_engine - INFO - 开始朗读: 朋友不好
+2025-07-31 11:02:52,773 - input_system.tts_engine - INFO - 朗读完成: 朋友不好
+2025-07-31 11:02:52,773 - ui.main_window - INFO - 朗读按钮TTS结果: True
+2025-07-31 11:02:52,773 - ui.main_window - INFO - 朗读按钮点击，文本: 朋友不好
+2025-07-31 11:02:53,222 - ui.main_window - INFO - 通过Escape键退出全屏模式
+2025-07-31 11:02:54,906 - ui.main_window - ERROR - 关闭窗口时出错: 'EyeTracker' object has no attribute 'stop'
+2025-07-31 11:03:12,460 - main - INFO - EyeTalk 系统启动
+2025-07-31 11:03:12,500 - main - WARNING - 未检测到可用的摄像头设备
+2025-07-31 11:03:12,500 - main - INFO - 启动主窗口界面
+2025-07-31 11:03:12,715 - core.eye_tracker - INFO - 眼动追踪器初始化完成
+2025-07-31 11:03:12,715 - core.blink_detector - INFO - 眨眼检测器初始化完成
+2025-07-31 11:03:12,715 - core.calibration - INFO - 校准系统初始化完成
+2025-07-31 11:03:12,716 - utils.file_utils - INFO - 成功加载JSON文件: data/pinyin_dict.json
+2025-07-31 11:03:12,716 - input_system.pinyin_input - INFO - 拼音输入处理器初始化完成，词典包含 363 个拼音
+2025-07-31 11:03:12,717 - utils.file_utils - INFO - 成功加载JSON文件: data/pinyin_dict.json
+2025-07-31 11:03:12,717 - utils.file_utils - INFO - 成功加载JSON文件: data/single_letter_predictions.json
+2025-07-31 11:03:12,817 - input_system.word_predictor - INFO - THUOCL词汇预测器初始化完成，词频统计包含 4072 个词
+2025-07-31 11:03:12,817 - input_system.tts_engine - INFO - 初始化TTS引擎，平台: Darwin, 驱动: nsss
+2025-07-31 11:03:13,102 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 11:03:13,102 - input_system.tts_engine - INFO - TTS引擎初始化成功
+2025-07-31 11:03:13,118 - ui.calibration_ui - INFO - 校准界面初始化完成
+2025-07-31 11:03:13,118 - ui.main_window - INFO - 核心组件初始化完成
+2025-07-31 11:03:13,130 - ui.main_window - INFO - 1920*1080分辨率适配主窗口初始化完成
+2025-07-31 11:03:14,473 - ui.main_window - INFO - 启动全屏模式
+2025-07-31 11:03:16,543 - input_system.tts_engine - INFO - 开始朗读: 朋友
+2025-07-31 11:03:18,416 - input_system.tts_engine - INFO - 朗读完成: 朋友
+2025-07-31 11:03:18,417 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 11:03:18,417 - ui.main_window - INFO - 选择候选词: 朋友
+2025-07-31 11:03:19,633 - input_system.tts_engine - INFO - 开始朗读: 舒服
+2025-07-31 11:03:20,471 - input_system.tts_engine - INFO - 朗读完成: 舒服
+2025-07-31 11:03:20,472 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 11:03:20,472 - ui.main_window - INFO - 选择候选词: 舒服
+2025-07-31 11:03:21,316 - ui.main_window - INFO - 通过Escape键退出全屏模式
+2025-07-31 11:03:57,195 - main - INFO - EyeTalk 系统启动
+2025-07-31 11:03:57,234 - main - WARNING - 未检测到可用的摄像头设备
+2025-07-31 11:03:57,234 - main - INFO - 启动主窗口界面
+2025-07-31 11:03:57,427 - core.eye_tracker - INFO - 眼动追踪器初始化完成
+2025-07-31 11:03:57,427 - core.blink_detector - INFO - 眨眼检测器初始化完成
+2025-07-31 11:03:57,427 - core.calibration - INFO - 校准系统初始化完成
+2025-07-31 11:03:57,428 - utils.file_utils - INFO - 成功加载JSON文件: data/pinyin_dict.json
+2025-07-31 11:03:57,428 - input_system.pinyin_input - INFO - 拼音输入处理器初始化完成，词典包含 363 个拼音
+2025-07-31 11:03:57,429 - utils.file_utils - INFO - 成功加载JSON文件: data/pinyin_dict.json
+2025-07-31 11:03:57,429 - utils.file_utils - INFO - 成功加载JSON文件: data/single_letter_predictions.json
+2025-07-31 11:03:57,529 - input_system.word_predictor - INFO - THUOCL词汇预测器初始化完成，词频统计包含 4072 个词
+2025-07-31 11:03:57,530 - input_system.tts_engine - INFO - 初始化TTS引擎，平台: Darwin, 驱动: nsss
+2025-07-31 11:03:57,809 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 11:03:57,809 - input_system.tts_engine - INFO - TTS引擎初始化成功
+2025-07-31 11:03:57,824 - ui.calibration_ui - INFO - 校准界面初始化完成
+2025-07-31 11:03:57,824 - ui.main_window - INFO - 核心组件初始化完成
+2025-07-31 11:03:57,840 - ui.main_window - INFO - 1920*1080分辨率适配主窗口初始化完成
+2025-07-31 11:03:59,469 - ui.main_window - INFO - 启动全屏模式
+2025-07-31 11:04:01,383 - input_system.tts_engine - INFO - 开始朗读: 朋友
+2025-07-31 11:04:02,759 - input_system.tts_engine - INFO - 朗读完成: 朋友
+2025-07-31 11:04:02,760 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 11:04:02,760 - ui.main_window - INFO - 选择候选词: 朋友
+2025-07-31 11:04:04,032 - input_system.tts_engine - INFO - 开始朗读: 不好
+2025-07-31 11:04:04,373 - input_system.tts_engine - INFO - 朗读完成: 不好
+2025-07-31 11:04:04,374 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 11:04:04,374 - ui.main_window - INFO - 选择候选词: 不好
+2025-07-31 11:04:08,657 - input_system.tts_engine - INFO - 开始朗读: 好
+2025-07-31 11:04:09,237 - input_system.tts_engine - INFO - 朗读完成: 好
+2025-07-31 11:04:09,238 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 11:04:09,238 - ui.main_window - INFO - 选择候选词: 好
+2025-07-31 11:04:11,158 - ui.main_window - INFO - 通过Escape键退出全屏模式
+2025-07-31 11:05:57,263 - main - INFO - EyeTalk 系统启动
+2025-07-31 11:05:57,301 - main - WARNING - 未检测到可用的摄像头设备
+2025-07-31 11:05:57,301 - main - INFO - 启动主窗口界面
+2025-07-31 11:05:57,487 - core.eye_tracker - INFO - 眼动追踪器初始化完成
+2025-07-31 11:05:57,487 - core.blink_detector - INFO - 眨眼检测器初始化完成
+2025-07-31 11:05:57,487 - core.calibration - INFO - 校准系统初始化完成
+2025-07-31 11:05:57,488 - utils.file_utils - INFO - 成功加载JSON文件: data/pinyin_dict.json
+2025-07-31 11:05:57,488 - input_system.pinyin_input - INFO - 拼音输入处理器初始化完成，词典包含 363 个拼音
+2025-07-31 11:05:57,489 - utils.file_utils - INFO - 成功加载JSON文件: data/pinyin_dict.json
+2025-07-31 11:05:57,489 - utils.file_utils - INFO - 成功加载JSON文件: data/single_letter_predictions.json
+2025-07-31 11:05:57,585 - input_system.word_predictor - INFO - THUOCL词汇预测器初始化完成，词频统计包含 4072 个词
+2025-07-31 11:05:57,585 - input_system.tts_engine - INFO - 初始化TTS引擎，平台: Darwin, 驱动: nsss
+2025-07-31 11:05:57,861 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 11:05:57,862 - input_system.tts_engine - INFO - TTS引擎初始化成功
+2025-07-31 11:05:57,876 - ui.calibration_ui - INFO - 校准界面初始化完成
+2025-07-31 11:05:57,876 - ui.main_window - INFO - 核心组件初始化完成
+2025-07-31 11:05:57,889 - ui.main_window - INFO - 1920*1080分辨率适配主窗口初始化完成
+2025-07-31 11:05:59,177 - ui.main_window - INFO - 启动全屏模式
+2025-07-31 11:06:01,631 - input_system.tts_engine - INFO - 开始朗读: 朋友
+2025-07-31 11:06:03,012 - input_system.tts_engine - INFO - 朗读完成: 朋友
+2025-07-31 11:06:03,013 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 11:06:03,013 - ui.main_window - INFO - 选择候选词: 朋友
+2025-07-31 11:06:04,031 - input_system.tts_engine - INFO - 开始朗读: 不好
+2025-07-31 11:06:04,370 - input_system.tts_engine - INFO - 朗读完成: 不好
+2025-07-31 11:06:04,371 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 11:06:04,371 - ui.main_window - INFO - 选择候选词: 不好
+2025-07-31 11:06:06,518 - input_system.tts_engine - INFO - 开始朗读: 请
+2025-07-31 11:06:06,854 - input_system.tts_engine - INFO - 朗读完成: 请
+2025-07-31 11:06:06,855 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 11:06:06,855 - ui.main_window - INFO - 选择候选词: 请
+2025-07-31 11:06:08,638 - input_system.tts_engine - INFO - 开始朗读: 不想
+2025-07-31 11:06:08,979 - input_system.tts_engine - INFO - 朗读完成: 不想
+2025-07-31 11:06:08,980 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 11:06:08,980 - ui.main_window - INFO - 选择候选词: 不想
+2025-07-31 11:06:11,335 - input_system.tts_engine - INFO - 开始朗读: 不好
+2025-07-31 11:06:11,909 - input_system.tts_engine - INFO - 朗读完成: 不好
+2025-07-31 11:06:11,910 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 11:06:11,910 - ui.main_window - INFO - 选择候选词: 不好
+2025-07-31 11:06:12,400 - ui.main_window - INFO - 通过Escape键退出全屏模式
+2025-07-31 11:07:47,980 - main - INFO - EyeTalk 系统启动
+2025-07-31 11:07:48,029 - main - WARNING - 未检测到可用的摄像头设备
+2025-07-31 11:07:48,030 - main - INFO - 启动主窗口界面
+2025-07-31 11:07:48,244 - core.eye_tracker - INFO - 眼动追踪器初始化完成
+2025-07-31 11:07:48,244 - core.blink_detector - INFO - 眨眼检测器初始化完成
+2025-07-31 11:07:48,244 - core.calibration - INFO - 校准系统初始化完成
+2025-07-31 11:07:48,245 - utils.file_utils - INFO - 成功加载JSON文件: data/pinyin_dict.json
+2025-07-31 11:07:48,245 - input_system.pinyin_input - INFO - 拼音输入处理器初始化完成，词典包含 363 个拼音
+2025-07-31 11:07:48,246 - utils.file_utils - INFO - 成功加载JSON文件: data/pinyin_dict.json
+2025-07-31 11:07:48,247 - utils.file_utils - INFO - 成功加载JSON文件: data/single_letter_predictions.json
+2025-07-31 11:07:48,345 - input_system.word_predictor - INFO - THUOCL词汇预测器初始化完成，词频统计包含 4072 个词
+2025-07-31 11:07:48,345 - input_system.tts_engine - INFO - 初始化TTS引擎，平台: Darwin, 驱动: nsss
+2025-07-31 11:07:48,645 - input_system.tts_engine - INFO - 设置语音: Meijia
+2025-07-31 11:07:48,645 - input_system.tts_engine - INFO - TTS引擎初始化成功
+2025-07-31 11:07:48,663 - ui.calibration_ui - INFO - 校准界面初始化完成
+2025-07-31 11:07:48,663 - ui.main_window - INFO - 核心组件初始化完成
+2025-07-31 11:07:48,679 - ui.main_window - INFO - 1920*1080分辨率适配主窗口初始化完成
+2025-07-31 11:07:50,107 - ui.main_window - INFO - 启动全屏模式
+2025-07-31 11:07:52,414 - input_system.tts_engine - INFO - 开始朗读: 朋友
+2025-07-31 11:07:54,344 - input_system.tts_engine - INFO - 朗读完成: 朋友
+2025-07-31 11:07:54,344 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 11:07:54,345 - ui.main_window - INFO - 选择候选词: 朋友
+2025-07-31 11:07:55,246 - input_system.tts_engine - INFO - 开始朗读: 不好
+2025-07-31 11:07:56,086 - input_system.tts_engine - INFO - 朗读完成: 不好
+2025-07-31 11:07:56,086 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 11:07:56,086 - ui.main_window - INFO - 选择候选词: 不好
+2025-07-31 11:07:57,532 - input_system.tts_engine - INFO - 开始朗读: 不客气
+2025-07-31 11:07:58,591 - input_system.tts_engine - INFO - 朗读完成: 不客气
+2025-07-31 11:07:58,592 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 11:07:58,592 - ui.main_window - INFO - 选择候选词: 不客气
+2025-07-31 11:07:59,702 - input_system.tts_engine - INFO - 开始朗读: 是
+2025-07-31 11:08:00,540 - input_system.tts_engine - INFO - 朗读完成: 是
+2025-07-31 11:08:00,540 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 11:08:00,541 - ui.main_window - INFO - 选择候选词: 是
+2025-07-31 11:08:02,686 - input_system.tts_engine - INFO - 开始朗读: 热
+2025-07-31 11:08:03,748 - input_system.tts_engine - INFO - 朗读完成: 热
+2025-07-31 11:08:03,749 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 11:08:03,749 - ui.main_window - INFO - 选择候选词: 热
+2025-07-31 11:08:05,245 - input_system.tts_engine - INFO - 开始朗读: 打针
+2025-07-31 11:08:06,319 - input_system.tts_engine - INFO - 朗读完成: 打针
+2025-07-31 11:08:06,319 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 11:08:06,320 - ui.main_window - INFO - 选择候选词: 打针
+2025-07-31 11:08:10,182 - input_system.tts_engine - INFO - 开始朗读: 发烧
+2025-07-31 11:08:11,259 - input_system.tts_engine - INFO - 朗读完成: 发烧
+2025-07-31 11:08:11,259 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 11:08:11,259 - ui.main_window - INFO - 选择候选词: 发烧
+2025-07-31 11:08:11,689 - ui.main_window - INFO - 通过Escape键退出全屏模式
+2025-07-31 11:08:13,580 - ui.main_window - ERROR - 关闭窗口时出错: 'EyeTracker' object has no attribute 'stop'
+2025-07-31 11:11:57,290 - main - INFO - EyeTalk 系统启动
+2025-07-31 11:11:57,345 - main - WARNING - 未检测到可用的摄像头设备
+2025-07-31 11:11:57,345 - main - INFO - 启动主窗口界面
+2025-07-31 11:11:57,597 - core.eye_tracker - INFO - 眼动追踪器初始化完成
+2025-07-31 11:11:57,597 - core.blink_detector - INFO - 眨眼检测器初始化完成
+2025-07-31 11:11:57,597 - core.calibration - INFO - 校准系统初始化完成
+2025-07-31 11:11:57,598 - utils.file_utils - INFO - 成功加载JSON文件: data/pinyin_dict.json
+2025-07-31 11:11:57,598 - input_system.pinyin_input - INFO - 拼音输入处理器初始化完成，词典包含 363 个拼音
+2025-07-31 11:11:57,599 - utils.file_utils - INFO - 成功加载JSON文件: data/pinyin_dict.json
+2025-07-31 11:11:57,600 - utils.file_utils - INFO - 成功加载JSON文件: data/single_letter_predictions.json
+2025-07-31 11:11:57,699 - input_system.word_predictor - INFO - THUOCL词汇预测器初始化完成，词频统计包含 4072 个词
+2025-07-31 11:11:57,699 - input_system.tts_engine - INFO - 初始化TTS引擎，平台: Darwin, 驱动: nsss
+2025-07-31 11:11:57,999 - input_system.tts_engine - INFO - TTS引擎初始化成功
+2025-07-31 11:11:57,999 - input_system.tts_engine - INFO - TTS引擎初始化完成
+2025-07-31 11:11:58,016 - ui.calibration_ui - INFO - 校准界面初始化完成
+2025-07-31 11:11:58,016 - ui.main_window - INFO - 核心组件初始化完成
+2025-07-31 11:11:58,030 - ui.main_window - INFO - 1920*1080分辨率适配主窗口初始化完成
+2025-07-31 11:11:59,857 - ui.main_window - INFO - 启动全屏模式
+2025-07-31 11:12:02,953 - input_system.tts_engine - INFO - 开始朗读: 朋友
+2025-07-31 11:12:02,953 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 11:12:02,953 - ui.main_window - INFO - 选择候选词: 朋友
+2025-07-31 11:12:05,954 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 11:12:05,954 - input_system.tts_engine - INFO - 开始朗读: 是
+2025-07-31 11:12:05,955 - ui.main_window - INFO - 选择候选词: 是
+2025-07-31 11:12:08,018 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 11:12:08,018 - input_system.tts_engine - INFO - 开始朗读: 不可以
+2025-07-31 11:12:08,018 - ui.main_window - INFO - 选择候选词: 不可以
+2025-07-31 11:12:09,850 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 11:12:09,850 - input_system.tts_engine - INFO - 开始朗读: 日
+2025-07-31 11:12:09,851 - ui.main_window - INFO - 选择候选词: 日
+2025-07-31 11:12:12,322 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 11:12:12,322 - input_system.tts_engine - INFO - 开始朗读: 不客气
+2025-07-31 11:12:12,322 - ui.main_window - INFO - 选择候选词: 不客气
+2025-07-31 11:12:13,930 - input_system.tts_engine - INFO - 开始朗读: 朋友
+2025-07-31 11:12:13,930 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 11:12:13,930 - ui.main_window - INFO - 选择候选词: 朋友
+2025-07-31 11:12:15,842 - input_system.tts_engine - INFO - 开始朗读: 是
+2025-07-31 11:12:15,842 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 11:12:15,843 - ui.main_window - INFO - 选择候选词: 是
+2025-07-31 11:12:16,633 - ui.main_window - INFO - 朗读按钮TTS结果: True
+2025-07-31 11:12:16,633 - input_system.tts_engine - INFO - 开始朗读: 朋友是不可以日不客气朋友是
+2025-07-31 11:12:16,634 - ui.main_window - INFO - 朗读按钮点击，文本: 朋友是不可以日不客气朋友是
+2025-07-31 11:12:18,170 - input_system.tts_engine - INFO - 开始朗读: 朋友是不可以日不客气朋友是
+2025-07-31 11:12:18,169 - ui.main_window - INFO - 朗读按钮TTS结果: True
+2025-07-31 11:12:18,170 - ui.main_window - INFO - 朗读按钮点击，文本: 朋友是不可以日不客气朋友是
+2025-07-31 11:12:18,673 - ui.main_window - INFO - 朗读按钮TTS结果: True
+2025-07-31 11:12:18,673 - input_system.tts_engine - INFO - 开始朗读: 朋友是不可以日不客气朋友是
+2025-07-31 11:12:18,674 - ui.main_window - INFO - 朗读按钮点击，文本: 朋友是不可以日不客气朋友是
+2025-07-31 11:12:20,536 - ui.main_window - INFO - 通过Escape键退出全屏模式
+2025-07-31 11:13:56,206 - main - INFO - EyeTalk 系统启动
+2025-07-31 11:13:56,243 - main - WARNING - 未检测到可用的摄像头设备
+2025-07-31 11:13:56,244 - main - INFO - 启动主窗口界面
+2025-07-31 11:13:56,431 - core.eye_tracker - INFO - 眼动追踪器初始化完成
+2025-07-31 11:13:56,431 - core.blink_detector - INFO - 眨眼检测器初始化完成
+2025-07-31 11:13:56,431 - core.calibration - INFO - 校准系统初始化完成
+2025-07-31 11:13:56,432 - utils.file_utils - INFO - 成功加载JSON文件: data/pinyin_dict.json
+2025-07-31 11:13:56,432 - input_system.pinyin_input - INFO - 拼音输入处理器初始化完成，词典包含 363 个拼音
+2025-07-31 11:13:56,433 - utils.file_utils - INFO - 成功加载JSON文件: data/pinyin_dict.json
+2025-07-31 11:13:56,433 - utils.file_utils - INFO - 成功加载JSON文件: data/single_letter_predictions.json
+2025-07-31 11:13:56,538 - input_system.word_predictor - INFO - THUOCL词汇预测器初始化完成，词频统计包含 4072 个词
+2025-07-31 11:13:56,538 - input_system.tts_engine - INFO - 初始化TTS引擎，平台: Darwin, 驱动: nsss
+2025-07-31 11:13:56,838 - input_system.tts_engine - INFO - 设置语音: Meijia (索引: 93)
+2025-07-31 11:13:56,838 - input_system.tts_engine - INFO - TTS引擎初始化成功
+2025-07-31 11:13:56,838 - input_system.tts_engine - INFO - TTS引擎初始化完成
+2025-07-31 11:13:56,852 - ui.calibration_ui - INFO - 校准界面初始化完成
+2025-07-31 11:13:56,852 - ui.main_window - INFO - 核心组件初始化完成
+2025-07-31 11:13:56,866 - ui.main_window - INFO - 1920*1080分辨率适配主窗口初始化完成
+2025-07-31 11:13:58,407 - ui.main_window - INFO - 启动全屏模式
+2025-07-31 11:14:00,441 - input_system.tts_engine - INFO - 开始朗读: 朋友
+2025-07-31 11:14:00,441 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 11:14:00,442 - ui.main_window - INFO - 选择候选词: 朋友
+2025-07-31 11:14:02,425 - input_system.tts_engine - INFO - 开始朗读: 不好
+2025-07-31 11:14:02,425 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 11:14:02,426 - ui.main_window - INFO - 选择候选词: 不好
+2025-07-31 11:14:04,217 - input_system.tts_engine - INFO - 开始朗读: 不客气
+2025-07-31 11:14:04,217 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 11:14:04,218 - ui.main_window - INFO - 选择候选词: 不客气
+2025-07-31 11:14:05,977 - input_system.tts_engine - INFO - 开始朗读: 是
+2025-07-31 11:14:05,977 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 11:14:05,978 - ui.main_window - INFO - 选择候选词: 是
+2025-07-31 11:14:07,793 - input_system.tts_engine - INFO - 开始朗读: 热
+2025-07-31 11:14:07,793 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 11:14:07,794 - ui.main_window - INFO - 选择候选词: 热
+2025-07-31 11:14:09,688 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 11:14:09,688 - input_system.tts_engine - INFO - 开始朗读: 骨折
+2025-07-31 11:14:09,688 - ui.main_window - INFO - 选择候选词: 骨折
+2025-07-31 11:14:10,704 - ui.main_window - INFO - 朗读按钮TTS结果: True
+2025-07-31 11:14:10,705 - input_system.tts_engine - INFO - 开始朗读: 朋友不好不客气是热骨折
+2025-07-31 11:14:10,705 - ui.main_window - INFO - 朗读按钮点击，文本: 朋友不好不客气是热骨折
+2025-07-31 11:14:13,777 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 11:14:13,777 - input_system.tts_engine - INFO - 开始朗读: 年
+2025-07-31 11:14:13,778 - ui.main_window - INFO - 选择候选词: 年
+2025-07-31 11:14:16,578 - input_system.tts_engine - INFO - 开始朗读: 治疗
+2025-07-31 11:14:16,578 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 11:14:16,579 - ui.main_window - INFO - 选择候选词: 治疗
+2025-07-31 11:14:18,081 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 11:14:18,081 - input_system.tts_engine - INFO - 开始朗读: 手指
+2025-07-31 11:14:18,082 - ui.main_window - INFO - 选择候选词: 手指
+2025-07-31 11:14:19,473 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 11:14:19,473 - input_system.tts_engine - INFO - 开始朗读: 对不起
+2025-07-31 11:14:19,473 - ui.main_window - INFO - 选择候选词: 对不起
+2025-07-31 11:14:22,088 - ui.main_window - INFO - 功能按键点击: 喝水
+2025-07-31 11:14:22,088 - ui.main_window - INFO - TTS speak结果: True
+2025-07-31 11:14:22,089 - input_system.tts_engine - INFO - 开始朗读: 喝水
+2025-07-31 11:14:23,336 - ui.main_window - INFO - 功能按键点击: 散步
+2025-07-31 11:14:23,337 - ui.main_window - INFO - TTS speak结果: True
+2025-07-31 11:14:23,337 - input_system.tts_engine - INFO - 开始朗读: 散步
+2025-07-31 11:14:24,080 - ui.main_window - INFO - 厕所功能点击: 厕所
+2025-07-31 11:14:24,080 - ui.main_window - INFO - TTS speak结果: True
+2025-07-31 11:14:24,081 - input_system.tts_engine - INFO - 开始朗读: 厕所
+2025-07-31 11:14:24,880 - ui.main_window - INFO - 功能按键点击: 吃饭
+2025-07-31 11:14:24,880 - ui.main_window - INFO - TTS speak结果: True
+2025-07-31 11:14:24,880 - input_system.tts_engine - INFO - 开始朗读: 吃饭
+2025-07-31 11:14:27,618 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 11:14:27,618 - input_system.tts_engine - INFO - 开始朗读: 无力
+2025-07-31 11:14:27,619 - ui.main_window - INFO - 选择候选词: 无力
+2025-07-31 11:14:28,904 - input_system.tts_engine - INFO - 开始朗读: 朋友不好不客气是热骨折年治疗手指对不起无力
+2025-07-31 11:14:28,904 - ui.main_window - INFO - 朗读按钮TTS结果: True
+2025-07-31 11:14:28,904 - ui.main_window - INFO - 朗读按钮点击，文本: 朋友不好不客气是热骨折年治疗手指对不起无力
+2025-07-31 11:14:30,946 - input_system.tts_engine - INFO - 开始连续朗读: ['朋友不好不客气是热骨折年治疗手指对不起无力']
+2025-07-31 11:14:30,947 - input_system.tts_engine - INFO - 连续朗读任务已添加到队列
+2025-07-31 11:14:30,947 - input_system.tts_engine - INFO - 开始朗读: 朋友不好不客气是热骨折年治疗手指对不起无力
+2025-07-31 11:14:30,947 - ui.main_window - INFO - 朗读全部TTS结果: True
+2025-07-31 11:14:30,948 - ui.main_window - INFO - 朗读全部按钮点击，分段文本: ['朋友不好不客气是热骨折年治疗手指对不起无力']
+2025-07-31 11:14:32,145 - input_system.tts_engine - INFO - 开始连续朗读: ['朋友不好不客气是热骨折年治疗手指对不起无力']
+2025-07-31 11:14:32,145 - input_system.tts_engine - INFO - 连续朗读任务已添加到队列
+2025-07-31 11:14:32,145 - ui.main_window - INFO - 朗读全部TTS结果: True
+2025-07-31 11:14:32,145 - ui.main_window - INFO - 朗读全部按钮点击，分段文本: ['朋友不好不客气是热骨折年治疗手指对不起无力']
+2025-07-31 11:14:32,145 - input_system.tts_engine - INFO - 开始朗读: 朋友不好不客气是热骨折年治疗手指对不起无力
+2025-07-31 11:14:34,387 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 11:14:34,387 - input_system.tts_engine - INFO - 开始朗读: 治疗
+2025-07-31 11:14:34,387 - ui.main_window - INFO - 选择候选词: 治疗
+2025-07-31 11:14:35,168 - input_system.tts_engine - INFO - 开始连续朗读: ['朋友不好不客气是热骨折年治疗手指对不起无力治疗']
+2025-07-31 11:14:35,169 - input_system.tts_engine - INFO - 连续朗读任务已添加到队列
+2025-07-31 11:14:35,169 - ui.main_window - INFO - 朗读全部TTS结果: True
+2025-07-31 11:14:35,169 - input_system.tts_engine - INFO - 开始朗读: 朋友不好不客气是热骨折年治疗手指对不起无力治疗
+2025-07-31 11:14:35,169 - ui.main_window - INFO - 朗读全部按钮点击，分段文本: ['朋友不好不客气是热骨折年治疗手指对不起无力治疗']
+2025-07-31 11:14:36,321 - ui.main_window - INFO - 朗读按钮TTS结果: True
+2025-07-31 11:14:36,321 - input_system.tts_engine - INFO - 开始朗读: 朋友不好不客气是热骨折年治疗手指对不起无力治疗
+2025-07-31 11:14:36,322 - ui.main_window - INFO - 朗读按钮点击，文本: 朋友不好不客气是热骨折年治疗手指对不起无力治疗
+2025-07-31 11:14:39,064 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 11:14:39,065 - input_system.tts_engine - INFO - 开始朗读: 不想
+2025-07-31 11:14:39,065 - ui.main_window - INFO - 选择候选词: 不想
+2025-07-31 11:14:39,760 - ui.main_window - INFO - 朗读按钮TTS结果: True
+2025-07-31 11:14:39,760 - input_system.tts_engine - INFO - 开始朗读: 朋友不好不客气是热骨折年治疗手指对不起无力治疗不想
+2025-07-31 11:14:39,761 - ui.main_window - INFO - 朗读按钮点击，文本: 朋友不好不客气是热骨折年治疗手指对不起无力治疗不想
+2025-07-31 11:14:40,428 - ui.main_window - INFO - 通过Escape键退出全屏模式
+2025-07-31 11:14:49,358 - main - INFO - EyeTalk 系统启动
+2025-07-31 11:14:49,402 - main - WARNING - 未检测到可用的摄像头设备
+2025-07-31 11:14:49,402 - main - INFO - 启动主窗口界面
+2025-07-31 11:14:49,592 - core.eye_tracker - INFO - 眼动追踪器初始化完成
+2025-07-31 11:14:49,592 - core.blink_detector - INFO - 眨眼检测器初始化完成
+2025-07-31 11:14:49,592 - core.calibration - INFO - 校准系统初始化完成
+2025-07-31 11:14:49,593 - utils.file_utils - INFO - 成功加载JSON文件: data/pinyin_dict.json
+2025-07-31 11:14:49,593 - input_system.pinyin_input - INFO - 拼音输入处理器初始化完成，词典包含 363 个拼音
+2025-07-31 11:14:49,594 - utils.file_utils - INFO - 成功加载JSON文件: data/pinyin_dict.json
+2025-07-31 11:14:49,594 - utils.file_utils - INFO - 成功加载JSON文件: data/single_letter_predictions.json
+2025-07-31 11:14:49,693 - input_system.word_predictor - INFO - THUOCL词汇预测器初始化完成，词频统计包含 4072 个词
+2025-07-31 11:14:49,693 - input_system.tts_engine - INFO - 初始化TTS引擎，平台: Darwin, 驱动: nsss
+2025-07-31 11:14:49,978 - input_system.tts_engine - INFO - 设置语音: Meijia (索引: 93)
+2025-07-31 11:14:49,979 - input_system.tts_engine - INFO - TTS引擎初始化成功
+2025-07-31 11:14:49,979 - input_system.tts_engine - INFO - TTS引擎初始化完成
+2025-07-31 11:14:49,992 - ui.calibration_ui - INFO - 校准界面初始化完成
+2025-07-31 11:14:49,992 - ui.main_window - INFO - 核心组件初始化完成
+2025-07-31 11:14:50,004 - ui.main_window - INFO - 1920*1080分辨率适配主窗口初始化完成
+2025-07-31 11:14:51,474 - ui.main_window - INFO - 启动全屏模式
+2025-07-31 11:14:53,755 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 11:14:53,755 - input_system.tts_engine - INFO - 开始朗读: 好
+2025-07-31 11:14:53,755 - ui.main_window - INFO - 选择候选词: 好
+2025-07-31 11:14:55,636 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 11:14:55,636 - input_system.tts_engine - INFO - 开始朗读: 朋友
+2025-07-31 11:14:55,636 - ui.main_window - INFO - 选择候选词: 朋友
+2025-07-31 11:14:56,796 - input_system.tts_engine - INFO - 开始朗读: 好朋友
+2025-07-31 11:14:56,796 - ui.main_window - INFO - 朗读按钮TTS结果: True
+2025-07-31 11:14:56,796 - ui.main_window - INFO - 朗读按钮点击，文本: 好朋友
+2025-07-31 11:14:57,986 - ui.main_window - INFO - 通过Escape键退出全屏模式
+2025-07-31 11:18:29,445 - main - INFO - EyeTalk 系统启动
+2025-07-31 11:18:29,485 - main - WARNING - 未检测到可用的摄像头设备
+2025-07-31 11:18:29,485 - main - INFO - 启动主窗口界面
+2025-07-31 11:18:29,696 - core.eye_tracker - INFO - 眼动追踪器初始化完成
+2025-07-31 11:18:29,696 - core.blink_detector - INFO - 眨眼检测器初始化完成
+2025-07-31 11:18:29,696 - core.calibration - INFO - 校准系统初始化完成
+2025-07-31 11:18:29,697 - utils.file_utils - INFO - 成功加载JSON文件: data/pinyin_dict.json
+2025-07-31 11:18:29,697 - input_system.pinyin_input - INFO - 拼音输入处理器初始化完成，词典包含 363 个拼音
+2025-07-31 11:18:29,697 - utils.file_utils - INFO - 成功加载JSON文件: data/pinyin_dict.json
+2025-07-31 11:18:29,698 - utils.file_utils - INFO - 成功加载JSON文件: data/single_letter_predictions.json
+2025-07-31 11:18:29,795 - input_system.word_predictor - INFO - THUOCL词汇预测器初始化完成，词频统计包含 4072 个词
+2025-07-31 11:18:29,795 - input_system.tts_engine - INFO - 初始化TTS引擎，平台: Darwin, 驱动: nsss
+2025-07-31 11:18:30,100 - input_system.tts_engine - INFO - 设置语音: Meijia (索引: 93)
+2025-07-31 11:18:30,100 - input_system.tts_engine - INFO - TTS引擎初始化成功
+2025-07-31 11:18:30,100 - input_system.tts_engine - INFO - TTS引擎初始化完成
+2025-07-31 11:18:30,113 - ui.calibration_ui - INFO - 校准界面初始化完成
+2025-07-31 11:18:30,113 - ui.main_window - INFO - 核心组件初始化完成
+2025-07-31 11:18:30,126 - ui.main_window - INFO - 1920*1080分辨率适配主窗口初始化完成
+2025-07-31 11:18:31,684 - ui.main_window - INFO - 启动全屏模式
+2025-07-31 11:18:36,477 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 11:18:36,478 - input_system.tts_engine - INFO - 开始朗读: 不可以
+2025-07-31 11:18:36,478 - ui.main_window - INFO - 选择候选词: 不可以
+2025-07-31 11:18:37,124 - ui.main_window - INFO - 朗读按钮TTS结果: True
+2025-07-31 11:18:37,124 - input_system.tts_engine - INFO - 开始朗读: 不可以
+2025-07-31 11:18:37,125 - ui.main_window - INFO - 朗读按钮点击，文本: 不可以
+2025-07-31 11:18:39,724 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 11:18:39,725 - input_system.tts_engine - INFO - 开始朗读: 不可以
+2025-07-31 11:18:39,725 - ui.main_window - INFO - 选择候选词: 不可以
+2025-07-31 11:18:40,853 - ui.main_window - INFO - 朗读按钮TTS结果: True
+2025-07-31 11:18:40,853 - input_system.tts_engine - INFO - 开始朗读: 不可以不可以
+2025-07-31 11:18:40,853 - ui.main_window - INFO - 朗读按钮点击，文本: 不可以不可以
+2025-07-31 11:18:42,637 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 11:18:42,637 - input_system.tts_engine - INFO - 开始朗读: 请
+2025-07-31 11:18:42,638 - ui.main_window - INFO - 选择候选词: 请
+2025-07-31 11:18:44,427 - input_system.tts_engine - INFO - 开始朗读: 朋友
+2025-07-31 11:18:44,427 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 11:18:44,427 - ui.main_window - INFO - 选择候选词: 朋友
+2025-07-31 11:18:45,437 - ui.main_window - INFO - 朗读按钮TTS结果: True
+2025-07-31 11:18:45,437 - input_system.tts_engine - INFO - 开始朗读: 不可以不可以请朋友
+2025-07-31 11:18:45,438 - ui.main_window - INFO - 朗读按钮点击，文本: 不可以不可以请朋友
+2025-07-31 11:18:47,439 - ui.main_window - INFO - 通过Escape键退出全屏模式
+2025-07-31 11:19:12,395 - ui.main_window - ERROR - 关闭窗口时出错: 'EyeTracker' object has no attribute 'stop'
+2025-07-31 11:21:26,863 - main - INFO - EyeTalk 系统启动
+2025-07-31 11:21:26,903 - main - WARNING - 未检测到可用的摄像头设备
+2025-07-31 11:21:26,903 - main - INFO - 启动主窗口界面
+2025-07-31 11:21:27,105 - core.eye_tracker - INFO - 眼动追踪器初始化完成
+2025-07-31 11:21:27,106 - core.blink_detector - INFO - 眨眼检测器初始化完成
+2025-07-31 11:21:27,106 - core.calibration - INFO - 校准系统初始化完成
+2025-07-31 11:21:27,107 - utils.file_utils - INFO - 成功加载JSON文件: data/pinyin_dict.json
+2025-07-31 11:21:27,107 - input_system.pinyin_input - INFO - 拼音输入处理器初始化完成，词典包含 363 个拼音
+2025-07-31 11:21:27,108 - utils.file_utils - INFO - 成功加载JSON文件: data/pinyin_dict.json
+2025-07-31 11:21:27,108 - utils.file_utils - INFO - 成功加载JSON文件: data/single_letter_predictions.json
+2025-07-31 11:21:27,203 - input_system.word_predictor - INFO - THUOCL词汇预测器初始化完成，词频统计包含 4072 个词
+2025-07-31 11:21:27,203 - input_system.tts_engine - INFO - 初始化TTS引擎，平台: Darwin, 驱动: nsss
+2025-07-31 11:21:27,484 - input_system.tts_engine - INFO - 设置语音: Meijia (索引: 93)
+2025-07-31 11:21:27,484 - input_system.tts_engine - INFO - TTS引擎初始化成功
+2025-07-31 11:21:27,484 - input_system.tts_engine - INFO - TTS引擎初始化完成
+2025-07-31 11:21:27,497 - ui.calibration_ui - INFO - 校准界面初始化完成
+2025-07-31 11:21:27,497 - ui.main_window - INFO - 核心组件初始化完成
+2025-07-31 11:21:27,511 - ui.main_window - INFO - 1920*1080分辨率适配主窗口初始化完成
+2025-07-31 11:21:29,088 - ui.main_window - INFO - 启动全屏模式
+2025-07-31 11:21:41,255 - ui.main_window - INFO - 通过Escape键退出全屏模式
+2025-07-31 11:24:14,656 - main - INFO - EyeTalk 系统启动
+2025-07-31 11:24:14,694 - main - WARNING - 未检测到可用的摄像头设备
+2025-07-31 11:24:14,694 - main - INFO - 启动主窗口界面
+2025-07-31 11:24:14,925 - core.eye_tracker - INFO - 眼动追踪器初始化完成
+2025-07-31 11:24:14,926 - core.blink_detector - INFO - 眨眼检测器初始化完成
+2025-07-31 11:24:14,926 - core.calibration - INFO - 校准系统初始化完成
+2025-07-31 11:24:14,926 - utils.file_utils - INFO - 成功加载JSON文件: data/pinyin_dict.json
+2025-07-31 11:24:14,927 - input_system.pinyin_input - INFO - 拼音输入处理器初始化完成，词典包含 363 个拼音
+2025-07-31 11:24:14,927 - utils.file_utils - INFO - 成功加载JSON文件: data/pinyin_dict.json
+2025-07-31 11:24:14,928 - utils.file_utils - INFO - 成功加载JSON文件: data/single_letter_predictions.json
+2025-07-31 11:24:15,027 - input_system.word_predictor - INFO - THUOCL词汇预测器初始化完成，词频统计包含 4072 个词
+2025-07-31 11:24:15,027 - input_system.tts_engine - INFO - 初始化TTS引擎，平台: Darwin, 驱动: nsss
+2025-07-31 11:24:15,304 - input_system.tts_engine - INFO - 设置语音: Meijia (索引: 93)
+2025-07-31 11:24:15,304 - input_system.tts_engine - INFO - TTS引擎初始化成功
+2025-07-31 11:24:15,305 - input_system.tts_engine - INFO - TTS引擎初始化完成
+2025-07-31 11:24:15,318 - ui.calibration_ui - INFO - 校准界面初始化完成
+2025-07-31 11:24:15,318 - ui.main_window - INFO - 核心组件初始化完成
+2025-07-31 11:24:15,332 - ui.main_window - INFO - 1920*1080分辨率适配主窗口初始化完成
+2025-07-31 11:24:17,194 - ui.main_window - INFO - 启动全屏模式
+2025-07-31 11:26:18,587 - main - INFO - EyeTalk 系统启动
+2025-07-31 11:26:18,627 - main - WARNING - 未检测到可用的摄像头设备
+2025-07-31 11:26:18,628 - main - INFO - 启动主窗口界面
+2025-07-31 11:26:18,816 - core.eye_tracker - INFO - 眼动追踪器初始化完成
+2025-07-31 11:26:18,816 - core.blink_detector - INFO - 眨眼检测器初始化完成
+2025-07-31 11:26:18,816 - core.calibration - INFO - 校准系统初始化完成
+2025-07-31 11:26:18,817 - utils.file_utils - INFO - 成功加载JSON文件: data/pinyin_dict.json
+2025-07-31 11:26:18,817 - input_system.pinyin_input - INFO - 拼音输入处理器初始化完成，词典包含 363 个拼音
+2025-07-31 11:26:18,818 - utils.file_utils - INFO - 成功加载JSON文件: data/pinyin_dict.json
+2025-07-31 11:26:18,818 - utils.file_utils - INFO - 成功加载JSON文件: data/single_letter_predictions.json
+2025-07-31 11:26:18,918 - input_system.word_predictor - INFO - THUOCL词汇预测器初始化完成，词频统计包含 4072 个词
+2025-07-31 11:26:18,918 - input_system.tts_engine - INFO - 初始化TTS引擎，平台: Darwin, 驱动: nsss
+2025-07-31 11:26:19,211 - input_system.tts_engine - INFO - 设置语音: Meijia (索引: 93)
+2025-07-31 11:26:19,211 - input_system.tts_engine - INFO - TTS引擎初始化成功
+2025-07-31 11:26:19,211 - input_system.tts_engine - INFO - TTS引擎初始化完成
+2025-07-31 11:26:19,225 - ui.calibration_ui - INFO - 校准界面初始化完成
+2025-07-31 11:26:19,226 - ui.main_window - INFO - 核心组件初始化完成
+2025-07-31 11:26:19,239 - ui.main_window - INFO - 1920*1080分辨率适配主窗口初始化完成
+2025-07-31 11:26:21,025 - ui.main_window - INFO - 启动全屏模式
