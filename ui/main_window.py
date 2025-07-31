@@ -280,9 +280,8 @@ class ExactLayoutWindow:
         candidate_frame.pack(fill=tk.BOTH, expand=True)
 
         # 候选词标签行
-        candidate_label_row = tk.Frame(candidate_frame, bg='white', height=25)
+        candidate_label_row = tk.Frame(candidate_frame, bg='white')
         candidate_label_row.pack(fill=tk.X, pady=(5, 0))
-        candidate_label_row.pack_propagate(False)
 
         # 候选词标签
         candidate_label = tk.Label(
@@ -295,9 +294,8 @@ class ExactLayoutWindow:
         candidate_label.pack(side=tk.LEFT, padx=(10, 0))
 
         # 候选词按钮容器
-        self.candidate_panel = tk.Frame(candidate_frame, bg='white', height=60)
-        self.candidate_panel.pack(fill=tk.X, padx=10, pady=5)
-        self.candidate_panel.pack_propagate(False)
+        self.candidate_panel = tk.Frame(candidate_frame, bg='white')
+        self.candidate_panel.pack(fill=tk.BOTH, expand=True, padx=10, pady=5)
 
         # 候选词按钮网格 - 7列1行布局（5个候选词 + 2个翻页按钮）
         for i in range(7):
@@ -319,7 +317,7 @@ class ExactLayoutWindow:
                 command=lambda idx=col: self.on_candidate_click(idx)
             )
             btn.grid(row=0, column=col, sticky='nsew', padx=1, pady=1)
-            btn.configure(width=4, height=2)  # 缩小宽度
+            btn.configure(width=4)  # 缩小宽度
             row_buttons.append(btn)
         self.candidate_buttons.append(row_buttons)
 
@@ -335,7 +333,7 @@ class ExactLayoutWindow:
             command=self.prev_candidates
         )
         self.prev_button.grid(row=0, column=5, sticky='nsew', padx=1, pady=1)
-        self.prev_button.configure(width=4, height=2)
+        self.prev_button.configure(width=4)
 
         # 下一页按钮 - 第7列
         self.next_button = tk.Button(
@@ -349,7 +347,7 @@ class ExactLayoutWindow:
             command=self.next_candidates
         )
         self.next_button.grid(row=0, column=6, sticky='nsew', padx=1, pady=1)
-        self.next_button.configure(width=4, height=2)
+        self.next_button.configure(width=4)
     
     def create_output_section(self, parent):
         """创建输出文本区域 - 采用和候选词容器一样的样式"""

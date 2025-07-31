@@ -16868,3 +16868,28 @@
 2025-07-31 11:26:19,226 - ui.main_window - INFO - 核心组件初始化完成
 2025-07-31 11:26:19,239 - ui.main_window - INFO - 1920*1080分辨率适配主窗口初始化完成
 2025-07-31 11:26:21,025 - ui.main_window - INFO - 启动全屏模式
+2025-07-31 11:27:34,476 - main - INFO - EyeTalk 系统启动
+2025-07-31 11:27:34,516 - main - WARNING - 未检测到可用的摄像头设备
+2025-07-31 11:27:34,516 - main - INFO - 启动主窗口界面
+2025-07-31 11:27:34,729 - core.eye_tracker - INFO - 眼动追踪器初始化完成
+2025-07-31 11:27:34,729 - core.blink_detector - INFO - 眨眼检测器初始化完成
+2025-07-31 11:27:34,729 - core.calibration - INFO - 校准系统初始化完成
+2025-07-31 11:27:34,730 - utils.file_utils - INFO - 成功加载JSON文件: data/pinyin_dict.json
+2025-07-31 11:27:34,730 - input_system.pinyin_input - INFO - 拼音输入处理器初始化完成，词典包含 363 个拼音
+2025-07-31 11:27:34,731 - utils.file_utils - INFO - 成功加载JSON文件: data/pinyin_dict.json
+2025-07-31 11:27:34,731 - utils.file_utils - INFO - 成功加载JSON文件: data/single_letter_predictions.json
+2025-07-31 11:27:34,830 - input_system.word_predictor - INFO - THUOCL词汇预测器初始化完成，词频统计包含 4072 个词
+2025-07-31 11:27:34,830 - input_system.tts_engine - INFO - 初始化TTS引擎，平台: Darwin, 驱动: nsss
+2025-07-31 11:27:35,154 - input_system.tts_engine - INFO - 设置语音: Meijia (索引: 93)
+2025-07-31 11:27:35,155 - input_system.tts_engine - INFO - TTS引擎初始化成功
+2025-07-31 11:27:35,155 - input_system.tts_engine - INFO - TTS引擎初始化完成
+2025-07-31 11:27:35,171 - ui.calibration_ui - INFO - 校准界面初始化完成
+2025-07-31 11:27:35,171 - ui.main_window - INFO - 核心组件初始化完成
+2025-07-31 11:27:35,186 - ui.main_window - INFO - 1920*1080分辨率适配主窗口初始化完成
+2025-07-31 11:27:36,700 - ui.main_window - INFO - 启动全屏模式
+2025-07-31 11:27:55,200 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 11:27:55,200 - input_system.tts_engine - INFO - 开始朗读: 想
+2025-07-31 11:27:55,201 - ui.main_window - INFO - 选择候选词: 想
+2025-07-31 11:27:57,119 - ui.main_window - INFO - 候选词TTS结果: True
+2025-07-31 11:27:57,120 - input_system.tts_engine - INFO - 开始朗读: 不好
+2025-07-31 11:27:57,120 - ui.main_window - INFO - 选择候选词: 不好
