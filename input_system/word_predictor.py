@@ -339,6 +339,11 @@ class WordPredictor:
             quick_phrase_candidates = self._get_quick_phrase_predictions(pinyin)
             candidates.extend(quick_phrase_candidates)
 
+        # 新增：缩写输入预测
+        if len(pinyin) >= 2:
+            abbreviation_candidates = self._get_abbreviation_predictions(pinyin)
+            candidates.extend(abbreviation_candidates)
+
         # 直接匹配
         direct_matches = self._get_direct_matches(pinyin)
         candidates.extend(direct_matches)
@@ -406,6 +411,46 @@ class WordPredictor:
                 candidates.append((phrase, confidence))
         
         return candidates
+    
+    def _get_abbreviation_predictions(self, abbreviation: str) -> List[Tuple[str, float]]:
+        """
+        为缩写输入提供词汇预测
+        
+        Args:
+            abbreviation: 缩写字符串
+        
+        Returns:
+            (词汇, 置信度) 的列表
+        """
+        # 定义常见的缩写映射
+        abbreviation_mappings = {
+            "cf": ["吃饭", "吃药", "检查", "复查"],  # 吃饭相关
+            "hs": ["喝水", "喝水"],  # 喝水
+            "sb": ["散步", "散步"],  # 散步
+            "cs": ["厕所", "厕所"],  # 厕所
+            "t": ["头疼", "头疼"],  # 头疼
+            "b": ["不好", "不好"],  # 不好
+            "h": ["好吗", "好吗"],  # 好吗
+            "x": ["谢谢", "谢谢"],  # 谢谢
+            "z": ["再见", "再见"],  # 再见
+            "n": ["你好", "你好"],  # 你好
+            "w": ["我要", "我要"],  # 我要
+            "k": ["可以", "可以"],  # 可以
+            "l": ["来了", "来了"],  # 来了
+            "q": ["去了", "去了"],  # 去了
+            "d": ["对了", "对了"],  # 对了
+            "g": ["给我", "给我"],  # 给我
+            "j": ["救命", "救命"],  # 救命
+            "y": ["医生", "医生"],  # 医生
+            "m": ["妈妈", "妈妈"],  # 妈妈
+            "b": ["爸爸", "爸爸"],  # 爸爸
+        }
+        
+        if abbreviation.lower() in abbreviation_mappings:
+            words = abbreviation_mappings[abbreviation.lower()]
+            return [(word, 0.9) for word in words]  # 高置信度
+        
+        return []
     
     def _get_direct_matches(self, pinyin: str) -> List[Tuple[str, float]]:
         """

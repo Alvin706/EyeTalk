@@ -117,7 +117,12 @@ def load_dictionary(dict_type: str = "pinyin") -> Optional[Dict[str, Any]]:
         词典数据
     """
     if dict_type == "pinyin":
-        file_path = os.path.join("data", "pinyin_dict.json")
+        # 优先使用增强词库，如果不存在则使用原始词库
+        enhanced_path = os.path.join("data", "enhanced_pinyin_dict.json")
+        if os.path.exists(enhanced_path):
+            file_path = enhanced_path
+        else:
+            file_path = os.path.join("data", "pinyin_dict.json")
     elif dict_type == "single_letter":
         file_path = os.path.join("data", "single_letter_predictions.json")
     else:

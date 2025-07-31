@@ -166,11 +166,58 @@ class PinyinInputProcessor:
                     "is_complete": False
                 }
         
+        # 新增：检查是否是有效的缩写输入（如"cf"代表"吃饭"）
+        if self._is_valid_abbreviation(input_str):
+            return {
+                "is_valid": True,
+                "is_partial": True,
+                "is_complete": False
+            }
+        
         return {
             "is_valid": False,
             "is_partial": False,
             "is_complete": False
         }
+    
+    def _is_valid_abbreviation(self, input_str: str) -> bool:
+        """
+        检查是否是有效的缩写输入
+        
+        Args:
+            input_str: 输入字符串
+        
+        Returns:
+            是否是有效缩写
+        """
+        if len(input_str) < 2:
+            return False
+        
+        # 定义常见的缩写映射
+        abbreviation_mappings = {
+            "cf": ["chi", "fan"],  # 吃饭
+            "hs": ["he", "shui"],  # 喝水
+            "sb": ["san", "bu"],   # 散步
+            "cs": ["ce", "suo"],   # 厕所
+            "t": ["tou", "teng"],  # 头疼
+            "b": ["bu", "hao"],    # 不好
+            "h": ["hao", "ma"],    # 好吗
+            "x": ["xie", "xie"],   # 谢谢
+            "z": ["zai", "jian"],  # 再见
+            "n": ["ni", "hao"],    # 你好
+            "w": ["wo", "yao"],    # 我要
+            "k": ["ke", "yi"],     # 可以
+            "l": ["lai", "le"],    # 来了
+            "q": ["qu", "le"],     # 去了
+            "d": ["dui", "le"],    # 对了
+            "g": ["gei", "wo"],    # 给我
+            "j": ["jiu", "ming"],  # 救命
+            "y": ["yi", "sheng"],  # 医生
+            "m": ["ma", "ma"],     # 妈妈
+            "b": ["ba", "ba"],     # 爸爸
+        }
+        
+        return input_str.lower() in abbreviation_mappings
     
     def get_pinyin_suggestions(self, input_str: str) -> List[str]:
         """
@@ -195,8 +242,52 @@ class PinyinInputProcessor:
                 # 限制建议数量
                 if len(suggestions) >= 10:
                     break
+        
+        # 新增：为缩写输入提供拼音建议
+        if len(input_str) >= 2:
+            abbreviation_suggestions = self._get_abbreviation_suggestions(input_str)
+            suggestions.extend(abbreviation_suggestions)
 
         return suggestions
+    
+    def _get_abbreviation_suggestions(self, input_str: str) -> List[str]:
+        """
+        为缩写输入提供拼音建议
+        
+        Args:
+            input_str: 输入字符串
+        
+        Returns:
+            拼音建议列表
+        """
+        # 定义常见的缩写映射
+        abbreviation_mappings = {
+            "cf": ["chi", "fan"],  # 吃饭
+            "hs": ["he", "shui"],  # 喝水
+            "sb": ["san", "bu"],   # 散步
+            "cs": ["ce", "suo"],   # 厕所
+            "t": ["tou", "teng"],  # 头疼
+            "b": ["bu", "hao"],    # 不好
+            "h": ["hao", "ma"],    # 好吗
+            "x": ["xie", "xie"],   # 谢谢
+            "z": ["zai", "jian"],  # 再见
+            "n": ["ni", "hao"],    # 你好
+            "w": ["wo", "yao"],    # 我要
+            "k": ["ke", "yi"],     # 可以
+            "l": ["lai", "le"],    # 来了
+            "q": ["qu", "le"],     # 去了
+            "d": ["dui", "le"],    # 对了
+            "g": ["gei", "wo"],    # 给我
+            "j": ["jiu", "ming"],  # 救命
+            "y": ["yi", "sheng"],  # 医生
+            "m": ["ma", "ma"],     # 妈妈
+            "b": ["ba", "ba"],     # 爸爸
+        }
+        
+        if input_str.lower() in abbreviation_mappings:
+            return abbreviation_mappings[input_str.lower()]
+        
+        return []
     
     def get_characters_for_pinyin(self, pinyin: str) -> List[str]:
         """

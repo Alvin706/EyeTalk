@@ -53,15 +53,15 @@ class ExactLayoutWindow:
             'button_height': 6         # 增加按钮高度
         }
         
-        # 统一字体大小设置 - 适配1920*1080分辨率
+        # 统一字体大小设置 - 适配1920*1080分辨率，加大字体
         self.font_sizes = {
-            'letter_button': 28,       # 字母按钮字体 - 适中大小
-            'function_button': 20,     # 功能按钮字体 - 适中大小
-            'candidate_button': 24,    # 候选词按钮字体 - 适中大小
-            'navigation_button': 22,   # 翻页按钮字体 - 适中大小
-            'output_text': 24,         # 输出文本字体 - 适中大小
-            'input_text': 18,          # 输入文本字体 - 适中大小
-            'label_text': 16           # 标签字体 - 适中大小
+            'letter_button': 36,       # 字母按钮字体 - 加大
+            'function_button': 28,     # 功能按钮字体 - 加大
+            'candidate_button': 32,    # 候选词按钮字体 - 加大
+            'navigation_button': 30,   # 翻页按钮字体 - 加大
+            'output_text': 32,         # 输出文本字体 - 加大
+            'input_text': 18,          # 输入文本字体 - 加大
+            'label_text': 22           # 标签字体 - 加大
         }
         
         # 摄像头可用性
@@ -74,7 +74,7 @@ class ExactLayoutWindow:
         self.selected_text = ""
         self.current_input = ""
         self.candidate_page = 0
-        self.candidates_per_page = 6
+        self.candidates_per_page = 5  # 每页显示5个候选词
         self.all_candidates = []
         
         # 初始化核心组件
@@ -334,6 +334,7 @@ class ExactLayoutWindow:
         )
         self.prev_button.grid(row=0, column=5, sticky='nsew', padx=1, pady=1)
         self.prev_button.configure(width=4)
+        self.prev_button.config(state='disabled')  # 初始状态为禁用
 
         # 下一页按钮 - 第7列
         self.next_button = tk.Button(
@@ -348,6 +349,7 @@ class ExactLayoutWindow:
         )
         self.next_button.grid(row=0, column=6, sticky='nsew', padx=1, pady=1)
         self.next_button.configure(width=4)
+        self.next_button.config(state='disabled')  # 初始状态为禁用
     
     def create_output_section(self, parent):
         """创建输出文本区域 - 采用和候选词容器一样的样式"""
@@ -450,8 +452,25 @@ class ExactLayoutWindow:
                 except Exception as tts_error:
                     logger.error(f"厕所功能TTS朗读失败: {tts_error}")
             elif key == '退格':
-                self.pinyin_processor.remove_character()
-                self.current_input = self.pinyin_processor.get_current_input()
+                # 修改退格功能：删除整个单词而不是只删除一个字母
+                if self.current_input:
+                    # 如果当前输入不为空，清空整个输入
+                    self.current_input = ""
+                    self.pinyin_processor.clear_input()
+                else:
+                    # 如果当前输入为空，删除输出文本的最后一个单词
+                    current_output = self.output_text.get(1.0, tk.END).strip()
+                    if current_output:
+                        # 按空格分割，删除最后一个单词
+                        words = current_output.split()
+                        if len(words) > 1:
+                            new_output = ' '.join(words[:-1])
+                            self.output_text.delete(1.0, tk.END)
+                            self.output_text.insert(1.0, new_output)
+                        else:
+                            # 只有一个单词，清空输出
+                            self.output_text.delete(1.0, tk.END)
+                
                 self.update_input_display()
                 self.update_candidates()
             elif key == '清空':
@@ -460,12 +479,24 @@ class ExactLayoutWindow:
                 self.update_input_display()
                 self.clear_candidates()
             else:
-                # 普通字母键
-                result = self.pinyin_processor.add_character(key.lower())
-                if result.get("success"):
-                    self.current_input = self.pinyin_processor.get_current_input()
+                # 普通字母键 - 累积输入
+                if not self.current_input:
+                    # 第一次输入，直接添加字符
+                    self.current_input = key.lower()
+                else:
+                    # 后续输入，累积到当前输入
+                    self.current_input += key.lower()
+                
+                # 验证输入是否有效
+                result = self.pinyin_processor.validate_pinyin_input(self.current_input)
+                if result.get("is_valid") or result.get("is_partial"):
                     self.update_input_display()
                     self.update_candidates()
+                else:
+                    # 输入无效，回退
+                    self.current_input = self.current_input[:-1]
+                    if not self.current_input:
+                        self.clear_candidates()
         except Exception as e:
             logger.error(f"按键处理失败: {e}")
     
@@ -480,9 +511,10 @@ class ExactLayoutWindow:
     def update_candidates(self):
         """更新候选词"""
         if self.current_input:
-            # 获取所有候选词
-            candidates = self.word_predictor.predict_words(self.current_input)
+            # 获取所有候选词 - 增加到40个候选词
+            candidates = self.word_predictor.predict_words(self.current_input, max_candidates=40)
             self.all_candidates = [word for word, confidence in candidates]
+            
             self.candidate_page = 0
             self.display_current_page()
         else:
@@ -493,18 +525,24 @@ class ExactLayoutWindow:
         start_idx = self.candidate_page * self.candidates_per_page
         end_idx = start_idx + self.candidates_per_page
         current_candidates = self.all_candidates[start_idx:end_idx]
+
         
         # 更新候选词按钮
         for i, row_buttons in enumerate(self.candidate_buttons):
             for j, btn in enumerate(row_buttons):
-                if i * 5 + j < len(current_candidates):
-                    btn.config(text=current_candidates[i * 5 + j], state='normal')
+                candidate_index = j  # 直接使用列索引
+                if candidate_index < len(current_candidates):
+                    btn.config(text=current_candidates[candidate_index], state='normal')
                 else:
                     btn.config(text="", state='disabled')
         
         # 更新翻页按钮状态
         self.prev_button.config(state='normal' if self.candidate_page > 0 else 'disabled')
-        self.next_button.config(state='normal' if end_idx < len(self.all_candidates) else 'disabled')
+        # 修复下一页按钮状态：只有当还有更多候选词时才启用
+        has_more_candidates = end_idx < len(self.all_candidates)
+        self.next_button.config(state='normal' if has_more_candidates else 'disabled')
+        
+
     
     def clear_candidates(self):
         """清空候选词"""
@@ -519,7 +557,10 @@ class ExactLayoutWindow:
     def on_candidate_click(self, index):
         """处理候选词点击"""
         try:
-            word = self.all_candidates[index]
+            # 计算在完整候选词列表中的正确索引
+            start_idx = self.candidate_page * self.candidates_per_page
+            actual_index = start_idx + index
+            word = self.all_candidates[actual_index]
             
             if word:
                 # 添加到输出文本
